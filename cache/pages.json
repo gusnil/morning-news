@@ -5945,10 +5945,10 @@
 },
 "2026-11-28": {
 "date": "2026-11-28",
-"built_at": "2026-11-28T07:42:27.182720+00:00",
-"built_local": "08:42",
-"edition": "Morning",
-"feeds_ok": 54,
+"built_at": "2026-11-28T18:28:53.161399+00:00",
+"built_local": "19:28",
+"edition": "Evening",
+"feeds_ok": 55,
 "feeds_total": 55,
 "sections": [
 {
@@ -5962,18 +5962,70 @@
 "title": null,
 "items": [
 {
-"id": "97816703c46da2a9",
-"title": "Uganda to withdraw troops from DR Congo",
-"url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
+"id": "23fcdc70832cd90c",
+"title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+"url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
 "source": "France 24",
-"when": "Fri 22:44",
+"when": "15:31",
 "also": [
-"Africanews",
-"BBC World"
+"The Hindu",
+"Al Jazeera"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/92a9d6c2-eaa6-11f1-8c67-1991d4929b54/w:1024/p:16x9/DL00006224-VOD-00023676-01.jpg",
+"image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
 "excerpt": ""
+},
+{
+"id": "709018763e913e75",
+"title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+"url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+"source": "France 24",
+"when": "15:35",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg",
+"excerpt": ""
+},
+{
+"id": "56cf4c1ae168162e",
+"title": "Airstrike on Myanmar wedding venue kills around 20, say witnesses",
+"url": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
+"source": "The Hindu",
+"when": "17:54",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/xtyx93/article71755454.ece/alternates/LANDSCAPE_1200/Myanmar-militarGJ5FLK9AG.3.jpg.jpg",
+"excerpt": ""
+},
+{
+"id": "a4a3d26c78973412",
+"title": "Putin unveils new nuclear submarine",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "14:32",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795872738.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia."
+},
+{
+"id": "c410defc4b030d9c",
+"title": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+"url": "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
+"source": "Africanews",
+"when": "10:14",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/01/22/55/640x360_cmsv2_698de28e-7d11-554f-a75e-6cdc9543f53b-10012255.jpg?1795850491",
+"excerpt": "The Uganda Virus Research Institute says it is being conducted in collaboration with Moderna that manufactures the inoculation."
 },
 {
 "id": "75385a5a9c652378",
@@ -5989,71 +6041,30 @@
 "excerpt": ""
 },
 {
-"id": "ee626b902181ccbc",
-"title": "Putin unveils new nuclear submarine",
-"url": "https://www.thehindu.com/news/international/putin-unveils-new-nuclear-submarine/article71753555.ece",
-"source": "The Hindu",
-"when": "05:14",
-"also": [
-"Al Jazeera"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/cjpm1t/article71753564.ece/alternates/LANDSCAPE_1200/Russia_Putin_51393.jpg",
-"excerpt": ""
-},
-{
-"id": "fc36235353e36b4e",
-"title": "US disables ship attempting to breach Iran blockade",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
+"id": "730136eef750c36a",
+"title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+"url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
 "source": "Al Jazeera",
-"when": "00:55",
+"when": "05:57",
 "also": [
-"DW"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795823699.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop."
-},
-{
-"id": "b35b10701c1f058c",
-"title": "Trump urges Putin to end 'military aggression' in Europe",
-"url": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe",
-"source": "France 24",
-"when": "Thu 21:10",
-"also": [
-"The Hindu",
 "SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/d6c3707a-e9d4-11f1-8cb6-174dac1c1bf0/w:1024/p:16x9/EN-20261126-200333-200843-CS.jpg",
-"excerpt": ""
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261127__D8VC4PZ__v1__HighRes__PeruClimateWeatherFloodElNino-1795838301.jpg?resize=1920%2C1440",
+"excerpt": "Heavy rains affect 2,000 families in Peru's Piura and 47,000 people in Ecuador, where 34 deaths have been reported."
 },
 {
-"id": "cc319b56ddef3174",
-"title": "Canada’s top court largely upholds Quebec’s religious symbols ban",
-"url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban?traffic_source=rss",
+"id": "d176564754badf07",
+"title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
 "source": "Al Jazeera",
-"when": "Fri 16:15",
+"when": "02:55",
 "also": [
-"SCMP",
 "BBC World"
 ],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2020/10/2019-06-17T232122Z_1159317181_RC17A021DBA0_RTRMADP_3_CANADA-QUEBEC-RELIGION-1.jpg?resize=1920%2C1440",
-"excerpt": "Quebec’s ban on teachers and police wearing religious symbols such as hijabs and turbans on the job remains in place."
-},
-{
-"id": "704905cb11f28b8c",
-"title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Fri 21:18",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795810674.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday."
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/11/wide-thumb-israel-kills-msf-staff-2711-1795830840.png?resize=1920%2C1080&quality=80",
+"excerpt": "An Israeli strike on a clinic operated by Doctors Without Borders (MSF) in Gaza has killed two watchmen."
 },
 {
 "id": "504722fe69a8cba6",
@@ -6069,19 +6080,6 @@
 "excerpt": "The intrusion at Cloud One was discovered within the past month or so ⁠during work to upgrade the system, two people familiar with the matter said"
 },
 {
-"id": "3a7f622bbc190452",
-"title": "Iran denies involvement in Kuwait strike that killed two Italians",
-"url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
-"source": "Africanews",
-"when": "Fri 14:21",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/01/09/86/640x360_cmsv2_22bc83e0-9277-5cfa-8ddd-49c599078c25-10010986.jpg?1795771726",
-"excerpt": "Iran’s foreign minister has denied his country was responsible for the deaths of two Italians nationals killed in a strike on Kuwait."
-},
-{
 "id": "17e3758c5364d00f",
 "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls",
 "url": "https://english.elpais.com/spain/2026-11-28/a-left-wing-victory-and-other-possible-surprises-in-spains-election-according-to-the-polls.html",
@@ -6095,7 +6093,7 @@
 ]
 }
 ],
-"lead": "97816703c46da2a9"
+"lead": "23fcdc70832cd90c"
 },
 {
 "id": "basel",
@@ -6108,121 +6106,119 @@
 "title": null,
 "items": [
 {
-"id": "b5165a6f8426668a",
-"title": "Ausserrhoder Standesinitiative – Nationalrat: Ausserrhoden will Wahlkrimi in zwei Akten",
-"url": "https://www.srf.ch/news/schweiz/ausserrhoder-standesinitiative-nationalrat-ausserrhoden-will-wahlkrimi-in-zwei-akten",
-"source": "SRF News",
-"when": "08:27",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/1aafdfd.webp",
-"excerpt": "Der Kanton Appenzell Ausserrhoden reicht eine Standesinitiative ein. Diese betrifft Kantone mit einem Nationalratssitz."
-},
-{
-"id": "275aee554bf54082",
-"title": "Sechs Finger und mehr – Diese Lausanner Roboterhand kann sich selbstständig fortbewegen",
-"url": "https://www.srf.ch/news/dialog/sechs-finger-und-mehr-diese-lausanner-roboterhand-kann-sich-selbststaendig-fortbewegen",
-"source": "SRF News",
-"when": "07:32",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/f65e69.webp",
-"excerpt": "Ob Greifen oder Krabbeln: Die neue Hand der ETH Lausanne übertrifft das menschliche Vorbild in einigen Funktionen."
-},
-{
-"id": "da672c6ceadac6e9",
-"title": "Teure Grossprojekte in Basel: Zu optimistisch kalkuliert, zu lange geplant",
-"url": "https://www.bazonline.ch/hafenbahn-basel-grossraete-kritisieren-zu-tiefe-kostenschaetzung-935971335332",
+"id": "f809bd8d515529f0",
+"title": "Rheinfelden in Deutschland: Nach einer Explosion folgen Schüsse auf dasselbe Veranstaltungsgebäude",
+"url": "https://www.bazonline.ch/rheinfelden-de-schuesse-auf-veranstaltungsgebaeude-732626812101",
 "source": "Basler Zeitung",
-"when": "07:11",
+"when": "18:11",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/2VucvkmR4RJ9hhitQJzaiP.jpg",
-"excerpt": "Die Hafenbahn wird 200 Millionen teurer. Trotz Mehrkosten hält die Regierung am Projekt fest. Zwei Grossräte begrüssen das – und üben dennoch Kritik."
+"image": "https://cdn.unitycms.io/images/AQlApf9qat89f6yYUAn4nv.jpg",
+"excerpt": "Vor einer Woche beschädigte eine Detonation die Glasfassade, nun fallen an der Römerstrasse Schüsse. Verletzt wurde niemand."
 },
 {
-"id": "06246c19e2ccf427",
-"title": "Denner in Rheinfelden: Filialleiter hat «die Nase voll», doch das Quartier kämpft dafür, dass er bleibt",
-"url": "https://www.bazonline.ch/rheinfelden-denner-im-robersten-schliesst-im-august-2027-418040138018",
-"source": "Basler Zeitung",
-"when": "07:03",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/Fj81ZEBf45cBes7cRI03Nh.jpg",
-"excerpt": ""
-},
-{
-"id": "f91032cf92f312ee",
-"title": "Rund ein Drittel weniger Rüben – «Katastrophales» Jahr für Zuckerbauern könnte Folgen haben",
-"url": "https://www.srf.ch/news/dialog/rund-ein-drittel-weniger-rueben-katastrophales-jahr-fuer-zuckerbauern-koennte-folgen-haben",
+"id": "8d1d5a1370d2ed3a",
+"title": "Delegiertenversammlung – Die Mitte will keine neuen Atomkraftwerke zulassen",
+"url": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen",
 "source": "SRF News",
-"when": "06:57",
+"when": "18:10",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/f9f2ae.webp",
-"excerpt": "Wegen der Trockenheit ernten die Bauern weniger Zuckerrüben – mit möglichen Folgen für die gesamte Wertschöpfungskette."
+"image": "https://www.srf.ch/static/cms/images//320ws/baaff4.webp",
+"excerpt": "Die Delegierten beschlossen die Nein-Parole zur AKW-Vorlage vom 28. Februar 2027. Die Partei ist tief gespalten."
 },
 {
-"id": "078fa08e54f9c962",
-"title": "Erneuter Vorfall: Mann versucht Mädchen in Auto zu zerren",
-"url": "https://bajour.ch/a/erneuter-vorfall-mann-versucht-maedchen-in-auto-zu-zerren",
+"id": "7caab9a888d0c813",
+"title": "Klimaziele und Wohnschutz: Mieterverband fordert bis zu 500 Millionen Franken für energetische Sanierungen",
+"url": "https://www.bazonline.ch/basel-mieterverband-will-fonds-fuer-sanierungen-480242390003",
+"source": "Basler Zeitung",
+"when": "18:05",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/7cuL1dTra5E9Aqr3vr6N9J.jpg",
+"excerpt": "Der Basler Mieterverband will mit einem kantonalen Fonds ökologische Sanierungen fördern, ohne dass diese höhere Mieten zur Folge haben."
+},
+{
+"id": "8314c6bafba0b115",
+"title": "Bundesratskandidat – Beim Töchterchen schmilzt der Hardliner Thomas Aeschi",
+"url": "https://www.srf.ch/news/schweiz/bundesratskandidat-beim-toechterchen-schmilzt-der-hardliner-thomas-aeschi",
+"source": "SRF News",
+"when": "17:58",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/df527ef.webp",
+"excerpt": "Der Zuger SVP-Nationalrat will Bundesrat werden. Er gilt als fleissig und erfahren. Seine Teamfähigkeit ist umstritten."
+},
+{
+"id": "7bcfade5ad9a85ba",
+"title": "Der Lauch schliesst – und mit ihm ein Stück Basler Gastronomie",
+"url": "https://bajour.ch/a/der-lauch-schliesst-und-mit-ihm-ein-stueck-basler-gastronomie",
 "source": "Bajour",
-"when": "Fri 15:04",
-"also": [
-"Basler Zeitung"
-],
+"when": "17:38",
+"also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a21d48-843c-753a-aa87-e4554f057d94?quality=80&sig=aVDkQS7eurY_uqjqtR9u6_4ulYioDpHcvaE3dzowikZlvAmTQH6oF1umwjeNBGIY-2ppTL4SPZpvTIOaAsOXAA",
+"image": "https://media-bajour.wepublish.cloud/01a222fa-176e-706f-be93-80ee777c525e?quality=80&sig=c2tH_M5BJcJ_-Cp3JDUM7rfjluE5gnmTmKb3RbnaV3mt_GqJYCF4gEuG3VrXowtakkiyU6c1Jg0mFX771PyPBA",
 "excerpt": ""
 },
 {
-"id": "997538e73c1ca606",
-"title": "Verdächtiges Ansprechen von Kindern",
-"url": "https://www.bs.ch/medienmitteilungen/2026-verdaechtiges-ansprechen-von-kindern-0",
+"id": "94aa1cf372a9367b",
+"title": "Digitale Gewalt gegen Frauen – Digitale Gewalt: Vom GPS-Tracker bis zum pornografischen Deepfake",
+"url": "https://www.srf.ch/news/schweiz/digitale-gewalt-gegen-frauen-digitale-gewalt-vom-gps-tracker-bis-zum-pornografischen-deepfake",
+"source": "SRF News",
+"when": "17:31",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/905dfe.webp",
+"excerpt": "Hasskommentare, Standort-Überwachung, KI-Bilder: Mädchen und Frauen sind besonders betroffen von digitaler Gewalt."
+},
+{
+"id": "e23814837279d568",
+"title": "52-Jähriger verurteilt: Ein gemietetes Atemgerät zieht mit nach Italien – und beschäftigt die Baselbieter Justiz",
+"url": "https://www.bazonline.ch/veruntreuung-mann-nimmt-cpap-geraet-der-lungenliga-mit-762943267168",
+"source": "Basler Zeitung",
+"when": "16:12",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/3VDvbnRCaqxA5_MWbMtqg3.jpg",
+"excerpt": "Nachts hält es die Atemwege offen, beim Auswandern nahm ein Mann es mit. Weil er das Gerät weder kaufte noch zurückgab, zeigte ihn die Lungenliga an."
+},
+{
+"id": "48e514fdbcae0488",
+"title": "Bleiben Sie aktiv im Winter",
+"url": "https://www.bs.ch/medienmitteilungen/ed/2026-bleiben-sie-aktiv-im-winter",
 "source": "Kanton Basel-Stadt",
-"when": "08:42",
+"when": "19:28",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "a250663625edd701",
-"title": "Bewilligte Demonstration führt zu Sachbeschädigungen und Angriffen auf die Polizei",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-bewilligte-demonstration-fuehrt-zu-sachbeschaedigungen-und-angriffen-auf-die-polizei",
-"source": "Kanton Basel-Stadt",
-"when": "08:42",
+"id": "631964b2401dc392",
+"title": "Die Fans der Woche stehen in der Muttenzerkurve",
+"url": "https://bajour.ch/a/fans-der-woche-stehen-in-der-muttenzerkurve",
+"source": "Bajour",
+"when": "08:51",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/94b6142ef355ef7d6410997b3ffa3118885471ee/img-3063.jpg?h=08b866d1&itok=-rlh6RuN",
-"excerpt": ""
+"image": "https://media-bajour.wepublish.cloud/01a22121-955e-766b-9958-0e64e31825b4?quality=80&sig=8pPNjZx9ZucSUFjf1a9lwsDphYqUgsiSZ3M2e_bKu-4DG5NzL6v5gszxthzHZ8sQ11Dx7K7DbvdYVvyhvNufCg",
+"excerpt": "Denn ihr Einsatz für unseren Herzensclub sucht ihresgleichen und ist in Krisenzeiten wie jetzt besonders wertvoll."
 },
 {
-"id": "d32cfe79b90e2894",
-"title": "Basel erprobt 2027 Bioabfuhr mit Grüngutcontainern",
-"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-basel-erprobt-2027-bioabfuhr-mit-gruengutcontainern",
-"source": "Kanton Basel-Stadt",
-"when": "08:42",
+"id": "4d4e6fb3351ed5af",
+"title": "Netanyahu: Eisenkot kann als Erster Regierungschef werden",
+"url": "https://www.nzz.ch/international/netanyahu-eisenkot-kann-als-erster-regierungschef-werden-ld.10077373",
+"source": "NZZ",
+"when": "19:09",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/ea9079b0af8d4208108f9f6895d23bdd517772c0/gruengutcontainer.jpg?h=67fd1167&itok=UWEOj8pF",
-"excerpt": ""
-},
-{
-"id": "4995a7f0e1cad28f",
-"title": "Verunsicherung in Basel: Fremde sprechen Kinder an – Eltern: «Wir hatten schlaflose Nächte»",
-"url": "https://www.bazonline.ch/basel-fremder-spricht-erneut-kind-an-eltern-besorgt-499237762313",
-"source": "Basler Zeitung",
-"when": "Fri 19:22",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/03JC8R4Z4HN91jJfcQibu2.jpg",
+"image": "https://img-msp-prod.nzz.ch/2026/11/10/1edf8b90-c06f-46a0-b4ae-32ab6880f329.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "b5165a6f8426668a"
+"lead": "f809bd8d515529f0"
 },
 {
 "id": "sport",
@@ -6235,40 +6231,81 @@
 "title": "Cycling",
 "items": [
 {
-"id": "8e6e862860ceba57",
-"title": "Rabobank returns to title sponsorship as new naming sponsor of Visma-Lease a Bike Women",
-"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/rabobank-returns-to-title-sponsorship-as-new-naming-sponsor-of-visma-lease-a-bike-women/",
+"id": "83764afe5a7e49fd",
+"title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
 "source": "Cyclingnews",
-"when": "Fri 13:02",
-"also": [
-"Escape Collective",
-"Cycling Weekly"
-],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/rGw27rEkndwTyjNy3KR2NT-1920-80.jpg",
-"excerpt": "Men's and women's squads will continue with two separate new sponsors to replace Visma"
-},
-{
-"id": "a9fb8960e30904b8",
-"title": "'It's always sour to lose' admits Tibor Del Grosso after going second to Thibau Nys in Ostrava at World Cup opener",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-always-sour-to-lose-admits-tibor-del-grosso-after-going-second-to-thibau-nys-in-ostrava-at-world-cup-opener/",
-"source": "Cyclingnews",
-"when": "Fri 23:02",
+"when": "18:54",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/VvV3Tw9Dusp3uZjTFmqCcV-1920-80.jpg",
-"excerpt": "Former U23 Cyclo-cross World Champion confirms he will compete on a full schedule of 12 CX World Cup races for another try at elite world title in Oostende"
+"image": "https://cdn.mos.cms.futurecdn.net/4HLbkrWdeFgAdXd2t6ZXfR-1920-80.jpg",
+"excerpt": "Belgian media report that double Olympic champion could make his first appearance at the cobbled Classic on February 27"
 },
 {
-"id": "b2bdde97f952d5c7",
-"title": "Bad luck for Lucinda Brand with mechanical issues in snowy opening round of cyclo-cross World Cup in Ostrava",
-"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/bad-luck-for-lucinda-brand-with-mechanical-issues-in-snowy-opening-round-of-cyclo-cross-world-cup-in-ostrava/",
+"id": "064114b91e8e51ac",
+"title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
 "source": "Cyclingnews",
-"when": "Fri 21:35",
+"when": "17:26",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/RMnHL7LffEC9W4Rqetm8b-1920-80.jpg",
-"excerpt": "World Champion was one of several riders struggling to clip into pedals during the wintry conditions"
+"image": "https://cdn.mos.cms.futurecdn.net/jBp42DPXkfVNkHGtpJcao7-1920-80.jpg",
+"excerpt": ""
+},
+{
+"id": "1e0a1c816a2fd474",
+"title": "Two Mexican races postponed, adding to disrupted start of 2027 season",
+"url": "https://www.cyclingnews.com/pro-cycling/racing/two-mexican-races-postponed-adding-to-disrupted-start-of-2027-season/",
+"source": "Cyclingnews",
+"when": "16:34",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/jhezn3oALM2piLfEWYZmCn-1920-80.jpg",
+"excerpt": "Five events gone from January-February UCI road calendar as Mex Tour and Clásica de la República rescheduled to second half of year"
+},
+{
+"id": "daaea0e18242de2e",
+"title": "Cameron Mason on his breakthrough win and upcoming home World Cup: 'If it’s not muddy I’ll be pretty angry'",
+"url": "https://escapecollective.com/cameron-mason-on-his-breakthrough-win-and-upcoming-home-world-cup-if-its-not-muddy-ill-be-pretty-angry/",
+"source": "Escape Collective",
+"when": "18:22",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/11/corvos-ostrava-2026-mason-1.jpg",
+"excerpt": ""
+},
+{
+"id": "005d17d36b83d9cd",
+"title": "Why a Crazy Law May Shield Driver Who Allegedly Drove Into a Pack of Cyclists (But Probably Won’t)",
+"url": "https://velo.outsideonline.com/road/crazy-law-may-shield-driver/",
+"source": "Velo",
+"when": "17:52",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/11/Screenshot-2026-11-08-at-14.44.16.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "69b112c4a6355bfd",
+"title": "Early-season calendar for 2027 takes another hit as Mex Tour postponed",
+"url": "https://escapecollective.com/early-season-calendar-for-2027-takes-another-hit-as-mex-tour-postponed/",
+"source": "Escape Collective",
+"when": "15:39",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
+},
+{
+"id": "6c9df5614e82777f",
+"title": "Visma-Lease a Bike men's team to begin 2027 as 'Lease a Bike', co-title sponsor search ongoing",
+"url": "https://escapecollective.com/visma-lease-a-bike-mens-team-to-begin-2027-as-lease-a-bike-co-title-sponsor-search-ongoing/",
+"source": "Escape Collective",
+"when": "15:24",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
 },
 {
 "id": "29c429a53ce53183",
@@ -6280,50 +6317,6 @@
 "lang": "en",
 "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/11/GettyImages-2291641165.jpg?width=1200",
 "excerpt": ""
-},
-{
-"id": "f847ebc18be8c314",
-"title": "Rabobank is back as a title sponsor of a top-tier women's team",
-"url": "https://escapecollective.com/rabobank-is-back-as-a-title-sponsor-of-a-top-tier-womens-team/",
-"source": "Escape Collective",
-"when": "Fri 18:07",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
-},
-{
-"id": "89d336f2b12e7943",
-"title": "Forget Pauline Ferrand-Prévot. She’s Pauline van Baarle Now.",
-"url": "https://velo.outsideonline.com/road/road-racing/pauline-ferrand-prevot-van-baarle/",
-"source": "Velo",
-"when": "Fri 17:04",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/07/Z8A_1202-2.jpg?width=1200",
-"excerpt": ""
-},
-{
-"id": "fdd265965507b585",
-"title": "In the Continental ranks, the team matters more than the star",
-"url": "https://escapecollective.com/in-the-conti-ranks-the-team-matters-more-than-the-star/",
-"source": "Escape Collective",
-"when": "Fri 16:05",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/11/TOK_1_0001.jpg",
-"excerpt": ""
-},
-{
-"id": "0ac51d33be4f9bea",
-"title": "Big Tech Is Ready to Exploit Garmin’s Clunky Software Problem",
-"url": "https://velo.outsideonline.com/road/road-gear/garmin-data-moat-ai-bike-computers/",
-"source": "Velo",
-"when": "Fri 14:00",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/05/DSC_3672.jpg?width=1200",
-"excerpt": ""
 }
 ]
 },
@@ -6332,15 +6325,26 @@
 "title": "Teams",
 "items": [
 {
-"id": "d783a6e5ce7773bd",
-"title": "Casas makes GRAND long-awaited return to game action with LIDOM slam",
-"url": "https://www.mlb.com/redsox/news/triston-casas-hits-grand-slam-in-dominican-winter-league",
+"id": "496e1511e6845caa",
+"title": "Which righty starter could balance Red Sox's rotation?",
+"url": "https://www.mlb.com/redsox/news/red-sox-options-for-right-handed-starters-on-free-agent-market",
 "source": "MLB.com",
-"when": "04:33",
+"when": "18:11",
 "also": [],
 "lang": "en",
-"image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/v1795835662/mlb/oe2xro96n5jnc5azx9ja.jpg",
+"image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/d94gb4qdemlmebej7dsz.jpg",
 "excerpt": ""
+},
+{
+"id": "7d1eecde94677fcf",
+"title": "Matchtröjan 2027 – även utan sponsortryck",
+"url": "https://www.mff.se/nyheter/matchtrojan-2027-aven-utan-sponsortryck-2026-11-28/",
+"source": "Malmö FF",
+"when": "16:59",
+"also": [],
+"lang": "sv",
+"image": "https://cdn.mff.se/2026/11/np_homeshirt_webb.jpg",
+"excerpt": "The post Matchtröjan 2027 – även utan sponsortryck appeared first on Malmö FF ."
 },
 {
 "id": "7dd502336c97a6e0",
@@ -6363,17 +6367,6 @@
 "lang": "en",
 "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ktpjsebpur3fu7wpiw9z.png",
 "excerpt": "The New England Patriots and the Los Angeles Chargers announce the following player injuries and practice participation ahead of their Week 12 game."
-},
-{
-"id": "5cbf9d02e6d48bc1",
-"title": "Välkommen till medlemsmöte den 7 december",
-"url": "https://www.mff.se/nyheter/valkommen-till-medlemsmote-den-7-december-2026-11-27/",
-"source": "Malmö FF",
-"when": "Fri 12:58",
-"also": [],
-"lang": "sv",
-"image": "https://cdn.mff.se/2026/11/BB250123PA007.jpg",
-"excerpt": "The post Välkommen till medlemsmöte den 7 december appeared first on Malmö FF ."
 }
 ]
 },
@@ -6388,7 +6381,7 @@
 "items": []
 }
 ],
-"lead": "8e6e862860ceba57"
+"lead": "83764afe5a7e49fd"
 },
 {
 "id": "chess",
@@ -6400,6 +6393,39 @@
 "id": "chess",
 "title": null,
 "items": [
+{
+"id": "21589cb4ea912294",
+"title": "World Championship: Gukesh v. Sindarov - Game 4 Live!",
+"url": "https://en.chessbase.com/post/world-championship-2026-live",
+"source": "ChessBase",
+"when": "15:45",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133429_l200",
+"excerpt": ""
+},
+{
+"id": "6b570ff855bb98d2",
+"title": "Powerhouse at the FIDE World Rapid & Blitz Championships 2026: Registration deadline approaching",
+"url": "https://www.fide.com/powerhouse-at-the-fide-world-rapid-blitz-championships-2026-registration-deadline-approaching/",
+"source": "FIDE",
+"when": "14:28",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WRB-2026-Registration-Continues.jpeg",
+"excerpt": ""
+},
+{
+"id": "d5915fbcd7588b1a",
+"title": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
+"url": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
+"source": "FIDE",
+"when": "16:29",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WJC-2026-Winners-Girls.jpg",
+"excerpt": ""
+},
 {
 "id": "10cc9c9874bd3d11",
 "title": "Switzerland's rich chess tournament history",
@@ -6423,14 +6449,14 @@
 "excerpt": ""
 },
 {
-"id": "b78105376c737433",
-"title": "London Chess Classic - Round 3 live",
-"url": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
-"source": "ChessBase",
-"when": "Fri 17:50",
+"id": "7c251dc8ea2d867a",
+"title": "Nakamura Wins A Crucial Freestyle Friday",
+"url": "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
+"source": "Chess.com",
+"when": "12:16",
 "also": [],
 "lang": "en",
-"image": "https://en.chessbase.com/thumb/133449_l200",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2282659.29b2acf9.5000x5000o.490eb94c1055.png",
 "excerpt": ""
 },
 {
@@ -6439,61 +6465,26 @@
 "url": "https://www.fide.com/salesforce-fide-world-championship-game-3-a-tense-fight-ends-in-a-draw/",
 "source": "FIDE",
 "when": "Thu 22:18",
-"also": [
-"ChessBase"
-],
+"also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D03.jpg",
 "excerpt": ""
 },
 {
-"id": "2ac7d08ca0f6c09b",
-"title": "Agenda for FIDE Extraordinary General Assembly",
-"url": "https://www.fide.com/agenda-for-fide-extraordinary-general-assembly-december-27-2026/",
-"source": "FIDE",
-"when": "Fri 20:01",
-"also": [],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
-"excerpt": ""
-},
-{
-"id": "9ba0e61a79eeae9c",
-"title": "4th FIDE Council meeting 24 November, 2026: List of decisions",
-"url": "https://www.fide.com/4th-fide-council-meeting-24-november-2026-list-of-decisions/",
-"source": "FIDE",
-"when": "Fri 18:07",
-"also": [],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
-"excerpt": ""
-},
-{
-"id": "b708776a895debd4",
-"title": "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record",
-"url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
+"id": "d55b8e9f0cd6c2ff",
+"title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+"url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
 "source": "Chess.com",
-"when": "02:00",
+"when": "12:30",
 "also": [],
 "lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2281289.1bc6a321.5000x5000o.9b4ca4e4725d.png",
-"excerpt": ""
-},
-{
-"id": "085d1d2e9b43d8dd",
-"title": "WCC 2026 Round 3: A Hard-Fought, Rare Berlin Defense",
-"url": "https://lichess.org/@/Lichess/blog/wcc-2026-round-3-a-hard-fought-rare-berlin-defense/AilRgfs7",
-"source": "Lichess",
-"when": "Fri 05:50",
-"also": [],
-"lang": "en",
-"image": "https://image.lichess.org/display?fmt=webp&h=550&op=thumbnail&path=DR9hnPam3iDY.webp&w=880&sig=1863a5c439c1ed23c8b1cb7109da03b98b0fdc2d",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2280705.f9b34476.5000x5000o.067a6fa9c588.png",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "10cc9c9874bd3d11"
+"lead": "21589cb4ea912294"
 },
 {
 "id": "ai",
@@ -6528,6 +6519,17 @@
 "excerpt": "We’re excited to announce support for catalog labels – a new capability in the Apache..."
 },
 {
+"id": "845fffefeead7cae",
+"title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+"url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+"source": "Simon Willison",
+"when": "18:45",
+"also": [],
+"lang": "en",
+"image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+"excerpt": ""
+},
+{
 "id": "26cc350f68332e96",
 "title": "Rethinking read replicas for the lakebase architecture",
 "url": "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
@@ -6537,17 +6539,6 @@
 "lang": "en",
 "image": "https://www.databricks.com/sites/default/files/2026-11/read-replicas-lakebase.png",
 "excerpt": "The idea behind read replicas makes sense: when your app gets busy, you add a couple..."
-},
-{
-"id": "5b03df1e511f5c5f",
-"title": "datasette-charts 0.4a0",
-"url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-"source": "Simon Willison",
-"when": "00:57",
-"also": [],
-"lang": "en",
-"image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp",
-"excerpt": ""
 },
 {
 "id": "dafd53d0081d83f8",
@@ -6677,17 +6668,6 @@
 "excerpt": ""
 },
 {
-"id": "ff299619878c6aab",
-"title": "Merck scores US, German wins over Halozyme in Keytruda Qlex patent fight",
-"url": "https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight",
-"source": "Fierce Pharma",
-"when": "08:42",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2165663502.jpg?VersionId=bRHkAfJ2udDglZzvCMsyawk_HBwEbJyM",
-"excerpt": ""
-},
-{
 "id": "1bd7c705f37f081d",
 "title": "Fierce Biotech Fundraising Tracker '26: Ritzey reveals $112.5M; VitriVax scores $87M",
 "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
@@ -6697,6 +6677,17 @@
 "lang": "en",
 "image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-474045836.jpg?VersionId=ZrON.9gb_kdB6Eg3v6PzrOmMBLN2o4F4",
 "excerpt": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
+},
+{
+"id": "8d288598741d0ae1",
+"title": "Executive Director speech at European media workshop on vaccines",
+"url": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
+"source": "EMA",
+"when": "Fri 15:00",
+"also": [],
+"lang": "en",
+"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2025-12/2025-12_Emer%20Cooke%20end-of-year%20message_WEB_square.jpg.webp?itok=NwmQEjbk",
+"excerpt": ""
 }
 ]
 }
@@ -6720,8 +6711,8 @@
 "uv": 2,
 "sunrise": "07:52",
 "sunset": "16:42",
-"bar_l": 10,
-"bar_w": 50
+"bar_l": 9,
+"bar_w": 45
 },
 "slots": [
 {
@@ -6734,15 +6725,15 @@
 {
 "name": "Afternoon",
 "temp": 3,
-"icon": "☀️",
-"label": "Clear",
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 },
 {
 "name": "Evening",
-"temp": 2,
-"icon": "☀️",
-"label": "Clear",
+"temp": 1,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 }
 ],
@@ -6761,8 +6752,8 @@
 "uv": 2,
 "sunrise": "07:52",
 "sunset": "16:42",
-"bar_l": 10,
-"bar_w": 50
+"bar_l": 9,
+"bar_w": 45
 },
 {
 "date": "2026-11-29",
@@ -6772,14 +6763,14 @@
 "icon": "🌦️",
 "hi": 6,
 "lo": -1,
-"rain_mm": 2.8,
-"rain_pct": 85,
-"wind": 6,
+"rain_mm": 1.4,
+"rain_pct": 83,
+"wind": 7,
 "uv": 1,
 "sunrise": "07:53",
 "sunset": "16:41",
-"bar_l": 10,
-"bar_w": 70
+"bar_l": 9,
+"bar_w": 64
 },
 {
 "date": "2026-11-30",
@@ -6787,16 +6778,16 @@
 "dm": "30.11.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 6,
-"lo": 4,
-"rain_mm": 2.1,
-"rain_pct": 75,
-"wind": 4,
+"hi": 5,
+"lo": 3,
+"rain_mm": 2.4,
+"rain_pct": 80,
+"wind": 5,
 "uv": 0,
 "sunrise": "07:55",
 "sunset": "16:41",
-"bar_l": 60,
-"bar_w": 20
+"bar_l": 45,
+"bar_w": 18
 },
 {
 "date": "2026-12-01",
@@ -6812,42 +6803,42 @@
 "uv": 2,
 "sunrise": "07:56",
 "sunset": "16:40",
-"bar_l": 40,
-"bar_w": 50
+"bar_l": 36,
+"bar_w": 45
 },
 {
 "date": "2026-12-02",
 "dow": "Wed",
 "dm": "02.12.",
-"label": "Mostly clear",
-"icon": "🌤️",
-"hi": 8,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 9,
 "lo": 0,
-"rain_mm": 0,
-"rain_pct": 15,
+"rain_mm": 0.4,
+"rain_pct": 46,
 "wind": 5,
 "uv": 2,
 "sunrise": "07:57",
 "sunset": "16:40",
-"bar_l": 20,
-"bar_w": 80
+"bar_l": 18,
+"bar_w": 82
 },
 {
 "date": "2026-12-03",
 "dow": "Thu",
 "dm": "03.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 2,
-"lo": 0,
-"rain_mm": 0,
-"rain_pct": 33,
-"wind": 6,
-"uv": 0,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 7,
+"lo": 5,
+"rain_mm": 2.9,
+"rain_pct": 55,
+"wind": 4,
+"uv": 1,
 "sunrise": "07:58",
 "sunset": "16:39",
-"bar_l": 20,
-"bar_w": 20
+"bar_l": 64,
+"bar_w": 18
 },
 {
 "date": "2026-12-04",
@@ -6855,71 +6846,71 @@
 "dm": "04.12.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 3,
-"lo": -1,
+"hi": 6,
+"lo": 4,
 "rain_mm": 0,
-"rain_pct": 10,
+"rain_pct": 9,
 "wind": 5,
-"uv": 2,
+"uv": 1,
 "sunrise": "07:59",
 "sunset": "16:39",
-"bar_l": 10,
-"bar_w": 40
+"bar_l": 55,
+"bar_w": 18
 },
 {
 "date": "2026-12-05",
 "dow": "Sat",
 "dm": "05.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
-"hi": 2,
-"lo": -1,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 4,
+"lo": -2,
 "rain_mm": 0,
-"rain_pct": 5,
+"rain_pct": 3,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:00",
 "sunset": "16:39",
-"bar_l": 10,
-"bar_w": 30
+"bar_l": 0,
+"bar_w": 55
 },
 {
 "date": "2026-12-06",
 "dow": "Sun",
 "dm": "06.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
+"label": "Fog",
+"icon": "🌫️",
 "hi": 4,
 "lo": -2,
 "rain_mm": 0,
-"rain_pct": 14,
-"wind": 6,
-"uv": 2,
+"rain_pct": 2,
+"wind": 8,
+"uv": 1,
 "sunrise": "08:02",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 60
+"bar_w": 55
 },
 {
 "date": "2026-12-07",
 "dow": "Mon",
 "dm": "07.12.",
-"label": "Overcast",
-"icon": "☁️",
+"label": "Light drizzle",
+"icon": "🌦️",
 "hi": 5,
 "lo": -2,
-"rain_mm": 0,
-"rain_pct": 17,
-"wind": 6,
+"rain_mm": 0.4,
+"rain_pct": 18,
+"wind": 7,
 "uv": 2,
 "sunrise": "08:03",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 70
+"bar_w": 64
 }
 ],
 "lo": -2,
-"hi": 8
+"hi": 9
 }
 }
 }
