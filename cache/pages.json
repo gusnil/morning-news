@@ -5571,10 +5571,10 @@
 },
 "2026-12-05": {
 "date": "2026-12-05",
-"built_at": "2026-12-04T23:30:18.271173+00:00",
-"built_local": "00:30",
+"built_at": "2026-12-05T07:38:52.375896+00:00",
+"built_local": "08:38",
 "edition": "Morning",
-"feeds_ok": 54,
+"feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
 {
@@ -5588,32 +5588,75 @@
 "title": null,
 "items": [
 {
-"id": "e06112a8550106e4",
-"title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-"url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+"id": "27d574c1e5526bf7",
+"title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+"url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
 "source": "France 24",
-"when": "Fri 22:16",
+"when": "07:00",
 "also": [
+"Al Jazeera",
 "DW",
+"The Hindu",
+"BBC World",
 "SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/2a59450e-f027-11f1-9aa0-3d6b480227b1/w:1024/p:16x9/2026-12-04T190137Z-1771265399-RC271PAMQB8O-RTRMADP-3-CUBA-FLIGHT.jpg",
+"image": "https://s.france24.com/media/display/837748ea-f070-11f1-9bda-3d6b480227b1/w:1024/p:16x9/AP26339000770524.jpg",
 "excerpt": ""
 },
 {
-"id": "6fcf031a9f7cf0de",
-"title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-"url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+"id": "629aad391a2f0591",
+"title": "Live: US fighter jet downed over the Strait of Hormuz",
+"url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
 "source": "France 24",
-"when": "Fri 17:30",
+"when": "08:34",
 "also": [
-"Al Jazeera",
-"The Hindu",
+"DW",
 "BBC World"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/0b4a88ea-effe-11f1-9922-7347ce762d59/w:1024/p:16x9/EN-20261204-170455-170643-CS.jpg",
+"image": "https://s.france24.com/media/display/df3b4ee0-f07c-11f1-8618-3d6b480227b1/w:1024/p:16x9/AP23139803217652.jpg",
+"excerpt": ""
+},
+{
+"id": "115a3672f0bce61b",
+"title": "Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Australians",
+"url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+"source": "The Hindu",
+"when": "08:08",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/iymbop/article71778956.ece/alternates/LANDSCAPE_1200/2026-12-03T125012Z_1657824130_RC2OXQ9G1CTO_RTRMADP_3_MALI-MINING-GOLD.JPG",
+"excerpt": ""
+},
+{
+"id": "e756d063d1b642e3",
+"title": "Trump mocks California county, renames forest after John Wayne",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "06:03",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/john-wayne-HD-thumb-1796446631.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne."
+},
+{
+"id": "a95e6eaa3f60e930",
+"title": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
+"url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
+"source": "The Hindu",
+"when": "Fri 21:07",
+"also": [
+"DW",
+"BBC World",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/jwh0qw/article71778816.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f%201.jpg",
 "excerpt": ""
 },
 {
@@ -5643,85 +5686,44 @@
 "excerpt": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness."
 },
 {
-"id": "d6d09d5f8cbb4df5",
-"title": "Trump defends Jensen Huang after Senate grilling",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Fri 16:44",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=1920%2C1440",
-"excerpt": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry."
-},
-{
-"id": "7d1e42dcbd032dc7",
-"title": "Vatican panel faults Catholic Church for ‘gaslighting’ abuse victims",
-"url": "https://www.thehindu.com/news/international/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/article71775796.ece",
+"id": "b7e78e1ebffdf750",
+"title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+"url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
 "source": "The Hindu",
-"when": "Fri 07:06",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/13q2hc/article71775848.ece/alternates/LANDSCAPE_1200/2026-11-18T164016Z_54224052_RC2GQOACTUK3_RTRMADP_3_POPE-MASS.JPG",
-"excerpt": "Vatican commission criticises Church's efforts to help victims; prominent religious orders lack sufficient policies, report says"
-},
-{
-"id": "75681b84d8ebbd35",
-"title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
-"url": "https://www.thehindu.com/sci-tech/science/former-nasa-contractor-admits-to-stealing-lunar-rover-wheel-and-listing-it-on-facebook-marketplace/article71775882.ece",
-"source": "The Hindu",
-"when": "Fri 06:21",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/21g6wd/article71775892.ece/alternates/LANDSCAPE_1200/2026-06-30T210438Z_1786015746_RC2BQLA8NKLC_RTRMADP_3_SPACE-NASA-LANDERS.JPG",
-"excerpt": ""
-},
-{
-"id": "540b8aaa778982cb",
-"title": "Strongest El Nino ever recorded set to peak December-January: UN",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
-"source": "The Hindu",
-"when": "Fri 03:18",
+"when": "Fri 08:35",
 "also": [
 "Al Jazeera"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
-"excerpt": ""
+"image": "https://th-i.thgim.com/public/incoming/3dq6hv/article71776142.ece/alternates/LANDSCAPE_1200/AP12_04_2026_000016A.jpg",
+"excerpt": "It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy"
 },
 {
-"id": "d0366a6aa08d0306",
-"title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
-"url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+"id": "24f69efa49b4bd2f",
+"title": "South Africa’s Union Buildings receive UNESCO heritage recognition",
+"url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/",
 "source": "Africanews",
-"when": "Thu 21:30",
-"also": [
-"Al Jazeera"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/01/96/01/640x360_cmsv2_1137ae2b-08b2-5b66-9ffd-84e60c9988dd-10019601.jpg?1796319949",
-"excerpt": "Ethiopia approved on Thursday constitutional changes that will pave the way for current prime minister Abiy Ahmed to become president."
-},
-{
-"id": "fffe7f0cec1288af",
-"title": "Mercosur shakes after Brazil announces it will negotiate unilaterally with other countries",
-"url": "https://english.elpais.com/economy-and-business/2026-12-04/mercosur-shakes-after-brazil-announces-it-will-negotiate-unilaterally-with-other-countries.html",
-"source": "El País English",
-"when": "Fri 21:03",
+"when": "Fri 21:57",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/SMYF6JOU5BB6DGS5VYYUON7QXI.jpg?auth=11e86c02f3791fa1057da992bcbc27769b6e96f98ca1b102b8399ccac069b207",
-"excerpt": ""
+"image": "https://images.euronews.com/articles/stories/10/02/12/93/640x360_cmsv2_424f7d7e-a3de-5629-b318-a6520ba690a4-10021293.jpg?1796396994",
+"excerpt": "South Africa’s Union Buildings have received a UNESCO World Heritage plaque, recognising the site’s place in the country’s struggle for freedom and democracy."
+},
+{
+"id": "24e5ba501dc7568c",
+"title": "Why state capitalism is gaining ground",
+"url": "https://english.elpais.com/economy-and-business/2026-12-05/why-state-capitalism-is-gaining-ground.html",
+"source": "El País English",
+"when": "05:00",
+"also": [],
+"lang": "en",
+"image": "https://images.english.elpais.com/resizer/v2/MI4EKVTXOBDSFD6XCKGYJWAAKI.jpg?auth=7d42fc2baf5358f93ff146422760da014aeab20f32205c93b5209a07f412557b",
+"excerpt": "Public investment in private companies, particularly in strategic sectors, has become increasingly common in both Europe and the United States"
 }
 ]
 }
 ],
-"lead": "e06112a8550106e4"
+"lead": "27d574c1e5526bf7"
 },
 {
 "id": "basel",
@@ -5734,17 +5736,59 @@
 "title": null,
 "items": [
 {
-"id": "dadfd39763c48149",
-"title": "Cargobikes und Weihnachtswichtel: Neuer Migros-Partner in Aesch bietet 2000 Produkte – auch am Sonntag",
-"url": "https://www.bazonline.ch/aesch-neuer-migros-partner-aus-wiederverwendetem-holzbau-251692592502",
+"id": "92354d9e85b1e497",
+"title": "Cem Özdemir im Interview: «Jetzt kommt der Baden-Württemberger wieder mit seiner Schweiz»",
+"url": "https://www.bazonline.ch/cem-oezdemir-ist-gern-anwalt-der-schweiz-gegenueber-der-eu-714175961026",
 "source": "Basler Zeitung",
-"when": "Fri 15:04",
-"also": [
-"Bajour"
-],
+"when": "07:08",
+"also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/7vkh5LHNKZ0BdODPr13cRR.jpg",
-"excerpt": "Auf rund 480 Quadratmetern bietet der neue Laden Lebensmittel für den täglichen Bedarf. Die Betreiberfamilie Vural führte zuvor den Migros-Partner Zollweiden."
+"image": "https://cdn.unitycms.io/images/9-o51M04qxbA3Yw5MlT822.jpg",
+"excerpt": ""
+},
+{
+"id": "2141553985312912",
+"title": "Adventsfotorätsel: Wo ist das?: Türchen 5: Vom Landgut zum Grosskonzern",
+"url": "https://www.bazonline.ch/adventsraetsel-basel-wo-stand-der-grenzacherhof-419014090785",
+"source": "Basler Zeitung",
+"when": "05:00",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/8ttWi9gra8GBhkh9IDT9aL.jpg",
+"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+},
+{
+"id": "53fbae0b9d9e6450",
+"title": "Radon in Schulen und Kindergärten: Vorsorgliche Massnahmen an sechs Standorten erforderlich",
+"url": "https://www.bs.ch/medienmitteilungen/gd/2026-radon-schulen-und-kindergaerten-vorsorgliche-massnahmen-sechs-standorten-erforderlich",
+"source": "Kanton Basel-Stadt",
+"when": "08:38",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "75f5eb83eac632f7",
+"title": "Vorschau auf die Dezembersession des Grossen Rates",
+"url": "https://www.bs.ch/medienmitteilungen/grosser-rat/2026-vorschau-auf-die-dezembersession-des-grossen-rates",
+"source": "Kanton Basel-Stadt",
+"when": "08:38",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "c80f69903892086b",
+"title": "Eine KI-Strategie für den Kanton Basel-Stadt",
+"url": "https://www.bs.ch/medienmitteilungen/2026-eine-ki-strategie-fuer-den-kanton-basel-stadt",
+"source": "Kanton Basel-Stadt",
+"when": "08:38",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
 },
 {
 "id": "8563512ca581b0e5",
@@ -5769,6 +5813,17 @@
 "excerpt": ""
 },
 {
+"id": "44e3a3a1b65daa0f",
+"title": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Nvidia verschiebt nach Huangs Affären die Veröffentlichung des Quartalsberichts",
+"url": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-chefjurist-bringt-jensen-huang-im-kongress-unter-druck-ld.10058640",
+"source": "NZZ",
+"when": "07:52",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/11/08/29548df6-42ba-463e-ba0b-d7d14aecb6b7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5305,5305,x1327,y0",
+"excerpt": ""
+},
+{
 "id": "59571e4771cf167b",
 "title": "OSZE-Konferenz in Lugano – Schmierereien bei Demo – überwiegend positive Bilanz",
 "url": "https://www.srf.ch/news/schweiz/osze-konferenz-in-lugano-schmierereien-bei-demo-ueberwiegend-positive-bilanz",
@@ -5789,66 +5844,11 @@
 "lang": "de",
 "image": null,
 "excerpt": "Das traditionelle Aescher Lokal im Dorf hat wieder geöffnet."
-},
-{
-"id": "42f47f8482a03daf",
-"title": "«Einstehen für Frau Fasnacht und die Frau an der Fasnacht»",
-"url": "https://bajour.ch/a/fraufasnacht-kaempft-auf-instagram-gegen-sexismus-an-der-basler-fasnacht",
-"source": "Bajour",
-"when": "Fri 20:20",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2425f-4b70-719a-a3ed-1a4e4897c737?quality=80&sig=eEmNbBrXbnfPPf23-CwQCoKTlbfSZ-5hM0xF6konhIc8FsiDM5DMg89jY6jpP34cNycqObXQjw17WjR6dPNjDQ",
-"excerpt": ""
-},
-{
-"id": "640fef96b177f2ef",
-"title": "«Die Leute glauben, das sei alles arrangiert»: Dieser Social-Media-Star erkennt den Basler «Bürgermeister» nicht",
-"url": "https://www.bazonline.ch/basel-aditotoro-kennt-hoechsten-basler-politiker-nicht-656421639927",
-"source": "Basler Zeitung",
-"when": "Fri 18:51",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/DNBBHvGKadC89VmWaB0baH.png",
-"excerpt": "Ein bekannter Basler Streamer filmte mit einem deutschen Kollegen im Rathaus. Dabei traf er unerwartet auf Conradin Cramer – was er aber nicht wusste."
-},
-{
-"id": "6b4e2501ee530841",
-"title": "Historische Einordnung – «Beim Thema Rechtsextremismus ist die Schweiz der Normalfall»",
-"url": "https://www.srf.ch/news/schweiz/historische-einordnung-beim-thema-rechtsextremismus-ist-die-schweiz-der-normalfall",
-"source": "SRF News",
-"when": "Fri 18:47",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/7569995.webp",
-"excerpt": "Rechtsextremismusexperte Skenderovic ordnet den Zoff zwischen der Jungen SVP und der Jungen Tat ein."
-},
-{
-"id": "aeb64fb5d78b95fb",
-"title": "Güterbahnhof Wolf in Basel: Balkone mit Blick auf den Bahnverkehr: So planen die SBB das neue Stadtquartier",
-"url": "https://www.bazonline.ch/gueterbahnhof-wolf-basel-260-neue-guenstige-wohnungen-geplant-495700803427",
-"source": "Basler Zeitung",
-"when": "Fri 18:01",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/2TvJBGbQKne8NmeTFaGsZ0.jpg",
-"excerpt": "Auf dem Güterbahnhof Wolf entstehen Hunderte Wohnungen. Diese neuen Gebäude sind geplant."
-},
-{
-"id": "20b2c8ef15683281",
-"title": "Brandfall",
-"url": "https://www.bs.ch/medienmitteilungen/2026-brandfall-23",
-"source": "Kanton Basel-Stadt",
-"when": "00:30",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "dadfd39763c48149"
+"lead": "92354d9e85b1e497"
 },
 {
 "id": "sport",
@@ -5950,17 +5950,6 @@
 "lang": "en",
 "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/tour-2028-gravel.jpg?width=1200",
 "excerpt": ""
-},
-{
-"id": "4c573fc4365e99a6",
-"title": "Gravel and a nod to Loulou: Tour de France start for 2028 announced",
-"url": "https://escapecollective.com/gravel-and-a-nod-to-loulou-tour-de-france-start-for-2028-announced/",
-"source": "Escape Collective",
-"when": "Fri 16:20",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
 }
 ]
 },
@@ -5968,6 +5957,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "51bbb44cb1914105",
+"title": "Hines Scores Career-High 22 In Setback At #4 Illinois",
+"url": "https://uconnhuskies.com/news/2026/12/4/mens-basketball-hines-scores-career-high-22-in-setback-at-4-illinois",
+"source": "UConn Huskies",
+"when": "04:15",
+"also": [],
+"lang": "en",
+"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Hines-1.png",
+"excerpt": ""
+},
 {
 "id": "3cdce3c9e31affc6",
 "title": "Injury Report Analysis: Patriots rule out three; Christian Elliss, Romeo Doubs among six questionable for Week 13 vs. Bills",
@@ -6039,13 +6039,24 @@
 },
 {
 "id": "1b858ee4cc010e47",
-"title": "Daniel King analyses game 9 of the match in Geneva",
+"title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
 "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
 "source": "ChessBase",
 "when": "Fri 23:04",
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133618_l200",
+"excerpt": ""
+},
+{
+"id": "454fb5470f9ad91e",
+"title": "Yakubboev Claims First In Four-Way Freestyle Friday Tie",
+"url": "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
+"source": "Chess.com",
+"when": "05:33",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2291825.f62e42e6.5000x5000o.06327ae03e99.png",
 "excerpt": ""
 },
 {
@@ -6060,6 +6071,19 @@
 "excerpt": ""
 },
 {
+"id": "53a3d69eacd5e96c",
+"title": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
+"url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/",
+"source": "FIDE",
+"when": "Thu 20:02",
+"also": [
+"The Week in Chess"
+],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WCM-2026-D08.jpg",
+"excerpt": ""
+},
+{
 "id": "81df3e858ac997ab",
 "title": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
 "url": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
@@ -6071,47 +6095,25 @@
 "excerpt": ""
 },
 {
-"id": "b3431f63783dcbf9",
-"title": "Statement by the FIDE Council",
-"url": "https://www.fide.com/statement-by-the-fide-council/",
-"source": "FIDE",
-"when": "Fri 20:57",
-"also": [],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
-"excerpt": ""
-},
-{
-"id": "96ee7160802c0349",
-"title": "Gukesh survives to fight another day after a wild game 9 - 9",
-"url": "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
-"source": "The Week in Chess",
-"when": "Fri 22:51",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
-"id": "5905c1e4b8988890",
-"title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
-"url": "https://en.chessbase.com/post/world-championship-2026-7",
-"source": "ChessBase",
-"when": "Thu 00:50",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133569_l200",
-"excerpt": ""
-},
-{
-"id": "a472b1bd40b8a77c",
-"title": "Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-"url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
+"id": "713bb43cf64aa4f6",
+"title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+"url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
 "source": "Chess.com",
-"when": "Thu 18:00",
+"when": "Fri 19:00",
 "also": [],
 "lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2288153.48e5ae0c.5000x5000o.e34d1461be7d.png",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2289185.ba106521.5000x5000o.48e1c6ca6e2c.png",
+"excerpt": ""
+},
+{
+"id": "b52f0020c332b2d0",
+"title": "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges",
+"url": "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
+"source": "Chess.com",
+"when": "04:02",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2290919.2f00c384.5000x5000o.89122d248e49.jpg",
 "excerpt": ""
 }
 ]
@@ -6163,14 +6165,36 @@
 "excerpt": "Traditional semantic models bring together the tables, relationships, and metrics..."
 },
 {
-"id": "fc3fbd7a6340db10",
-"title": "November sponsors-only newsletter",
-"url": "https://simonwillison.net/2026/Dec/4/november/",
+"id": "612884c096ee24c4",
+"title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+"url": "https://simonwillison.net/2026/Dec/4/talk-python/",
 "source": "Simon Willison",
-"when": "Fri 19:48",
+"when": "00:54",
 "also": [],
 "lang": "en",
 "image": null,
+"excerpt": ""
+},
+{
+"id": "79c0503031e5e446",
+"title": "Quoting Lawrence Lessig",
+"url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+"source": "Simon Willison",
+"when": "07:14",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "a74628f441a75ec7",
+"title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+"url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+"source": "Simon Willison",
+"when": "00:34",
+"also": [],
+"lang": "en",
+"image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
 "excerpt": ""
 },
 {
@@ -6194,28 +6218,6 @@
 "lang": "en",
 "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
 "excerpt": ""
-},
-{
-"id": "3726592b3ce34817",
-"title": "Warehouse and Product Analytics with SAP and Snowflake",
-"url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/sap-warehouse-product-analytics",
-"source": "Snowflake blog",
-"when": "Thu 21:58",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": "See how SAP and Snowflake zero-copy integration delivers live warehouse and product data for predictive inventory, BOM and fulfillment analytics."
-},
-{
-"id": "2942b7447e4b522a",
-"title": "Agentic supply chain: A new operating model for a volatile world",
-"url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
-"source": "McKinsey",
-"when": "Tue 01:00",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
 }
 ]
 }
@@ -6233,17 +6235,6 @@
 "title": null,
 "items": [
 {
-"id": "def78aa581766356",
-"title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
-"url": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
-"source": "Fierce Pharma",
-"when": "00:30",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/fiercepharma/1643640526/Genentech.jpg/Genentech.jpg?VersionId=cGoD932izo4L_HKmcWhhxWZimXGqNQ14",
-"excerpt": ""
-},
-{
 "id": "a541732d4df186f5",
 "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
 "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
@@ -6252,6 +6243,17 @@
 "also": [],
 "lang": "en",
 "image": "https://endpoints.news/wp-content/uploads/2021/11/Deciphera-website-tile-scaled.jpg",
+"excerpt": ""
+},
+{
+"id": "def78aa581766356",
+"title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+"url": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
+"source": "Fierce Pharma",
+"when": "00:30",
+"also": [],
+"lang": "en",
+"image": "https://qtxasset.com/quartz/qcloud5/media/image/fiercepharma/1643640526/Genentech.jpg/Genentech.jpg?VersionId=cGoD932izo4L_HKmcWhhxWZimXGqNQ14",
 "excerpt": ""
 },
 {
@@ -6310,20 +6312,20 @@
 "excerpt": ""
 },
 {
-"id": "1cbc0203e0b72a2f",
-"title": "Details about gene therapy death raise questions about brain-targeting approach",
-"url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+"id": "2210c005f48ce2db",
+"title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+"url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
 "source": "Endpoints News",
-"when": "Fri 16:00",
+"when": "Thu 17:16",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2026/09/aav_under_scrutiny_og.jpg",
+"image": "https://endpoints.news/wp-content/uploads/2025/03/News-Briefing-Social-and-Tile.jpg",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "def78aa581766356"
+"lead": "a541732d4df186f5"
 }
 ],
 "weather": {
@@ -6335,7 +6337,7 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 4,
-"lo": 0,
+"lo": -1,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 8,
@@ -6343,14 +6345,14 @@
 "sunrise": "08:00",
 "sunset": "16:39",
 "bar_l": 25,
-"bar_w": 33
+"bar_w": 42
 },
 "slots": [
 {
 "name": "Morning",
-"temp": 0,
-"icon": "⛅",
-"label": "Partly cloudy",
+"temp": 1,
+"icon": "☁️",
+"label": "Overcast",
 "rain_pct": 0
 },
 {
@@ -6362,9 +6364,9 @@
 },
 {
 "name": "Evening",
-"temp": 2,
-"icon": "🌫️",
-"label": "Fog",
+"temp": 1,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 }
 ],
@@ -6376,7 +6378,7 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 4,
-"lo": 0,
+"lo": -1,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 8,
@@ -6384,7 +6386,7 @@
 "sunrise": "08:00",
 "sunset": "16:39",
 "bar_l": 25,
-"bar_w": 33
+"bar_w": 42
 },
 {
 "date": "2026-12-06",
@@ -6396,11 +6398,11 @@
 "lo": -2,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 6,
+"wind": 7,
 "uv": 2,
 "sunrise": "08:02",
 "sunset": "16:38",
-"bar_l": 8,
+"bar_l": 17,
 "bar_w": 42
 },
 {
@@ -6409,7 +6411,7 @@
 "dm": "07.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 1,
+"hi": 0,
 "lo": -3,
 "rain_mm": 0,
 "rain_pct": 0,
@@ -6417,59 +6419,59 @@
 "uv": 2,
 "sunrise": "08:03",
 "sunset": "16:38",
-"bar_l": 0,
-"bar_w": 33
+"bar_l": 8,
+"bar_w": 25
 },
 {
 "date": "2026-12-08",
 "dow": "Tue",
 "dm": "08.12.",
-"label": "Freezing rain",
-"icon": "🌧️",
+"label": "Light snow",
+"icon": "🌨️",
 "hi": 0,
-"lo": -3,
-"rain_mm": 0,
-"rain_pct": 1,
-"wind": 3,
+"lo": -4,
+"rain_mm": 0.3,
+"rain_pct": 0,
+"wind": 2,
 "uv": 2,
 "sunrise": "08:04",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 25
+"bar_w": 33
 },
 {
 "date": "2026-12-09",
 "dow": "Wed",
 "dm": "09.12.",
-"label": "Freezing rain",
-"icon": "🌧️",
-"hi": 4,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 6,
 "lo": 0,
-"rain_mm": 8.2,
-"rain_pct": 46,
-"wind": 5,
-"uv": 1,
+"rain_mm": 6.6,
+"rain_pct": 57,
+"wind": 9,
+"uv": 0,
 "sunrise": "08:05",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 33
+"bar_l": 33,
+"bar_w": 50
 },
 {
 "date": "2026-12-10",
 "dow": "Thu",
 "dm": "10.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
-"lo": 4,
-"rain_mm": 17.0,
-"rain_pct": 58,
+"hi": 8,
+"lo": 6,
+"rain_mm": 11.0,
+"rain_pct": 60,
 "wind": 16,
-"uv": 0,
+"uv": 1,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 58,
-"bar_w": 42
+"bar_l": 83,
+"bar_w": 17
 },
 {
 "date": "2026-12-11",
@@ -6477,16 +6479,16 @@
 "dm": "11.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 9,
+"hi": 6,
 "lo": 3,
-"rain_mm": 5.7,
-"rain_pct": 51,
-"wind": 14,
-"uv": 1,
+"rain_mm": 15.1,
+"rain_pct": 58,
+"wind": 10,
+"uv": 0,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 50,
-"bar_w": 50
+"bar_l": 58,
+"bar_w": 25
 },
 {
 "date": "2026-12-12",
@@ -6494,54 +6496,54 @@
 "dm": "12.12.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 3,
-"lo": -1,
+"hi": 4,
+"lo": -2,
 "rain_mm": 0,
 "rain_pct": 46,
-"wind": 7,
+"wind": 13,
 "uv": 1,
 "sunrise": "08:07",
 "sunset": "16:38",
 "bar_l": 17,
-"bar_w": 33
+"bar_w": 50
 },
 {
 "date": "2026-12-13",
 "dow": "Sun",
 "dm": "13.12.",
-"label": "Overcast",
-"icon": "☁️",
+"label": "Fog",
+"icon": "🌫️",
 "hi": 2,
-"lo": -2,
+"lo": -3,
 "rain_mm": 0,
 "rain_pct": 28,
-"wind": 4,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:08",
 "sunset": "16:38",
 "bar_l": 8,
-"bar_w": 33
+"bar_w": 42
 },
 {
 "date": "2026-12-14",
 "dow": "Mon",
 "dm": "14.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
-"hi": 4,
-"lo": -3,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 2,
+"lo": -4,
 "rain_mm": 0,
 "rain_pct": 27,
-"wind": 5,
+"wind": 4,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 58
+"bar_w": 50
 }
 ],
-"lo": -3,
-"hi": 9
+"lo": -4,
+"hi": 8
 }
 }
 }
