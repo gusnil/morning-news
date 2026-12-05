@@ -5571,8 +5571,8 @@
 },
 "2026-12-05": {
 "date": "2026-12-05",
-"built_at": "2026-12-05T18:57:43.211194+00:00",
-"built_local": "19:57",
+"built_at": "2026-12-05T22:49:48.812458+00:00",
+"built_local": "23:49",
 "edition": "Evening",
 "feeds_ok": 54,
 "feeds_total": 55,
@@ -5587,6 +5587,23 @@
 "id": "world",
 "title": null,
 "items": [
+{
+"id": "162bc0057b17cfca",
+"title": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
+"url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+"source": "France 24",
+"when": "17:04",
+"also": [
+"Al Jazeera",
+"The Hindu",
+"DW",
+"BBC World",
+"SCMP"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/85cd6d82-c644-11f1-b8ef-77317c09f325/w:1024/p:16x9/000-D2NZ3T3.jpg",
+"excerpt": ""
+},
 {
 "id": "a5098db13b3decf3",
 "title": "Trump picks Waltz as press secretary despite Signal chat scandal",
@@ -5605,27 +5622,11 @@
 "excerpt": ""
 },
 {
-"id": "629aad391a2f0591",
-"title": "Live: US fighter jet downed over the Strait of Hormuz",
-"url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
-"source": "France 24",
-"when": "08:34",
-"also": [
-"Africanews",
-"DW",
-"BBC World",
-"SCMP"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/df3b4ee0-f07c-11f1-8618-3d6b480227b1/w:1024/p:16x9/AP23139803217652.jpg",
-"excerpt": ""
-},
-{
 "id": "c70dde38cf747d61",
-"title": "Pakistan says all attackers are dead in mining camp attack; eight hostages dead",
+"title": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
 "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
 "source": "The Hindu",
-"when": "18:55",
+"when": "19:37",
 "also": [
 "SCMP"
 ],
@@ -5660,19 +5661,6 @@
 "excerpt": ""
 },
 {
-"id": "6014398b9282c6ec",
-"title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
-"url": "http://www.africanews.com/2026/12/05/outgoing-ecb-chief-lagarde-named-world-economic-forum-chief/",
-"source": "Africanews",
-"when": "12:04",
-"also": [
-"Al Jazeera"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/02/16/12/640x360_cmsv2_a95dc48e-c925-503b-9ddd-9a6d9e824cf0-10021612.jpg?1796419254",
-"excerpt": "The World Economic Forum on Friday named outgoing European Central Bank president and former IMF managing director Christine Lagarde as its new chief"
-},
-{
 "id": "e756d063d1b642e3",
 "title": "Trump mocks California county, renames forest after John Wayne",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
@@ -5685,6 +5673,19 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/john-wayne-HD-thumb-1796446631.jpg?resize=1920%2C1080&quality=80",
 "excerpt": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne."
+},
+{
+"id": "6014398b9282c6ec",
+"title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
+"url": "http://www.africanews.com/2026/12/05/outgoing-ecb-chief-lagarde-named-world-economic-forum-chief/",
+"source": "Africanews",
+"when": "12:04",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/02/16/12/640x360_cmsv2_a95dc48e-c925-503b-9ddd-9a6d9e824cf0-10021612.jpg?1796419254",
+"excerpt": "The World Economic Forum on Friday named outgoing European Central Bank president and former IMF managing director Christine Lagarde as its new chief"
 },
 {
 "id": "a95e6eaa3f60e930",
@@ -5727,7 +5728,7 @@
 ]
 }
 ],
-"lead": "a5098db13b3decf3"
+"lead": "162bc0057b17cfca"
 },
 {
 "id": "basel",
@@ -5739,6 +5740,17 @@
 "id": "basel",
 "title": null,
 "items": [
+{
+"id": "94a8eb36340d5beb",
+"title": "Jungunternehmer aus Provinz – Dieses Start-up packt die Zahnarztpraxis in den Rollkoffer",
+"url": "https://www.srf.ch/news/schweiz/jungunternehmer-aus-provinz-dieses-start-up-packt-die-zahnarztpraxis-in-den-rollkoffer",
+"source": "SRF News",
+"when": "20:50",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/a84300.webp",
+"excerpt": "Das Start-up Dental Robotics aus Gossliwil SO will den Gang in die Praxis überflüssig machen – mit einem Rollkoffer."
+},
 {
 "id": "02a86a4908ad60c3",
 "title": "«Wetten, dass …?» – Das sind die Schweizer Wettkandidaten",
@@ -5773,17 +5785,6 @@
 "excerpt": "Der St.-Nikolaus-Umzug in Freiburg ist seit Generationen populär. Auch, weil er von den Jungen organisiert wird."
 },
 {
-"id": "33c24b381cc3bcbf",
-"title": "Erstmalige Auszahlung – 13. AHV: Was tun mit dem unverhofften Geldsegen?",
-"url": "https://www.srf.ch/news/schweiz/erstmalige-auszahlung-13-ahv-was-tun-mit-dem-unverhofften-geldsegen",
-"source": "SRF News",
-"when": "16:28",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/938785.webp",
-"excerpt": "In diesen Tagen wird die «Dreizehnte» erstmals ausbezahlt. SRF hat nachgefragt, was Pensionierte mit dem Geld machen."
-},
-{
 "id": "9ffc8acb1b893855",
 "title": "Führerausweis weg: 19-Jähriger baut in Läufelfingen unter Drogeneinfluss Autounfall",
 "url": "https://www.bazonline.ch/laeufelfingen-bl-19-jaehriger-baut-unter-drogen-autounfall-630052370304",
@@ -5795,6 +5796,50 @@
 "excerpt": "Der junge Mann fuhr kurz vor 00.45 Uhr auf der Unteren Hauensteinerstrasse in Richtung Hauenstein."
 },
 {
+"id": "48e514fdbcae0488",
+"title": "Bleiben Sie aktiv im Winter",
+"url": "https://www.bs.ch/medienmitteilungen/ed/2026-bleiben-sie-aktiv-im-winter",
+"source": "Kanton Basel-Stadt",
+"when": "23:49",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "997538e73c1ca606",
+"title": "Verdächtiges Ansprechen von Kindern",
+"url": "https://www.bs.ch/medienmitteilungen/2026-verdaechtiges-ansprechen-von-kindern-0",
+"source": "Kanton Basel-Stadt",
+"when": "23:49",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "a250663625edd701",
+"title": "Bewilligte Demonstration führt zu Sachbeschädigungen und Angriffen auf die Polizei",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-bewilligte-demonstration-fuehrt-zu-sachbeschaedigungen-und-angriffen-auf-die-polizei",
+"source": "Kanton Basel-Stadt",
+"when": "23:49",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/94b6142ef355ef7d6410997b3ffa3118885471ee/img-3063.jpg?h=08b866d1&itok=-rlh6RuN",
+"excerpt": ""
+},
+{
+"id": "60ec77f236c49200",
+"title": "Super League: Die Young Boys kommen Lugano näher",
+"url": "https://www.nzz.ch/sport/fussball/super-league-die-young-boys-kommen-lugano-naeher-ld.10084360",
+"source": "NZZ",
+"when": "23:28",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/05/17d5fdf4-0f2c-4e93-9e02-84ec8c23bc29.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4023,4023,x1006,y0",
+"excerpt": "YB hält den Druck auf Leader Lugano hoch. Die Tabellennachbarn Thun und Luzern trennen sich 3:3 und bleiben knapp hinter den Top 6 klassiert."
+},
+{
 "id": "4bdb521e3244ed03",
 "title": "Gestaltet von Herzog & de Meuron: Das «Basel Haus» in der Hauptpost ist eröffnet – und es lässt sich sehen",
 "url": "https://www.bazonline.ch/basel-tourismus-neues-basel-haus-in-der-hauptpost-eroeffnet-878809995977",
@@ -5804,55 +5849,11 @@
 "lang": "de",
 "image": "https://cdn.unitycms.io/images/AjiEVOlvaV98mUxHwBfd6t.jpg",
 "excerpt": "Das neue Besucherzentrum von Basel Tourismus ist Infopoint, Museum und Boutique in einem. Die Hauptattraktion ist ein 3D-Stadtmodell."
-},
-{
-"id": "4a797ec25a66ffed",
-"title": "Super-G in Beaver Creek: Nur Haaser schneller als Odermatt",
-"url": "https://www.nzz.ch/sport/super-g-in-beaver-creek-nur-haaser-schneller-als-odermatt-ld.10084268",
-"source": "NZZ",
-"when": "19:38",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/05/bb2b6a06-3506-477a-9645-925d6278c188.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2080,2080,x520,y0",
-"excerpt": ""
-},
-{
-"id": "109e51457135372a",
-"title": "Konditorei hässig: Kanton verbietet Verwendung des Wappens",
-"url": "https://www.20min.ch/story/basel-konditorei-bachmann-muss-kantonswappen-auf-pokalen-entfernen-103678849",
-"source": "20 Minuten Basel",
-"when": "19:33",
-"also": [],
-"lang": "de",
-"image": "https://image.20min.ch/2026/12/04/3a62fab3-26cc-4ef0-baaa-b6c1f0182b20.jpg?s=62258673245dceaf3b2ca737ac626339",
-"excerpt": "Die Konditorei Bachmann in Basel muss das Kantonswappen auf zwei Pokalen in einer Filiale entfernen. Der Kanton sagt, nur Behörden dürften es verwenden."
-},
-{
-"id": "5119280aba199a89",
-"title": "Fan der Woche ist «Noti»",
-"url": "https://bajour.ch/a/fan-der-woche-noti",
-"source": "Bajour",
-"when": "Fri 21:24",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a242ba-31f7-76d2-a988-d548eae28b29?quality=80&sig=bYu5s5BwgmGvdtPAqAIdYZ4BH7KZ9MPN6QJWW064YyB3RVgeFDFf8sskuMBwYplYWUHii8hng2WPazRDurz6Ag",
-"excerpt": ""
-},
-{
-"id": "c0a961029021b738",
-"title": "Neueröffnung im Jackson Pub",
-"url": "https://bajour.ch/a/neueroeffnung-im-aescher-jackson-pub",
-"source": "Bajour",
-"when": "Fri 20:22",
-"also": [],
-"lang": "de",
-"image": null,
-"excerpt": "Das traditionelle Aescher Lokal im Dorf hat wieder geöffnet."
 }
 ]
 }
 ],
-"lead": "02a86a4908ad60c3"
+"lead": "94a8eb36340d5beb"
 },
 {
 "id": "sport",
@@ -5900,6 +5901,17 @@
 "excerpt": "Norway’s Njål Pedersen is second, Belgium’s Lennert Teugels is third as three-time champion Osborne finishes 10th"
 },
 {
+"id": "5d6b8ef90c02910d",
+"title": "Something Smells Fishy: Victor Campanaerts Admits Nosehair Hoax at 2025 Vuelta",
+"url": "https://velo.outsideonline.com/road/victor-campanaerts-admits-nosehair-hoax/",
+"source": "Velo",
+"when": "20:21",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2284080379.jpg?width=1200",
+"excerpt": ""
+},
+{
 "id": "9c092855ff48db02",
 "title": "Soudal-Quick Step going to court over Pinarello-Q36.5's alleged poaching of Henrique Bravo",
 "url": "https://escapecollective.com/soudal-quick-step-going-to-court-over-pinarello-q36-5s-alleged-poaching-of-henrique-bravo/",
@@ -5931,17 +5943,6 @@
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
-},
-{
-"id": "6415cf7295171372",
-"title": "My Favorite Shoe of the Year Is One of the Cheapest in the WorldTour",
-"url": "https://velo.outsideonline.com/road/road-gear/review-quoc-pro-lace/",
-"source": "Velo",
-"when": "16:00",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Quoc-Pro-Lace-Cover.jpg?width=1200",
-"excerpt": ""
 }
 ]
 },
@@ -5949,6 +5950,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "fdddff105f0ef245",
+"title": "Roster Analysis: Patriots activate WR Romeo Doubs from injured reserve for Sunday's game vs. the Bills",
+"url": "https://www.patriots.com/news/roster-analysis-patriots-activate-wr-romeo-doubs-from-injured-reserve-for-sunday-s-game-vs-the-bills",
+"source": "Patriots.com",
+"when": "22:00",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/pukthyk9yikuykhxzufp.png",
+"excerpt": "Doubs (shoulder) is expected to return from a five-game absence vs the Bills on Sunday."
+},
 {
 "id": "1ad8faa1ae4881c5",
 "title": "VM-biljetten säkrad trots förlust",
@@ -5958,17 +5970,6 @@
 "also": [],
 "lang": "sv",
 "image": null,
-"excerpt": ""
-},
-{
-"id": "e074b5dbcf7ed347",
-"title": "Eli Raridon's first NFL touchdown delivered sign he prayed for before loss of his son",
-"url": "https://www.patriots.com/news/eli-raridon-s-first-nfl-touchdown-delivered-sign-he-prayed-for-before-loss-of-his-son",
-"source": "Patriots.com",
-"when": "16:05",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ju0t2hzleguwhsx77lke.png",
 "excerpt": ""
 },
 {
@@ -6052,6 +6053,17 @@
 "excerpt": ""
 },
 {
+"id": "2142654b63d444f1",
+"title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
+"url": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
+"source": "ChessBase",
+"when": "19:30",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133579_l200",
+"excerpt": ""
+},
+{
 "id": "647518dc1fc65fac",
 "title": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
 "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
@@ -6060,30 +6072,6 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D09-Handshake.jpg",
-"excerpt": ""
-},
-{
-"id": "1b858ee4cc010e47",
-"title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
-"url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
-"source": "ChessBase",
-"when": "Fri 23:04",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133618_l200",
-"excerpt": ""
-},
-{
-"id": "53a3d69eacd5e96c",
-"title": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
-"url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/",
-"source": "FIDE",
-"when": "Thu 20:02",
-"also": [
-"The Week in Chess"
-],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WCM-2026-D08.jpg",
 "excerpt": ""
 },
 {
@@ -6106,6 +6094,17 @@
 "also": [],
 "lang": "en",
 "image": "https://images.chesscomfiles.com/uploads/v1/news/2291825.f62e42e6.5000x5000o.06327ae03e99.png",
+"excerpt": ""
+},
+{
+"id": "b3431f63783dcbf9",
+"title": "Statement by the FIDE Council",
+"url": "https://www.fide.com/statement-by-the-fide-council/",
+"source": "FIDE",
+"when": "Fri 20:57",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
 "excerpt": ""
 },
 {
@@ -6398,15 +6397,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 3,
-"lo": -2,
+"lo": -1,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 6,
 "uv": 2,
 "sunrise": "08:02",
 "sunset": "16:38",
-"bar_l": 8,
-"bar_w": 42
+"bar_l": 17,
+"bar_w": 33
 },
 {
 "date": "2026-12-07",
@@ -6418,7 +6417,7 @@
 "lo": -3,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 6,
+"wind": 7,
 "uv": 2,
 "sunrise": "08:03",
 "sunset": "16:38",
@@ -6446,18 +6445,18 @@
 "date": "2026-12-09",
 "dow": "Wed",
 "dm": "09.12.",
-"label": "Light showers",
-"icon": "🌦️",
+"label": "Light snow",
+"icon": "🌨️",
 "hi": 5,
-"lo": 0,
-"rain_mm": 2.7,
-"rain_pct": 82,
-"wind": 16,
+"lo": -2,
+"rain_mm": 4.5,
+"rain_pct": 90,
+"wind": 18,
 "uv": 0,
 "sunrise": "08:05",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 42
+"bar_l": 8,
+"bar_w": 58
 },
 {
 "date": "2026-12-10",
@@ -6465,16 +6464,16 @@
 "dm": "10.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 8,
+"hi": 7,
 "lo": 5,
-"rain_mm": 1.3,
-"rain_pct": 85,
-"wind": 15,
+"rain_mm": 2.8,
+"rain_pct": 90,
+"wind": 14,
 "uv": 0,
 "sunrise": "08:06",
 "sunset": "16:38",
 "bar_l": 67,
-"bar_w": 25
+"bar_w": 17
 },
 {
 "date": "2026-12-11",
