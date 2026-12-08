@@ -5806,9 +5806,9 @@
 },
 "2026-12-08": {
 "date": "2026-12-08",
-"built_at": "2026-12-08T05:24:36.521102+00:00",
-"built_local": "06:24",
-"edition": "Morning",
+"built_at": "2026-12-08T10:53:38.966460+00:00",
+"built_local": "11:53",
+"edition": "Midday",
 "feeds_ok": 54,
 "feeds_total": 55,
 "sections": [
@@ -5823,34 +5823,85 @@
 "title": null,
 "items": [
 {
-"id": "1c6f91ffd54d3fe0",
-"title": "Israel: Who is Gadi Eisenkot?",
-"url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
-"source": "France 24",
-"when": "Mon 17:27",
-"also": [
-"Africanews",
-"The Hindu",
-"Al Jazeera",
-"DW",
-"SCMP"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/a777539c-f25b-11f1-99b2-bb901a9e300d/w:1024/p:16x9/Who-is-Gadi-Eisenkot.jpg",
-"excerpt": ""
-},
-{
 "id": "a00dd7e035a6c54d",
-"title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+"title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
 "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
 "source": "France 24",
 "when": "05:23",
 "also": [
-"DW"
+"DW",
+"BBC World"
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
 "excerpt": ""
+},
+{
+"id": "4766ff012ff6a817",
+"title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+"url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+"source": "France 24",
+"when": "Mon 23:52",
+"also": [
+"DW",
+"Al Jazeera",
+"SCMP"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/b94d4b0e-e549-11f1-9034-1bac47ab2f5d/w:1024/p:16x9/d13615008b57d94a226f74a7421468ebd77d149f.jpg",
+"excerpt": ""
+},
+{
+"id": "a9d86b27cb42a3d2",
+"title": "Iran’s foreign ministry mocks crash of US jet fighter near Strait of Hormuz",
+"url": "http://www.africanews.com/2026/12/07/irans-foreign-ministry-mocks-crash-of-us-jet-fighter-near-strait-of-hormuz/",
+"source": "Africanews",
+"when": "09:53",
+"also": [
+"BBC World"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/02/43/27/640x360_cmsv2_e8549244-8dbe-51b3-b87c-1c4176d0e91e-10024327.jpg?1796667497",
+"excerpt": ""
+},
+{
+"id": "7f6ea07cc6b0d3ea",
+"title": "Brazil proposes tax on Big Tech companies",
+"url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "09:30",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b17aee619-1796714214.jpg?resize=1920%2C1440",
+"excerpt": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings."
+},
+{
+"id": "793f9d08d959d5f7",
+"title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+"url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "08:51",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e954f1a-1796222613.jpg?resize=1920%2C1440",
+"excerpt": "More than 60 people were killed when student protests turned violent last week."
+},
+{
+"id": "e1cd3bf868ea71df",
+"title": "Australian man arrested on suspicion of spying for China",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "07:37",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796711789.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security."
 },
 {
 "id": "f43cde902739fb86",
@@ -5866,19 +5917,6 @@
 "excerpt": "The company has named Manish Sharma as his successor"
 },
 {
-"id": "df70fb8af7f528bf",
-"title": "Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz",
-"url": "http://www.africanews.com/2026/12/07/iran-mocks-us-after-f-16-fighter-jet-is-downed-by-american-friendly-fire-near-strait-of-ho/",
-"source": "Africanews",
-"when": "Mon 21:59",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/02/43/27/640x360_cmsv2_e8549244-8dbe-51b3-b87c-1c4176d0e91e-10024327.jpg?1796667497",
-"excerpt": ""
-},
-{
 "id": "05755bb144437e03",
 "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
 "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
@@ -5892,70 +5930,33 @@
 "excerpt": ""
 },
 {
-"id": "ac6d012315d9f617",
-"title": "Pix of the Day, 7th December 2026: Gambia's Barrow wins third presidential term",
-"url": "http://www.africanews.com/2026/12/07/pix-of-the-day-7th-december-2026-gambias-barrow-wins-third-presidential-term/",
+"id": "8e84534904fefe2f",
+"title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+"url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
 "source": "Africanews",
-"when": "Mon 14:38",
+"when": "Mon 12:09",
 "also": [
-"Al Jazeera"
+"The Hindu"
 ],
 "lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/02/33/53/640x360_cmsv2_87e5aba3-f83d-5f55-95c8-af435f05acf2-10023353.jpg?1796634894",
-"excerpt": ""
+"image": "https://images.euronews.com/articles/stories/10/02/30/71/640x360_cmsv2_14a517ca-274e-55ba-879d-417cd531e2fe-10023071.jpg?1796623380",
+"excerpt": "The leader of Israel's Yashar party Gadi Eisenkot says he's ready to present a minority government to parliament for its approval."
 },
 {
-"id": "c9614384f41fefaf",
-"title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-"url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
-"source": "The Hindu",
-"when": "Mon 06:01",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/3dx7dc/article71785691.ece/alternates/LANDSCAPE_1200/Schumer_Retirement_87846.jpg",
-"excerpt": "Schumer says he's stepping aside while Democrats are in a strong position; says he will use remaining months to push party's economic initiatives"
-},
-{
-"id": "7a18970bbbc95ad5",
-"title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-"url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Sun 22:07",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1920%2C1440",
-"excerpt": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition."
-},
-{
-"id": "01d3b93323072639",
-"title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-"url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "05:43",
-"also": [],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/09/AFP__20260921__C8V667M__v1__HighRes__AfghanistanPakistanConflict-1789976925.jpg?resize=1920%2C1440",
-"excerpt": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes."
-},
-{
-"id": "a8a0d178228fb50c",
-"title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
-"url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
+"id": "5941745fb4fe47a9",
+"title": "Activist Mel Flores, after ICE dragged him out of his home: ‘We didn’t let them intimidate us’",
+"url": "https://english.elpais.com/usa/2026-12-08/activist-mel-flores-after-ice-dragged-him-out-of-his-home-we-didnt-let-them-intimidate-us.html",
 "source": "El País English",
-"when": "Mon 22:12",
+"when": "11:37",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/W2T5SNNQQZISLFLGYGTQC3UUFI.jpg?auth=d944cd5eef2c50db0dd847930b23e5747203cd384ccfc5faa194c8fcb1e922fa",
-"excerpt": "The federal administration wants to approve a bigger budget for the Pentagon. Lawmakers have until Friday to agree on a short-term extension"
+"image": "https://images.english.elpais.com/resizer/v2/5DF63YWA45DFJESGMT5EI7BJ54.jpg?auth=59865cdbfc5a6f82ca08877da177a76ad5205558cf65e4ebcf41d61a276813d0",
+"excerpt": ""
 }
 ]
 }
 ],
-"lead": "1c6f91ffd54d3fe0"
+"lead": "a00dd7e035a6c54d"
 },
 {
 "id": "basel",
@@ -5968,119 +5969,121 @@
 "title": null,
 "items": [
 {
-"id": "bdd5b0eaf480d9d8",
-"title": "Mehr Miete ohne Grund: «Asoziale» Vermieter­taktik in Basel: «Wir nehmen das ernst», sagt der Stadt­entwickler",
-"url": "https://www.bazonline.ch/wohnschutz-basel-vermieter-erhoehen-mieten-ohne-renovation-886307282370",
+"id": "c527b3112359c993",
+"title": "Rochade bei Basler FDP: Grossrat Johannes Barth tritt zurück – das sind die Gründe",
+"url": "https://www.bazonline.ch/johannes-barth-tritt-als-basler-fdp-grossrat-zurueck-839832809073",
 "source": "Basler Zeitung",
-"when": "06:12",
-"also": [],
+"when": "11:06",
+"also": [
+"Bajour"
+],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/2Y_dIOdcadfBEMuK1jqWnj.jpg",
-"excerpt": "Manche Vermieter erhöhen die Miete stark, ohne die Wohnung auch nur ein bisschen zu modernisieren. Ein Fehlanreiz des Wohnschutzes?"
+"image": "https://cdn.unitycms.io/images/DBlsuIlm4VMBkXPnf7pMVw.jpg",
+"excerpt": "FDP-Politiker kann neue berufliche Aufgaben nicht mehr mit seinem Mandat vereinbaren. Seinen Sitz übernimmt die kantonale Parteipräsidentin Tamara Hunziker."
 },
 {
-"id": "8aa19394fabf19ed",
-"title": "Bundesratsersatzwahl – Tessiner Chiesa auf dem SVP-Ticket – Romandie bleibt skeptisch",
-"url": "https://www.srf.ch/news/schweiz/bundesratswahl/bundesratsersatzwahl-tessiner-chiesa-auf-dem-svp-ticket-romandie-bleibt-skeptisch",
+"id": "1f5c00bcd55c0d66",
+"title": "Brand in St. Gallen – Mehrere Verletzte bei Wohnungsbrand im Linsebühl",
+"url": "https://www.srf.ch/news/schweiz/brand-in-st-gallen-mehrere-verletzte-bei-wohnungsbrand-im-linsebuehl",
 "source": "SRF News",
-"when": "05:47",
+"when": "11:52",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/85d0ab4.webp",
-"excerpt": "Die SVP hievt den Tessiner Marco Chiesa aufs Bundesratsticket, doch das besänftigt die Romandie nur wenig."
+"image": "https://www.srf.ch/static/cms/images//320ws/747596d.webp",
+"excerpt": "Bei einem Wohnungsbrand in St.Gallen erlitten acht Personen Rauchgasvergiftungen. Der Einsatz dauert an."
 },
 {
-"id": "4babdd9f68225c11",
-"title": "Nach Bundesratsticket-Debakel – Was sind die grossen Baustellen der SVP?",
-"url": "https://www.srf.ch/news/schweiz/bundesratswahl/nach-bundesratsticket-debakel-was-sind-die-grossen-baustellen-der-svp",
-"source": "SRF News",
-"when": "05:46",
+"id": "311b3f8bee79f51b",
+"title": "Psychiatrie Baselland: Lohnverhandlungen gescheitert",
+"url": "https://bajour.ch/a/psychiatrie-baselland-lohnverhandlungen-gescheitert",
+"source": "Bajour",
+"when": "11:28",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/2f777dc.webp",
-"excerpt": "Das Drama um das Bundesratsticket reiht sich ein in eine Reihe von Problemen, mit denen die SVP zu kämpfen hat."
+"image": null,
+"excerpt": "Die Personalverbände lehnen das Angebot von 0,9 Prozent ab und sprechen von einem anhaltenden Reallohnverlust für die Angestellten."
+},
+{
+"id": "e06d2a6ec40e0788",
+"title": "Auch StadtBonBasel betroffen: Finma stellt Geschenkgutscheine unter Geldwäschereiverdacht",
+"url": "https://www.bazonline.ch/finma-geschenkbons-als-geldwaescherei-kritik-von-gewerbe-913318272685",
+"source": "Basler Zeitung",
+"when": "11:22",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/CqQLyQV-KZI9owPhdpGlKk.jpg",
+"excerpt": "Läden, die Bons verkaufen, müssen neuerdings strenge Regeln der Finanzmarktaufsicht beachten. Die Detailhändler wehren sich dagegen."
+},
+{
+"id": "74cac0ed18d99658",
+"title": "Fernwärme am Hirzbodenweg: Mehr Bäume und weniger Parkplätze im Gellert-Quartier",
+"url": "https://www.bazonline.ch/basel-gellert-hirzbodenweg-wird-gruener-6-parkplaetze-fallen-weg-576512584279",
+"source": "Basler Zeitung",
+"when": "10:55",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/6cuqNoG7KWn8UKeWGp9zCl.jpg",
+"excerpt": "Neue Fernwärmeleitungen sollen am Hirzbodenweg entstehen. Gleichzeitig gibt es mehr Bäume und weniger Parkplätze."
+},
+{
+"id": "22a74e174f5b7dc5",
+"title": "Fünf neue Bäume: Hirzbodenweg wird grüner",
+"url": "https://bajour.ch/a/hirzbodenweg-wird-gruener-fuenf-neue-baeume-geplant",
+"source": "Bajour",
+"when": "10:33",
+"also": [],
+"lang": "de",
+"image": "https://media-bajour.wepublish.cloud/01a254fc-3da4-7619-80f4-916e263c9928?quality=80&sig=UnFheB6phzQyDKTCN8vJ1qJ_JGw-XaOEiwaXReCzFy5NCK9utcKVhodH6Fe1golMq9aQ3kvkMWnomy2L7Xz_Dw",
+"excerpt": "Im Gellert-Quartier sollen acht Versickerungsmulden und fünf neue Bäume künftig für mehr Schatten und Kühlung sorgen."
+},
+{
+"id": "91502bfa14b17449",
+"title": "Weiterhin Unterstützung für Burkina Faso",
+"url": "https://bajour.ch/a/weiterhin-unterstuetzung-fuer-burkina-faso",
+"source": "Bajour",
+"when": "08:51",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Ein Antrag während der Gemeindeversammlung sorgte dafür, dass die Unterstützung für Burkina Faso gleich bleibt."
 },
 {
 "id": "78eb06aba7ea2c64",
 "title": "Parlament verschärft Strafe – So verhindern Sie, dass Ihr Velo verschwindet",
 "url": "https://www.srf.ch/news/schweiz/parlament-verschaerft-strafe-so-verhindern-sie-dass-ihr-velo-verschwindet",
 "source": "SRF News",
-"when": "05:46",
+"when": "07:52",
 "also": [],
 "lang": "de",
 "image": "https://www.srf.ch/static/cms/images//320ws/1cf813d.webp",
 "excerpt": "Teure E-Bikes, wertvolles Zubehör: Mit diesen fünf Tipps machen Sie Langfingern das Leben schwer."
 },
 {
-"id": "bcb9276fe747012a",
-"title": "Adventsfotorätsel: Wo ist das?: Türchen 8: Zwei Konkurrenten teilen sich ein Gebäude",
-"url": "https://www.bazonline.ch/adventsraetsel-basel-wo-stand-dieses-gebaeude-bis-1902-834175418654",
-"source": "Basler Zeitung",
-"when": "05:00",
+"id": "4babdd9f68225c11",
+"title": "Nach Bundesratsticket-Debakel – Was sind die grossen Baustellen der SVP?",
+"url": "https://www.srf.ch/news/schweiz/bundesratswahl/nach-bundesratsticket-debakel-was-sind-die-grossen-baustellen-der-svp",
+"source": "SRF News",
+"when": "07:03",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/7fsG6MJsKVVBtusFuxc6Yo.jpg",
-"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+"image": "https://www.srf.ch/static/cms/images//320ws/2f777dc.webp",
+"excerpt": "Das Drama um das Bundesratsticket reiht sich ein in eine Reihe von Problemen, mit denen die SVP zu kämpfen hat."
 },
 {
-"id": "7ddfe9c37563cda2",
-"title": "Pickles richtig aufbewahren",
-"url": "https://bajour.ch/a/pickles-richtig-aufbewahren",
-"source": "Bajour",
-"when": "02:43",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a25351-bd6f-7480-8d9a-3837e6805e9d?quality=80&sig=6TqpXstYtl0tBku4PSQejRybqhKOsSOxUimMRhgMJz0wOyKVsCEai5QiLcTDJadcqDUd4MW9NqU33bbgtxCIBA",
-"excerpt": ""
-},
-{
-"id": "a006de272b000af0",
-"title": "Grieder-Schwestern",
-"url": "https://bajour.ch/a/grieder-schwestern",
-"source": "Bajour",
-"when": "02:18",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2533a-d96c-768a-b143-62d332bfa5ee?quality=80&sig=d2x_-FAJxUOEIdKHfLwkvhgA1p2Z2g2zQdLakzX8N76KJ78Pg5KqEZekSRl0M4a31gED9gArAfKMHyOk-qT-BQ",
-"excerpt": ""
-},
-{
-"id": "3e8c5f2e3b56cca7",
-"title": "Basta will Standesreferendum",
-"url": "https://bajour.ch/a/gegen-mercosur-freihandelsabkommen-basta-will-standesreferendum",
-"source": "Bajour",
-"when": "02:00",
-"also": [],
-"lang": "de",
-"image": null,
-"excerpt": "Wenn acht Kantone mitmachen, müsste Vorlage an die Urne kommen."
-},
-{
-"id": "a08cf56de09a5244",
-"title": "Regierungsrat gratuliert Katja Christ zur Wahl als Nationalratspräsidentin",
-"url": "https://www.bs.ch/medienmitteilungen/2026-regierungsrat-gratuliert-katja-christ-zur-wahl-als-nationalratspraesidentin",
+"id": "a80fedd2f8b4e689",
+"title": "Frau aus Rhein gerettet",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-frau-aus-rhein-gerettet",
 "source": "Kanton Basel-Stadt",
-"when": "06:24",
+"when": "11:53",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/e8fbdd0dfa35420f51585c44b015050be879683b/foto-wahl-katja-christ.jpg?h=eb99be28&itok=DWrmIXo9",
-"excerpt": ""
-},
-{
-"id": "c77282a5dcbaf33e",
-"title": "Erster Förderaufruf für Forschungskooperationen Life Sciences",
-"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-erster-foerderaufruf-fuer-forschungskooperationen-life-sciences",
-"source": "Kanton Basel-Stadt",
-"when": "06:24",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/5c83b84a27b4cbc75db0914a9ef0b0a899f6bc28/forschungskooperationen.png?h=fff5d2cc&itok=-p44Mdm0",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "bdd5b0eaf480d9d8"
+"lead": "c527b3112359c993"
 },
 {
 "id": "sport",
@@ -6092,6 +6095,17 @@
 "id": "cycling",
 "title": "Cycling",
 "items": [
+{
+"id": "791e325ed946af23",
+"title": "Tour Dominator to Cycle-Pacer: Miguel Induráin Brings Big Palmarés and a Trash Bag to Valencia Marathon",
+"url": "https://velo.outsideonline.com/news/miguel-indurain-paces-lead-women-at-valencia-marathon/",
+"source": "Velo",
+"when": "11:22",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/nike.png?width=1200",
+"excerpt": ""
+},
 {
 "id": "964052a3b402cc45",
 "title": "Benoît Cosnefroy the latest pro to get knocked off his bike by a driver",
@@ -6105,7 +6119,7 @@
 },
 {
 "id": "757cfa20f88e8e60",
-"title": "Anna Shackley returns to Canyon-SRAM in sports director role that provides 'purpose that's allowed me to stay in the sport'",
+"title": "Anna Shackley heads to Canyon-SRAM in sports director role that provides 'purpose that's allowed me to stay in the sport'",
 "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/anna-shackley-returns-to-canyon-sram-in-sports-director-role-that-provides-purpose-thats-allowed-me-to-stay-in-the-sport/",
 "source": "Cyclingnews",
 "when": "Mon 20:31",
@@ -6126,6 +6140,17 @@
 "excerpt": "The Crackerjack kids' helmet ticked all the boxes with my own mini tester, and comes with a load of safety features, including a very cool built-in LED light"
 },
 {
+"id": "08f82e22aeda7901",
+"title": "'It went very badly from the start' – Frenchman runs entire 266km of Paris-Roubaix in two days",
+"url": "https://www.cyclingweekly.com/news/frenchman-runs-entire-266km-of-paris-roubaix-in-two-days",
+"source": "Cycling Weekly",
+"when": "11:39",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/u4xZFz2Q2vTPTw5SEdHvVC-1920-80.jpg",
+"excerpt": "Running influencer Gaspard 'Gaspacho' Degryse drank Red Bull from his shoe on completing the Monument"
+},
+{
 "id": "bbe31ad7df928721",
 "title": "Unfortunately, the Big Chungus Wheels Are Very Good",
 "url": "https://velo.outsideonline.com/gravel/gravel-gear/big-chungus-ascent-gravel-wheels-review/",
@@ -6135,28 +6160,6 @@
 "lang": "en",
 "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Big-Chungus-9.jpg?width=1200",
 "excerpt": ""
-},
-{
-"id": "9640e2267d2ca2dc",
-"title": "Schachmann reportedly leaves XEFI training camp with eye toward signing elsewhere",
-"url": "https://escapecollective.com/schachmann-reportedly-leaves-xefi-training-camp-with-eye-toward-signing-elsewhere/",
-"source": "Escape Collective",
-"when": "Mon 20:49",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
-},
-{
-"id": "56cc77be1068c409",
-"title": "Seixas plans return to Strade Bianche and Tirreno-Adriatico debut",
-"url": "https://escapecollective.com/seixas-plans-return-to-strade-bianche-and-tirreno-adriatico-debut/",
-"source": "Escape Collective",
-"when": "Mon 19:42",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
 }
 ]
 },
@@ -6165,15 +6168,15 @@
 "title": "Teams",
 "items": [
 {
-"id": "4cde67070bf9a79b",
-"title": "Daniel Anderssons svar efter fys-attacken mot MFF",
-"url": "https://www.sydsvenskan.se/sport/daniel-anderssons-svar-efter-fys-attacken-mot-mff/",
+"id": "b80d1f2d7907734f",
+"title": "Svenska cupen-lottning – se vilka lag som MFF och FCR får möta",
+"url": "https://livesport.expressen.se/livestream/s-lottning-svenska-cupen-gruppspel-2027-004uy",
 "source": "Sydsvenskan",
-"when": "06:15",
+"when": "11:51",
 "also": [],
 "lang": "sv",
-"image": "https://static.bonniernews.se/ba/47efeabd-184c-454e-8124-aa705beec522.jpeg?crop=3200%2C1800%2Cx0%2Cy0&width=1200&format=pjpg&auto=avif",
-"excerpt": "Greger Andrijevski sågade klubbens utveckling."
+"image": null,
+"excerpt": "Livestreamad lottning av damernas och herrarnas gruppspel i…"
 },
 {
 "id": "e79a56167130b5cc",
@@ -6243,7 +6246,7 @@
 "items": []
 }
 ],
-"lead": "964052a3b402cc45"
+"lead": "791e325ed946af23"
 },
 {
 "id": "chess",
@@ -6255,6 +6258,17 @@
 "id": "chess",
 "title": null,
 "items": [
+{
+"id": "1efc2dff2ac9305e",
+"title": "Gukesh and Sindarov commanding Staunton pieces: the modern version of a timeless classic",
+"url": "https://www.fide.com/gukesh-and-sindarov-commanding-staunton-pieces-the-modern-version-of-a-timeless-classic/",
+"source": "FIDE",
+"when": "10:00",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/Staunton-Gukesh-Sindarov.jpg",
+"excerpt": ""
+},
 {
 "id": "2dc92f101ea66dad",
 "title": "Daniel King analyses Gukesh's first victory in Geneva",
@@ -6300,19 +6314,6 @@
 "excerpt": ""
 },
 {
-"id": "b3cf51c91fb86648",
-"title": "Salesforce FIDE World Championship Match 2026, Game 10: Gukesh misses a chance to strike back",
-"url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
-"source": "FIDE",
-"when": "Sun 23:20",
-"also": [
-"Lichess"
-],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WCM-2026-D10.jpg",
-"excerpt": ""
-},
-{
 "id": "eb5701e26bf67ba1",
 "title": "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm",
 "url": "https://en.chessbase.com/post/world-championship-2026-10",
@@ -6321,6 +6322,17 @@
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133644_l200",
+"excerpt": ""
+},
+{
+"id": "ac9dcb6323dd6022",
+"title": "WCC 2026 Round 11: Gukesh Strikes Back",
+"url": "https://lichess.org/@/Lichess/blog/wcc-2026-round-11-gukesh-strikes-back/KYzdBwr5",
+"source": "Lichess",
+"when": "06:23",
+"also": [],
+"lang": "en",
+"image": "https://image.lichess.org/display?fmt=webp&h=550&op=thumbnail&path=wtvwp7agrqer.webp&w=880&sig=dc7a2bd2e8f8c7bbea351690e9400fb9d398e093",
 "excerpt": ""
 },
 {
@@ -6333,22 +6345,11 @@
 "lang": "en",
 "image": null,
 "excerpt": ""
-},
-{
-"id": "25c67174c8775e48",
-"title": "16th XTX Markets London Chess Classic 2026 - Games and Results",
-"url": "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
-"source": "The Week in Chess",
-"when": "Mon 10:52",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "2dc92f101ea66dad"
+"lead": "1efc2dff2ac9305e"
 },
 {
 "id": "ai",
@@ -6438,14 +6439,14 @@
 "excerpt": ""
 },
 {
-"id": "9fe78d1815959d56",
-"title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-"url": "https://simonwillison.net/2026/Dec/7/llm/",
+"id": "20f6e2688d0f9861",
+"title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+"url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
 "source": "Simon Willison",
-"when": "00:57",
+"when": "Sun 00:57",
 "also": [],
 "lang": "en",
-"image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+"image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
 "excerpt": ""
 }
 ]
@@ -6463,6 +6464,17 @@
 "id": "rd",
 "title": null,
 "items": [
+{
+"id": "6141e124afa69caf",
+"title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
+"url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+"source": "Endpoints News",
+"when": "11:44",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2023/05/share-price-drop-shutterstock-watermark.jpg",
+"excerpt": ""
+},
 {
 "id": "0022a7da4bed23b4",
 "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
@@ -6519,14 +6531,14 @@
 "excerpt": ""
 },
 {
-"id": "c1aa0a5fb649f7a3",
-"title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
-"url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
-"source": "Endpoints News",
-"when": "Mon 16:46",
+"id": "7e09dc94177d2bf5",
+"title": "Cytokinetics inks global licensing deal for Myqorzo worth up to $585M",
+"url": "https://www.fiercepharma.com/pharma/cytokinetics-inks-global-licensing-deal-myqorzo-worth-half-billion-dollars",
+"source": "Fierce Pharma",
+"when": "11:53",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2025/03/News-Briefing-Social-and-Tile.jpg",
+"image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-1408214543.jpg?VersionId=uoIkikC2leHIjPHePhExjmCAKh93tcDw",
 "excerpt": ""
 },
 {
@@ -6539,22 +6551,11 @@
 "lang": "en",
 "image": "https://qtxasset.com/quartz/qcloud5/media/image/light-box-g292bb5374_1920.jpg?VersionId=aKm7kVqEpcx0HkiH5c_Y159wJe.1ePbU",
 "excerpt": ""
-},
-{
-"id": "ef92b973179e7484",
-"title": "New report provides first EU-level analysis of antimicrobial use by animal species",
-"url": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
-"source": "EMA",
-"when": "Mon 22:10",
-"also": [],
-"lang": "en",
-"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2025-12/2025-12_ESUAvet%20report_WEB_Square.png.webp?itok=AV7qjUs0",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "0022a7da4bed23b4"
+"lead": "6141e124afa69caf"
 }
 ],
 "weather": {
@@ -6574,12 +6575,12 @@
 "sunrise": "08:04",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 25
+"bar_w": 19
 },
 "slots": [
 {
 "name": "Morning",
-"temp": -1,
+"temp": -2,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 0
@@ -6593,7 +6594,7 @@
 },
 {
 "name": "Evening",
-"temp": 1,
+"temp": 0,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 0
@@ -6615,41 +6616,41 @@
 "sunrise": "08:04",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 25
+"bar_w": 19
 },
 {
 "date": "2026-12-09",
 "dow": "Wed",
 "dm": "09.12.",
-"label": "Light snow",
+"label": "Snow",
 "icon": "🌨️",
-"hi": 4,
+"hi": 5,
 "lo": -1,
-"rain_mm": 7.2,
-"rain_pct": 100,
-"wind": 5,
+"rain_mm": 8.0,
+"rain_pct": 98,
+"wind": 4,
 "uv": 0,
 "sunrise": "08:05",
 "sunset": "16:38",
-"bar_l": 8,
-"bar_w": 42
+"bar_l": 6,
+"bar_w": 38
 },
 {
 "date": "2026-12-10",
 "dow": "Thu",
 "dm": "10.12.",
-"label": "Light showers",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 9,
-"lo": 3,
-"rain_mm": 15.2,
+"hi": 10,
+"lo": 5,
+"rain_mm": 17.6,
 "rain_pct": 100,
-"wind": 25,
+"wind": 22,
 "uv": 0,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 42,
-"bar_w": 50
+"bar_l": 44,
+"bar_w": 31
 },
 {
 "date": "2026-12-11",
@@ -6657,122 +6658,122 @@
 "dm": "11.12.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
-"lo": 3,
-"rain_mm": 6.4,
-"rain_pct": 95,
-"wind": 23,
-"uv": 1,
+"hi": 8,
+"lo": 2,
+"rain_mm": 3.8,
+"rain_pct": 97,
+"wind": 19,
+"uv": 0,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 42,
-"bar_w": 50
+"bar_l": 25,
+"bar_w": 38
 },
 {
 "date": "2026-12-12",
 "dow": "Sat",
 "dm": "12.12.",
-"label": "Light rain",
-"icon": "🌦️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 5,
-"lo": 1,
-"rain_mm": 0.3,
-"rain_pct": 23,
-"wind": 9,
+"lo": -1,
+"rain_mm": 0,
+"rain_pct": 38,
+"wind": 5,
 "uv": 2,
 "sunrise": "08:07",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 33
+"bar_l": 6,
+"bar_w": 38
 },
 {
 "date": "2026-12-13",
 "dow": "Sun",
 "dm": "13.12.",
-"label": "Thunderstorm",
-"icon": "⛈️",
-"hi": 10,
-"lo": 4,
-"rain_mm": 19.0,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 6,
+"lo": -2,
+"rain_mm": 2.6,
 "rain_pct": 53,
-"wind": 16,
+"wind": 5,
 "uv": 0,
 "sunrise": "08:08",
 "sunset": "16:38",
-"bar_l": 50,
+"bar_l": 0,
 "bar_w": 50
 },
 {
 "date": "2026-12-14",
 "dow": "Mon",
 "dm": "14.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 10,
-"lo": 5,
-"rain_mm": 9.9,
+"label": "Rain",
+"icon": "🌧️",
+"hi": 11,
+"lo": 6,
+"rain_mm": 13.5,
 "rain_pct": 55,
-"wind": 8,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 58,
-"bar_w": 42
+"bar_l": 50,
+"bar_w": 31
 },
 {
 "date": "2026-12-15",
 "dow": "Tue",
 "dm": "15.12.",
-"label": "Light drizzle",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 6,
-"lo": 0,
-"rain_mm": 0.9,
+"hi": 14,
+"lo": 2,
+"rain_mm": 4.3,
 "rain_pct": 39,
-"wind": 17,
+"wind": 8,
 "uv": 0,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 17,
-"bar_w": 50
+"bar_l": 25,
+"bar_w": 75
 },
 {
 "date": "2026-12-16",
 "dow": "Wed",
 "dm": "16.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 6,
-"lo": 0,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 9,
+"lo": 1,
 "rain_mm": 0,
 "rain_pct": 11,
 "wind": 8,
-"uv": 1,
+"uv": 2,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 17,
+"bar_l": 19,
 "bar_w": 50
 },
 {
 "date": "2026-12-17",
 "dow": "Thu",
 "dm": "17.12.",
-"label": "Light drizzle",
-"icon": "🌦️",
-"hi": 8,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 10,
 "lo": 1,
-"rain_mm": 0.6,
+"rain_mm": 0,
 "rain_pct": 36,
-"wind": 7,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 25,
-"bar_w": 58
+"bar_l": 19,
+"bar_w": 56
 }
 ],
 "lo": -2,
-"hi": 10
+"hi": 14
 }
 }
 }
