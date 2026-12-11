@@ -5780,8 +5780,8 @@
 },
 "2026-12-11": {
 "date": "2026-12-11",
-"built_at": "2026-12-11T03:51:10.520512+00:00",
-"built_local": "04:51",
+"built_at": "2026-12-11T08:12:46.167031+00:00",
+"built_local": "09:12",
 "edition": "Morning",
 "feeds_ok": 52,
 "feeds_total": 55,
@@ -5803,14 +5803,28 @@
 "source": "France 24",
 "when": "Thu 21:54",
 "also": [
+"Africanews",
 "The Hindu",
 "DW",
 "Al Jazeera",
-"Africanews",
 "El País English"
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/aebf26f0-f4d8-11f1-8e2b-f11af202405b/w:1024/p:16x9/0e2767eb900087a52eebef506efb373c3faaead6.jpg",
+"excerpt": ""
+},
+{
+"id": "e447ec3eaa09e6bd",
+"title": "Thai PM survives no-confidence vote",
+"url": "https://www.thehindu.com/news/international/thai-pm-survives-no-confidence-vote/article71802965.ece",
+"source": "The Hindu",
+"when": "08:04",
+"also": [
+"Al Jazeera",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/rgm49b/article71803117.ece/alternates/LANDSCAPE_1200/2026-12-11T062540Z_1374140171_RC2F5PAVMUGW_RTRMADP_3_THAILAND-POLITICS.JPG",
 "excerpt": ""
 },
 {
@@ -5827,30 +5841,31 @@
 "excerpt": ""
 },
 {
-"id": "98094504ce5a09c8",
-"title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-"url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+"id": "3c97e230ebfc3146",
+"title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+"url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
 "source": "France 24",
-"when": "Thu 23:15",
+"when": "Thu 17:11",
 "also": [
-"The Hindu"
+"Al Jazeera",
+"Africanews"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/e220958a-f4e5-11f1-9312-79671445f994/w:1024/p:16x9/EN-20261210-223113-224121-CS.jpg",
+"image": "https://s.france24.com/media/display/28ef8326-f4b0-11f1-af96-79671445f994/w:1024/p:16x9/AP26344486764164.jpg",
 "excerpt": ""
 },
 {
-"id": "512d919117556350",
-"title": "Trump says will extend China trade truce",
-"url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
-"source": "The Hindu",
-"when": "Thu 18:42",
+"id": "fa8db5b64c857cec",
+"title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "02:19",
 "also": [
-"SCMP"
+"BBC World"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/ap0is5/article71801284.ece/alternates/LANDSCAPE_1200/Trump_34141.jpg",
-"excerpt": ""
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796951977.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis."
 },
 {
 "id": "2e10d32f1ddc4194",
@@ -5867,16 +5882,29 @@
 "excerpt": "Kush Patel reportedly met with the head of FSB in the first visit by an FBI director to Russia since 2013."
 },
 {
-"id": "e28788be4a4f6474",
-"title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-"url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+"id": "5c0574ebd195d77a",
+"title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+"url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
 "source": "The Hindu",
-"when": "Thu 18:25",
+"when": "Thu 18:46",
 "also": [
-"Africanews"
+"BBC World"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/2d646b/article71801209.ece/alternates/LANDSCAPE_1200/2026-12-09T175947Z_909416271_RC2U2PARUFTP_RTRMADP_3_IRAN-CRISIS-SAUDI-MOOD.JPG",
+"image": "https://th-i.thgim.com/public/incoming/yqjqd4/article71801296.ece/alternates/LANDSCAPE_1200/2026-12-10T140126Z_1131559937_RC21ROA2WYRF_RTRMADP_3_NEW-YORK-TIME-PERSON-OF-THE-YEAR.JPG",
+"excerpt": ""
+},
+{
+"id": "512d919117556350",
+"title": "Trump says will extend China trade truce",
+"url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+"source": "The Hindu",
+"when": "Thu 18:42",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/ap0is5/article71801284.ece/alternates/LANDSCAPE_1200/Trump_34141.jpg",
 "excerpt": ""
 },
 {
@@ -5891,32 +5919,6 @@
 "lang": "en",
 "image": "https://images.euronews.com/articles/stories/10/02/86/05/640x360_cmsv2_4984f1f7-bcad-5f19-b764-5f95faf08328-10028605.jpg?1796898919",
 "excerpt": "South African human rights lawyer and former UN human rights chief Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo, Norway on Thursday."
-},
-{
-"id": "e00f43589018d1f6",
-"title": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Thu 14:59",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796911184.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "Police in Ecuador have recovered around 10 crocodiles from a property linked to the criminal gang Las Aguilas in Milagro"
-},
-{
-"id": "dcc1f6d16ae05a16",
-"title": "North Korea fires ballistic missiles into sea for second straight day",
-"url": "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
-"source": "The Hindu",
-"when": "Thu 13:11",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/j7m50h/article71799520.ece/alternates/LANDSCAPE_1200/2026-12-10T005454Z_1967181956_RC2BVOASIF9C_RTRMADP_3_SOUTHKOREA-USA-NUCLEAR.JPG",
-"excerpt": "South Korea's Joint Chiefs of Staff said several missiles flew from North Korea's capital region more than 900 kilometres toward the country's eastern waters"
 },
 {
 "id": "b5179d69f3bf40fd",
@@ -5945,6 +5947,94 @@
 "title": null,
 "items": [
 {
+"id": "351ffb46f8b22d10",
+"title": "Unfall in Muttenz: Beim Schänzlitunnel verliert ein Autofahrer in der Kurve die Kontrolle",
+"url": "https://www.bazonline.ch/muttenz-skoda-prallt-nach-schaenzlitunnel-in-stuetzmauer-386314145258",
+"source": "Basler Zeitung",
+"when": "08:12",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/DBEiLXSTqc68Q6YHSMWuzP.jpg",
+"excerpt": "Der 44-Jährige prallte mit seinem Skoda in eine Stützmauer. Er überstand den Unfall am Donnerstagnachmittag unverletzt."
+},
+{
+"id": "a30b0c6bfaa74151",
+"title": "Angriff an Basler 1.-Mai-Demo 2023: Nach Tritten gegen Polizisten erhöht die Richterin die Strafe",
+"url": "https://www.bazonline.ch/1-mai-2023-strafgericht-basel-verurteilt-26-jaehrigen-470238321930",
+"source": "Basler Zeitung",
+"when": "08:04",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/47TefadhKQxA9bjFvzMZwx.jpg",
+"excerpt": "Die Verteidigung bezweifelte, dass die Aufnahmen den 26-Jährigen zeigen. Doch die Richterin sah den Beweis und ging über die Strafe im Strafbefehl hinaus."
+},
+{
+"id": "dd48022dad6d6f8e",
+"title": "Bevölkerungsschutz – Kanton Bern testet Einstellhallen als Drohnenbunker für Pendler",
+"url": "https://www.srf.ch/news/schweiz/bevoelkerungsschutz-kanton-bern-testet-einstellhallen-als-drohnenbunker-fuer-pendler",
+"source": "SRF News",
+"when": "07:53",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/4f7f81.webp",
+"excerpt": "Schutz auch für Pendler: Bern testet Parkhäuser als schnelle Notunterkünfte im Ernstfall – Vorreiter ist Thun."
+},
+{
+"id": "8e735afb49820665",
+"title": "Steuerschulden und AHV – SVP Aargau fordert Nationalrat Alois Huber zum Rücktritt auf",
+"url": "https://www.srf.ch/news/schweiz/steuerschulden-und-ahv-svp-aargau-fordert-nationalrat-alois-huber-zum-ruecktritt-auf",
+"source": "SRF News",
+"when": "06:36",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/53be3d.webp",
+"excerpt": "Wegen seiner Schulden hat die SVP Aargau ihrem Nationalrat Alois Huber das Vertrauen entzogen."
+},
+{
+"id": "6e2365ba4bda1950",
+"title": "Der Baslerstab, zweiter Teil: Conradin Cramer hat angerufen, und im Wallis schüttelt man den Kopf",
+"url": "https://www.bazonline.ch/wappengesetz-basel-stadt-sucht-loesung-mit-swiss-bakery-trophy-506616405746",
+"source": "Basler Zeitung",
+"when": "06:03",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/38QDyyQeKP28nN9sWVlzMs.jpg",
+"excerpt": "Die Confiserie Bachmann an der Schifflände hat Auszeichnungen ausgestellt, die gegen das eidgenössische Wappengesetz verstossen. Eine Lösung zeichnet sich ab."
+},
+{
+"id": "3db6215d62501d4e",
+"title": "Ein Jahr nach dem Horrorsturz – Michelle Gisin: «Wieso ich?»",
+"url": "https://www.srf.ch/sendungen/unterhaltungssendungen/ein-jahr-nach-dem-horrorsturz-michelle-gisin-wieso-ich",
+"source": "SRF News",
+"when": "06:00",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/c48513.webp",
+"excerpt": "Erst kämpft sie gegen die Folgen des Sturzes, dann gegen die Zweifel. Schliesslich findet Michelle Gisin ihren Frieden."
+},
+{
+"id": "7aacfe5b9c6f4924",
+"title": "Vier Clubs treiben eigene Ballsportarena voran",
+"url": "https://bajour.ch/a/vier-clubs-treiben-eigene-ballsportarena-voran",
+"source": "Bajour",
+"when": "05:24",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Sm’Aesch-Pfeffingen, Unihockey Basel Regio, die Birstal Starwings und der RTV Basel haben dafür die Genossenschaft Ballsportarena beider Basel gegründet."
+},
+{
+"id": "f0f32c7bae1b0850",
+"title": "Die Popologin gibt Tipps",
+"url": "https://bajour.ch/a/die-popologin-gibt-tipps",
+"source": "Bajour",
+"when": "04:52",
+"also": [],
+"lang": "de",
+"image": "https://media-bajour.wepublish.cloud/01a2633a-717b-755d-b2ce-e2fc5b06bc17?quality=80&sig=cKzHo-_Ht0AeCGqduQ8SqXCDN6_PRGa_FOdhi1IM7uP7AtBFwRSdWYtRYofWQjauHukj7jjmazWFoJQ47yajCA",
+"excerpt": ""
+},
+{
 "id": "2ffc1f35b23791dc",
 "title": "Florian Fasel",
 "url": "https://bajour.ch/a/florian-fasel",
@@ -5956,108 +6046,20 @@
 "excerpt": ""
 },
 {
-"id": "2b7af85d3d7a0c3c",
-"title": "Wegen Schuldenbergs – SVP Aargau fordert Nationalrat Alois Huber zum Rücktritt auf",
-"url": "https://www.srf.ch/news/schweiz/wegen-schuldenbergs-svp-aargau-fordert-nationalrat-alois-huber-zum-ruecktritt-auf",
-"source": "SRF News",
-"when": "04:21",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/f5e2dd.webp",
-"excerpt": "Wegen seiner Schulden hat die SVP Aargau ihrem Nationalrat Alois Huber das Vertrauen entzogen."
-},
-{
-"id": "b3aa8baae5440294",
-"title": "Braucht Basel einen eigenen Wasserwerfer?",
-"url": "https://bajour.ch/a/braucht-basel-einen-eigenen-wasserwerfer",
-"source": "Bajour",
-"when": "02:00",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2614e-f508-772e-bfa6-8b25a29c766b?quality=80&sig=gRmEqhecgmbpdaYn02UAMg1aJecXKfKkuXRvUT5YaGhjEZe6pAWQ3nKt4bHGhlyNrtHsxoE1FevxmNoJMsiCDw",
-"excerpt": ""
-},
-{
-"id": "35039521dc99af97",
-"title": "Kampf gegen hohe Prämien: Engelberger und Jourdan mit Ansage: «Wir müssen Entscheide der Ärzte stärker hinterfragen»",
-"url": "https://www.bazonline.ch/patientenfreizuegigkeit-beide-basel-halten-daran-fest-456121165107",
-"source": "Basler Zeitung",
-"when": "Thu 18:56",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/AnURqLCJqNG8tnALB38jfv.jpg",
-"excerpt": "Die Gesundheitsdirektoren von Basel-Stadt und Baselland wollen gegen die Kostenexplosion vorgehen. Die Patientenfreizügigkeit bleibt erhalten."
-},
-{
-"id": "e2cf6cfc7e3cf564",
-"title": "Hallensport in Basel – Basler Sportvereine wollen eigene Sporthalle bauen",
-"url": "https://www.srf.ch/news/schweiz/hallensport-in-basel-basler-sportvereine-wollen-eigene-sporthalle-bauen",
-"source": "SRF News",
-"when": "Thu 18:31",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/8662f5.webp",
-"excerpt": "Vier regionale Sportvereine wollen mit einer neu gegründeten Genossenschaft die Hallennot in der Region Basel beenden."
-},
-{
-"id": "208758cc55c42bd2",
-"title": "Festnahme nach Einbruchversuch",
-"url": "https://www.bs.ch/medienmitteilungen/2026-festnahme-nach-einbruchversuch-0",
+"id": "5b2435883340d3b1",
+"title": "Fünf Personen nach unbewilligter Demonstration angehalten",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-fuenf-personen-nach-unbewilligter-demonstration-angehalten",
 "source": "Kanton Basel-Stadt",
-"when": "04:51",
+"when": "09:12",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "6b481b82b99512e5",
-"title": "Zum Ende der Tigermückensaison 2026: Jetzt Fortpflanzungszyklus unterbrechen",
-"url": "https://www.bs.ch/medienmitteilungen/gd/2026-zum-ende-der-tigermueckensaison-2026-jetzt-fortpflanzungszyklus-unterbrechen",
-"source": "Kanton Basel-Stadt",
-"when": "04:51",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "95c87a402470686f",
-"title": "Kunst, Kultur und Nachtschwärmerei: Der Vorverkauf für die Museumsnacht Basel ist gestartet",
-"url": "https://www.bs.ch/medienmitteilungen/pd/2026-kunst-kultur-und-nachtschwaermerei-der-vorverkauf-fuer-die-museumsnacht-basel-ist-gestartet",
-"source": "Kanton Basel-Stadt",
-"when": "04:51",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/2e8a9c055f3b549603c3c02ff743e6150cd31d5e/museumsnacht-basel-2026-kunstmuseum-basel-foto-c-damaris-tha.jpg?h=806a44a9&itok=ejmeX4bq",
-"excerpt": ""
-},
-{
-"id": "58e71f640b6510f6",
-"title": "Weihnachten in Basel: Noch kein Weihnachtsgeschenk? In diesen Basler Läden warten 24 Ideen",
-"url": "https://www.bazonline.ch/geschenkideen-in-basel-24-tipps-fuer-weihnachten-193466267898",
-"source": "Basler Zeitung",
-"when": "Thu 18:14",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/DVKa-fXF4zz9b_8dxKZisP.jpg",
-"excerpt": "Damit Sie die Muse noch rechtzeitig vor Heiligabend küsst: Hier finden Sie Inspiration fürs Schenken."
-},
-{
-"id": "85c4607f0672632c",
-"title": "Neue BLKB-Chefin: «Wir fahren keine Low-Cost-Strategie, sondern bieten persönlichen Service»",
-"url": "https://www.bazonline.ch/alexandra-scriba-blkb-ist-eine-solide-kantonalbank-419203925041",
-"source": "Basler Zeitung",
-"when": "Thu 18:02",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/971T3PU44t3BC1GJE1iBZs.jpg",
+"image": "https://media.bs.ch/og_image/931694889a9bfef85e29960a18134d8ce9bda93a/img-3078.jpg?h=08b866d1&itok=yEkDWJLd",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "2ffc1f35b23791dc"
+"lead": "351ffb46f8b22d10"
 },
 {
 "id": "sport",
@@ -6093,6 +6095,17 @@
 "lang": "en",
 "image": "https://cdn.mos.cms.futurecdn.net/uapxJtcUXmr7krxvRwHyFB-1920-80.jpg",
 "excerpt": "New support centre in Utah and key staff shared from MTB World Cup programme among changes to 'push the limits of gravel'"
+},
+{
+"id": "322501a1925131af",
+"title": "The UCI Gala was a two-hour fever dream",
+"url": "https://escapecollective.com/the-uci-gala-was-a-two-hour-fever-dream/",
+"source": "Escape Collective",
+"when": "08:47",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/CORVOS_00039537-017.jpg",
+"excerpt": "AKA, I watched the UCI Gala so you don't have to."
 },
 {
 "id": "9b13fa2a4fe4678f",
@@ -6148,17 +6161,6 @@
 "lang": "en",
 "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Matt-Shapiro-25-scaled-e1796931839554.jpg?width=1200",
 "excerpt": ""
-},
-{
-"id": "a15a89ec37585169",
-"title": "The Dynaplug Racer Pro Is the Silver Bullet Gift Every Cyclist Can Use",
-"url": "https://velo.outsideonline.com/gravel/gravel-gear/dynaplug-racer-pro-gift/",
-"source": "Velo",
-"when": "Thu 20:34",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/11/Dynaplug-Pro-e1796929548536.jpg?width=1200",
-"excerpt": ""
 }
 ]
 },
@@ -6166,6 +6168,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "4b7469660d161900",
+"title": "Game Observations: 8 takeaways from the Patriots loss to the Vikings on Thursday Night Football in Week 14",
+"url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-loss-to-the-vikings-on-thursday-night-football-in-week-14",
+"source": "Patriots.com",
+"when": "08:02",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ngxvc41isjhjczq128sm.jpg",
+"excerpt": "The Patriots drop to 7-6 on the season following a 10-9 loss to the Vikings on Thursday night."
+},
 {
 "id": "986266eaf25d1e4d",
 "title": "No. 20 UConn Hosts No. 5 Kansas On Saturday Night",
@@ -6176,17 +6189,6 @@
 "lang": "en",
 "image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/CM9_2354.JPG",
 "excerpt": ""
-},
-{
-"id": "04fe394eade36568",
-"title": "Week 14 Inactives: Vikings at Patriots",
-"url": "https://www.patriots.com/news/week-14-inactives-vikings-at-patriots",
-"source": "Patriots.com",
-"when": "00:45",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/nnnrj9mfrx93og3q29hn.png",
-"excerpt": "The New England Patriots and Minnesota Vikings announce the following inactive players ahead of their NFL Week 14 game on December 10, 2026."
 },
 {
 "id": "b11f6e6020b4e6e4",
@@ -6420,14 +6422,14 @@
 "excerpt": ""
 },
 {
-"id": "ebee82b1298c226c",
-"title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-"url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-"source": "Simon Willison",
-"when": "00:29",
+"id": "421c4810529c0b15",
+"title": "The more AI can do, the more purpose matters",
+"url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+"source": "McKinsey",
+"when": "01:00",
 "also": [],
 "lang": "en",
-"image": "https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg",
+"image": null,
 "excerpt": ""
 }
 ]
@@ -6445,6 +6447,17 @@
 "id": "rd",
 "title": null,
 "items": [
+{
+"id": "d84c004d5cccc6f1",
+"title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+"url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+"source": "Endpoints News",
+"when": "Wed 19:05",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2025/03/Belen-Garijo-Merck-KGaA-Getty-social21.jpg",
+"excerpt": ""
+},
 {
 "id": "5588e88180eab3a3",
 "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
@@ -6468,14 +6481,14 @@
 "excerpt": ""
 },
 {
-"id": "d84c004d5cccc6f1",
-"title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-"url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-"source": "Endpoints News",
-"when": "Wed 19:05",
+"id": "9bdab3fcc6570efd",
+"title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+"url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+"source": "BioPharma Dive",
+"when": "Wed 15:32",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2025/03/Belen-Garijo-Merck-KGaA-Getty-social21.jpg",
+"image": "https://imgproxy.divecdn.com/lCGDBG38nwFKYdd3iVd3c2boHyxdZMNC7_KBq8VxrSU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjc2NTkyNDM2LmpwZw==.webp",
 "excerpt": ""
 },
 {
@@ -6487,17 +6500,6 @@
 "also": [],
 "lang": "en",
 "image": "https://imgproxy.divecdn.com/idsdMAHsPbXObDUtQW2qRG7uveBUVv6HCTn9NTtlDOI/g:nowe:0:0/c:1207:682/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgzOTIxNzkzLmpwZw==.webp",
-"excerpt": ""
-},
-{
-"id": "9bdab3fcc6570efd",
-"title": "A gene therapy biotech debuts with a MASH-targeting treatment",
-"url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
-"source": "BioPharma Dive",
-"when": "Wed 15:32",
-"also": [],
-"lang": "en",
-"image": "https://imgproxy.divecdn.com/lCGDBG38nwFKYdd3iVd3c2boHyxdZMNC7_KBq8VxrSU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjc2NTkyNDM2LmpwZw==.webp",
 "excerpt": ""
 },
 {
@@ -6514,7 +6516,7 @@
 ]
 }
 ],
-"lead": "5588e88180eab3a3"
+"lead": "d84c004d5cccc6f1"
 }
 ],
 "weather": {
@@ -6527,26 +6529,26 @@
 "icon": "🌦️",
 "hi": 9,
 "lo": 3,
-"rain_mm": 1.6,
+"rain_mm": 1.7,
 "rain_pct": 100,
 "wind": 18,
 "uv": 1,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 36,
-"bar_w": 43
+"bar_l": 25,
+"bar_w": 50
 },
 "slots": [
 {
 "name": "Morning",
-"temp": 7,
+"temp": 8,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 78
 },
 {
 "name": "Afternoon",
-"temp": 7,
+"temp": 6,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 95
@@ -6568,30 +6570,30 @@
 "icon": "🌦️",
 "hi": 9,
 "lo": 3,
-"rain_mm": 1.6,
+"rain_mm": 1.7,
 "rain_pct": 100,
 "wind": 18,
 "uv": 1,
 "sunrise": "08:06",
 "sunset": "16:38",
-"bar_l": 36,
-"bar_w": 43
+"bar_l": 25,
+"bar_w": 50
 },
 {
 "date": "2026-12-12",
 "dow": "Sat",
 "dm": "12.12.",
-"label": "Light rain",
-"icon": "🌦️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 6,
-"lo": -1,
-"rain_mm": 0.2,
+"lo": 0,
+"rain_mm": 0,
 "rain_pct": 3,
-"wind": 8,
+"wind": 6,
 "uv": 2,
 "sunrise": "08:07",
 "sunset": "16:38",
-"bar_l": 7,
+"bar_l": 0,
 "bar_w": 50
 },
 {
@@ -6601,32 +6603,32 @@
 "label": "Light showers",
 "icon": "🌦️",
 "hi": 9,
-"lo": -2,
-"rain_mm": 2.3,
+"lo": 0,
+"rain_mm": 4.0,
 "rain_pct": 95,
-"wind": 9,
+"wind": 14,
 "uv": 0,
 "sunrise": "08:08",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 79
+"bar_w": 75
 },
 {
 "date": "2026-12-14",
 "dow": "Mon",
 "dm": "14.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
-"lo": 8,
-"rain_mm": 11.7,
+"hi": 8,
+"lo": 6,
+"rain_mm": 8.0,
 "rain_pct": 68,
-"wind": 18,
+"wind": 6,
 "uv": 0,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 71,
-"bar_w": 14
+"bar_l": 50,
+"bar_w": 17
 },
 {
 "date": "2026-12-15",
@@ -6634,16 +6636,16 @@
 "dm": "15.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 12,
-"lo": 3,
+"hi": 11,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 33,
-"wind": 8,
+"wind": 5,
 "uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 36,
-"bar_w": 64
+"bar_l": 17,
+"bar_w": 75
 },
 {
 "date": "2026-12-16",
@@ -6654,84 +6656,84 @@
 "hi": 7,
 "lo": 2,
 "rain_mm": 0,
-"rain_pct": 2,
-"wind": 7,
+"rain_pct": 1,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 29,
-"bar_w": 36
+"bar_l": 17,
+"bar_w": 42
 },
 {
 "date": "2026-12-17",
 "dow": "Thu",
 "dm": "17.12.",
-"label": "Light drizzle",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 10,
-"lo": 1,
-"rain_mm": 1.2,
-"rain_pct": 28,
-"wind": 13,
+"hi": 8,
+"lo": 2,
+"rain_mm": 1.5,
+"rain_pct": 34,
+"wind": 7,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 21,
-"bar_w": 64
+"bar_l": 17,
+"bar_w": 50
 },
 {
 "date": "2026-12-18",
 "dow": "Fri",
 "dm": "18.12.",
-"label": "Drizzle",
-"icon": "🌦️",
+"label": "Fog",
+"icon": "🌫️",
 "hi": 10,
-"lo": 4,
-"rain_mm": 9.8,
+"lo": 3,
+"rain_mm": 0,
 "rain_pct": 53,
-"wind": 32,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:12",
 "sunset": "16:39",
-"bar_l": 43,
-"bar_w": 43
+"bar_l": 25,
+"bar_w": 58
 },
 {
 "date": "2026-12-19",
 "dow": "Sat",
 "dm": "19.12.",
-"label": "Drizzle",
+"label": "Light drizzle",
 "icon": "🌦️",
-"hi": 10,
-"lo": 6,
-"rain_mm": 6.2,
+"hi": 12,
+"lo": 5,
+"rain_mm": 1.4,
 "rain_pct": 57,
-"wind": 32,
+"wind": 26,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
-"bar_l": 57,
-"bar_w": 29
+"bar_l": 42,
+"bar_w": 58
 },
 {
 "date": "2026-12-20",
 "dow": "Sun",
 "dm": "20.12.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 7,
-"lo": 4,
-"rain_mm": 13.6,
+"label": "Drizzle",
+"icon": "🌦️",
+"hi": 9,
+"lo": 2,
+"rain_mm": 6.8,
 "rain_pct": 53,
-"wind": 24,
+"wind": 17,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:40",
-"bar_l": 43,
-"bar_w": 21
+"bar_l": 17,
+"bar_w": 58
 }
 ],
-"lo": -2,
+"lo": 0,
 "hi": 12
 }
 }
