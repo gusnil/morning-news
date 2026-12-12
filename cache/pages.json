@@ -5782,8 +5782,8 @@
 },
 "2026-12-12": {
 "date": "2026-12-12",
-"built_at": "2026-12-12T03:44:30.203911+00:00",
-"built_local": "04:44",
+"built_at": "2026-12-12T08:25:26.188980+00:00",
+"built_local": "09:25",
 "edition": "Morning",
 "feeds_ok": 52,
 "feeds_total": 55,
@@ -5799,34 +5799,48 @@
 "title": null,
 "items": [
 {
-"id": "5bde757ec189248d",
-"title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
-"url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+"id": "2ce7e3bf79b1e5e8",
+"title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+"url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
 "source": "France 24",
-"when": "Fri 11:04",
+"when": "03:07",
 "also": [
 "Al Jazeera",
-"The Hindu",
-"Africanews",
 "DW",
+"BBC World",
+"SCMP",
 "El País English"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/6cf9b9ee-f549-11f1-9c53-efe0e62d6892/w:1024/p:16x9/EN-20261211-101047-101255-CS.jpg",
+"image": "https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg",
 "excerpt": ""
 },
 {
-"id": "ca3bdcad91a18a06",
-"title": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
-"url": "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time",
+"id": "15600eff2680f12a",
+"title": "Massive blast at Serbian explosives factory injures many, forces evacuations",
+"url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
 "source": "France 24",
-"when": "Fri 16:32",
+"when": "08:26",
 "also": [
-"SCMP"
+"The Hindu",
+"DW"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/1981870e-f56e-11f1-9b55-f11af202405b/w:1024/p:16x9/EN-20261211-144013-144157-CS.jpg",
+"image": "https://s.france24.com/media/display/84b7985a-f5fb-11f1-b7a8-efe0e62d6892/w:1024/p:16x9/AFP-20261212-E2B62J3-v1-HighRes-HugeBlastHeardNearSerbianExplosivesFacility.jpg",
 "excerpt": ""
+},
+{
+"id": "eef1775b2a31ec39",
+"title": "India’s Modi faces Sikh protesters at Toronto rally",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "07:39",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-modi-protest-1112-1797057339.png?resize=1920%2C1080&quality=80",
+"excerpt": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada."
 },
 {
 "id": "17e168f661602868",
@@ -5868,19 +5882,6 @@
 "excerpt": "New Israeli prime minister is leading a politically disparate coalition government."
 },
 {
-"id": "9fd326a625a0a3b9",
-"title": "Japan deploys long-range missiles near Russia",
-"url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
-"source": "The Hindu",
-"when": "Fri 18:22",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/32wgr2/article71805451.ece/alternates/LANDSCAPE_1200/Japan_Koreas_Tensions_44256.jpg",
-"excerpt": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack"
-},
-{
 "id": "9ea426c903ad78f4",
 "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
 "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
@@ -5895,17 +5896,18 @@
 "excerpt": "The young macaque shot to stardom after he was seen clinging to a plush orangutan toy from IKEA for comfort at a zoo in Ichikawa outside Tokyo"
 },
 {
-"id": "d206a58dbe851651",
-"title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
-"url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Fri 14:52",
+"id": "e447ec3eaa09e6bd",
+"title": "Thai PM survives no-confidence vote",
+"url": "https://www.thehindu.com/news/international/thai-pm-survives-no-confidence-vote/article71802965.ece",
+"source": "The Hindu",
+"when": "Fri 11:10",
 "also": [
-"DW"
+"Al Jazeera",
+"SCMP"
 ],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1bf3e2-1796994018.jpg?resize=1920%2C1440",
-"excerpt": "The 12-year-old male tiger, known as T37, broke out of his enclosure at Arignar Anna Zoological Park in southern India."
+"image": "https://th-i.thgim.com/public/incoming/rgm49b/article71803117.ece/alternates/LANDSCAPE_1200/2026-12-11T062540Z_1374140171_RC2F5PAVMUGW_RTRMADP_3_THAILAND-POLITICS.JPG",
+"excerpt": ""
 },
 {
 "id": "d9889c6752016f38",
@@ -5919,20 +5921,20 @@
 "excerpt": ""
 },
 {
-"id": "705185f7f5aea09c",
-"title": "US pressures Cuba’s leaders to accept exile or risk an invasion",
-"url": "https://english.elpais.com/international/2026-12-11/us-pressures-cubas-leaders-to-accept-exile-or-risk-an-invasion.html",
+"id": "015e6403b9a039a2",
+"title": "Valle de Bravo, a ‘magical town’ besieged by law enforcement where fear still reigns: ‘La Familia Michoacana is still here’",
+"url": "https://english.elpais.com/international/2026-12-12/valle-de-bravo-a-magical-town-besieged-by-law-enforcement-where-fear-still-reigns-la-familia-michoacana-is-still-here.html",
 "source": "El País English",
-"when": "Fri 18:02",
+"when": "05:00",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936",
+"image": "https://images.english.elpais.com/resizer/v2/QMKTGNFC4NBHLDFAECOT2P5PWU.jpg?auth=52970836eeb64a7eb3e12cfa5d0a3f695b4c54eb92c07932d08d237e4c899716",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "5bde757ec189248d"
+"lead": "2ce7e3bf79b1e5e8"
 },
 {
 "id": "basel",
@@ -5945,121 +5947,119 @@
 "title": null,
 "items": [
 {
-"id": "098dd07e7de196ea",
-"title": "Gegen Cyberangriffe – Schweizer Energiebranche gründet Cybersicherheitszentrum",
-"url": "https://www.srf.ch/news/schweiz/gegen-cyberangriffe-schweizer-energiebranche-gruendet-cybersicherheitszentrum",
+"id": "7828b551b944b25b",
+"title": "Öffentlicher Verkehr – Der Fahrplanwechsel steht an – das ändert sich",
+"url": "https://www.srf.ch/news/schweiz/oeffentlicher-verkehr-der-fahrplanwechsel-steht-an-das-aendert-sich",
 "source": "SRF News",
-"when": "Fri 21:36",
+"when": "08:28",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/e5bc99.webp",
-"excerpt": "Der Verein soll die Zusammenarbeit stärken und die Energieversorgung besser vor digitalen Angriffen schützen."
+"image": "https://www.srf.ch/static/cms/images//320ws/61dbdc.webp",
+"excerpt": "Am 13. Dezember gilt der neue Schweizer ÖV-Fahrplan. Das sind die wichtigsten Änderungen."
 },
 {
-"id": "4e95891821a5ecc8",
-"title": "EU Debatte – Zwischenfragen lähmen EU-Debatte, nun gibt es zwei Nachtschichten",
-"url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten",
+"id": "c1c5534055b418aa",
+"title": "Freude am Schnee – Expertin: «Schneesport ist keine Selbstverständlichkeit mehr»",
+"url": "https://www.srf.ch/news/schweiz/freude-am-schnee-expertin-schneesport-ist-keine-selbstverstaendlichkeit-mehr",
 "source": "SRF News",
-"when": "Fri 21:01",
+"when": "08:26",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/58cad9.webp",
-"excerpt": "Wegen Zwischenfragen der SVP hinkt die EU-Debatte im Nationalrat dem Zeitplan hinterher. Jetzt reagiert das Parlament."
+"image": "https://www.srf.ch/static/cms/images//320ws/23542e.webp",
+"excerpt": "Anna Mehr-Wallebohr von der Hochschule Luzern hat für «Go Snow» eine Untersuchung zu Schneesportlagern gemacht."
 },
 {
-"id": "a1bee2341fe495d2",
-"title": "Pionier der Schweizer Musik – «Stubete Gäng»-Mitglied Hans Hassler im Alter von 81 gestorben",
-"url": "https://www.srf.ch/news/schweiz/pionier-der-schweizer-musik-stubete-gaeng-mitglied-hans-hassler-im-alter-von-81-gestorben",
-"source": "SRF News",
-"when": "Fri 20:22",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/62568d.webp",
-"excerpt": "Ob Jazz, Klassik oder Volksmusik: Am Dienstag ist der Musiker gestorben und hinterlässt ein musikalisches Vermächtnis."
-},
-{
-"id": "c9f3a86a9a28a375",
-"title": "Jahresrückblick der Kantonspolizei: Basler Polizei schafft die Trendwende beim Personal",
-"url": "https://www.bazonline.ch/kantonspolizei-basel-49-neue-polizisten-rekord-seit-2012-730204393927",
+"id": "1a5e578114736556",
+"title": "Pro Natura in der Kritik: «Schlimmer als die Zeugen Jehovas»: Aufdringliche Werber verärgern Gundeli-Bewohner",
+"url": "https://www.bazonline.ch/pro-natura-aufdringliche-werber-im-basler-gundeli-703246241401",
 "source": "Basler Zeitung",
-"when": "Fri 18:18",
+"when": "07:07",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/109-ryEk4YaBWYnOBS46r2.jpg",
+"image": "https://cdn.unitycms.io/images/DgBXtNqt49FB7uRuYC2PJB.jpg",
 "excerpt": ""
 },
 {
-"id": "2883d2ec5a2cfedd",
-"title": "Familienbetrieb vor dem Aus: Vater, Sohn und Nichte geben ihren Denner in Rheinfelden auf",
-"url": "https://www.bazonline.ch/denner-rheinfelden-filiale-schliesst-bereits-ende-januar-662068839072",
-"source": "Basler Zeitung",
-"when": "Fri 17:18",
+"id": "004d93e2eabaf69d",
+"title": "Rund um die Uhr einkaufen – Wildwuchs bei Bewilligungen für unbediente 24-Stunden-Läden",
+"url": "https://www.srf.ch/news/schweiz/rund-um-die-uhr-einkaufen-wildwuchs-bei-bewilligungen-fuer-unbediente-24-stunden-laeden",
+"source": "SRF News",
+"when": "07:04",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/5F6mKryWqSL9x2KNcxDLW9.webp",
-"excerpt": "Inhaber Tahir Fesli schliesst sein Geschäft bereits Ende Januar. Der Streit um Lieferzeiten mit der Gemeinde und einzelnen Anwohnern hat ihn zermürbt."
+"image": "https://www.srf.ch/static/cms/images//320ws/c4b7b9.webp",
+"excerpt": "Auch ein unbedienter Laden muss sich an Öffnungszeiten halten, sagen einzelne Kantone. Gemeinden sehen das anders."
 },
 {
-"id": "cf0cf66c4dc93657",
-"title": "Vorfasnachtsveranstaltung: Hier findet das Zofingerconzärtli erstmals statt",
-"url": "https://www.bazonline.ch/zofingerconzaertli-das-sind-die-drei-lyyche-817597838534",
+"id": "6770af50471b7a6c",
+"title": "Basler Beizenkenner: «Wer das Menü mit dem QR-Code scannt, kann es sich gleich nach Hause bestellen», sagt Martin Jenni",
+"url": "https://www.bazonline.ch/martin-jenni-warum-die-basler-beizen-traege-wirken-575010931890",
 "source": "Basler Zeitung",
-"when": "Fri 16:14",
+"when": "06:36",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/5GNwxS8Y4Dl8rFt9sDMlMx.jpg",
-"excerpt": "Die traditionelle Vorfasnachtsveranstaltung findet dieses Jahr an einem anderen Ort statt. Ebenso stehen die drei «Lyyche» fest."
+"image": "https://cdn.unitycms.io/images/413msnaWa7p8zrGHbRs2ki.jpg",
+"excerpt": ""
 },
 {
-"id": "fb3b8e15c35e3caf",
-"title": "LIVE-TICKER - Die USA nach den Midterms: US-Senat stimmt Übergangshaushalt zu +++ Tödliche Schüsse an muslimischem Zentrum in Wisconsin",
-"url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
+"id": "fcff96453e0ee570",
+"title": "Adventsfotorätsel: Wo ist das?: Türchen 12: Menschenmassen pilgern nach Basel",
+"url": "https://www.bazonline.ch/adventsraetsel-basel-welche-tramhaltestelle-zeigt-das-foto-245109058148",
+"source": "Basler Zeitung",
+"when": "05:00",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/7Z25HTlL4b29vu4-wKX5pH.jpg",
+"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+},
+{
+"id": "033df7b6afaef198",
+"title": "Nutzung der temporären Wohn- und Schulmodule für Geflüchtete auf dem Erlenmattplatz soll bis 2032 verlängert werden",
+"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-nutzung-der-temporaeren-wohn-und-schulmodule-fuer-gefluechtete-auf-dem-erlenmattplatz-soll-bis-2032-verlaengert-werden-0",
+"source": "Kanton Basel-Stadt",
+"when": "09:25",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/43b223a91e184fe186ef9564a49eaedb3d9bc3aa/wohn-und-schulmodule-erlenmatt.png?h=8abcec71&itok=qgYcB1Ll",
+"excerpt": ""
+},
+{
+"id": "6412c1b22e575570",
+"title": "Regierung will Hafen- und Stadtentwicklung Klybeck-Kleinhüningen weiterverfolgen",
+"url": "https://www.bs.ch/medienmitteilungen/2026-regierung-will-hafen-und-stadtentwicklung-klybeck-kleinhueningen-weiterverfolgen",
+"source": "Kanton Basel-Stadt",
+"when": "09:25",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "69150973481e3bf8",
+"title": "Internationaler Tag gegen Gewalt an Frauen: Digitale Gewalt im Fokus",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-internationaler-tag-gegen-gewalt-frauen-digitale-gewalt-im-fokus",
+"source": "Kanton Basel-Stadt",
+"when": "09:25",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "0c50562df36044fd",
+"title": "LIVE-TICKER - Krieg in der Ukraine: Hochrangige ukrainische Offiziere laut Berichten getötet +++ Selenski lobt Trump für Waffenruhe-Vermittlung und lädt nach Kiew ein",
+"url": "https://www.nzz.ch/international/ukraine-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021245",
 "source": "NZZ",
-"when": "03:25",
+"when": "09:17",
 "also": [],
 "lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/07/4f66bd39-70dd-4de7-9b86-6fac2e2e4f56.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2667,2667,x0,y0",
-"excerpt": "Die neuesten Meldungen aus den USA während der zweiten Amtszeit von Präsident Donald Trump."
-},
-{
-"id": "b3aa8baae5440294",
-"title": "Braucht Basel einen eigenen Wasserwerfer?",
-"url": "https://bajour.ch/a/braucht-basel-einen-eigenen-wasserwerfer",
-"source": "Bajour",
-"when": "Fri 02:00",
-"also": [
-"OnlineReports"
-],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2614e-f508-772e-bfa6-8b25a29c766b?quality=80&sig=gRmEqhecgmbpdaYn02UAMg1aJecXKfKkuXRvUT5YaGhjEZe6pAWQ3nKt4bHGhlyNrtHsxoE1FevxmNoJMsiCDw",
-"excerpt": ""
-},
-{
-"id": "55015e57a09c791c",
-"title": "Basta gibt ihre Nationalratskandidat*innen bekannt",
-"url": "https://bajour.ch/a/basta-gibt-ihre-nationalratskandidatinnen-bekannt",
-"source": "Bajour",
-"when": "Fri 13:13",
-"also": [],
-"lang": "de",
-"image": null,
-"excerpt": "Basta nominiert die Grossrät*innen Franziska Stier und Oliver Bolliger für die Nationalratswahlen."
-},
-{
-"id": "7aacfe5b9c6f4924",
-"title": "Vier Clubs treiben eigene Ballsportarena voran",
-"url": "https://bajour.ch/a/vier-clubs-treiben-eigene-ballsportarena-voran",
-"source": "Bajour",
-"when": "Fri 05:24",
-"also": [],
-"lang": "de",
-"image": null,
-"excerpt": "Sm’Aesch-Pfeffingen, Unihockey Basel Regio, die Birstal Starwings und der RTV Basel haben dafür die Genossenschaft Ballsportarena beider Basel gegründet."
+"image": "https://img-msp-prod.nzz.ch/2026/12/11/b6f42155-19e9-4e51-92ea-c560580b6824.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3333,3333,x834,y0",
+"excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
 }
 ]
 }
 ],
-"lead": "098dd07e7de196ea"
+"lead": "7828b551b944b25b"
 },
 {
 "id": "sport",
@@ -6227,7 +6227,7 @@
 {
 "id": "chess",
 "title": "Chess",
-"count": 7,
+"count": 8,
 "thin": false,
 "groups": [
 {
@@ -6254,6 +6254,7 @@
 "also": [
 "FIDE",
 "The Week in Chess",
+"Chess.com",
 "Lichess"
 ],
 "lang": "en",
@@ -6272,6 +6273,17 @@
 "excerpt": ""
 },
 {
+"id": "dd0c055941cb8d53",
+"title": "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis",
+"url": "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
+"source": "Chess.com",
+"when": "Fri 21:57",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2310581.6087ec7e.5000x5000o.29ab68440744.jpg",
+"excerpt": ""
+},
+{
 "id": "d6335f91ec239049",
 "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
 "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
@@ -6280,17 +6292,6 @@
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133705_l200",
-"excerpt": ""
-},
-{
-"id": "5f5fe54411ec4d14",
-"title": "What's on the Telly? (1)",
-"url": "https://en.chessbase.com/post/what-s-on-the-telly-1",
-"source": "ChessBase",
-"when": "Fri 17:45",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133412_l200",
 "excerpt": ""
 },
 {
@@ -6305,14 +6306,25 @@
 "excerpt": ""
 },
 {
-"id": "ce44cb40fc895f5a",
-"title": "Lichess Game of the Month: October '26",
-"url": "https://lichess.org/@/Lichess/blog/lichess-game-of-the-month-october-26/Ljs0pFus",
-"source": "Lichess",
-"when": "Thu 17:39",
+"id": "5f5fe54411ec4d14",
+"title": "What's on the Telly? (1)",
+"url": "https://en.chessbase.com/post/what-s-on-the-telly-1",
+"source": "ChessBase",
+"when": "Fri 17:45",
 "also": [],
 "lang": "en",
-"image": "https://image.lichess.org/display?fmt=webp&h=550&op=thumbnail&path=66lmVmT1rZzp.webp&w=880&sig=8421896c3d8f7f4e3115aa9c565ddf28b642441f",
+"image": "https://en.chessbase.com/thumb/133412_l200",
+"excerpt": ""
+},
+{
+"id": "c38f64b4e1602c02",
+"title": "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13",
+"url": "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
+"source": "Chess.com",
+"when": "02:01",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2309491.fc7f4e0b.5000x5000o.74f87959b2b5.jpg",
 "excerpt": ""
 }
 ]
@@ -6533,9 +6545,9 @@
 "date": "2026-12-12",
 "dow": "Today",
 "dm": "12.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
-"hi": 5,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 4,
 "lo": 0,
 "rain_mm": 0,
 "rain_pct": 3,
@@ -6544,7 +6556,7 @@
 "sunrise": "08:07",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 42
+"bar_w": 40
 },
 "slots": [
 {
@@ -6557,15 +6569,15 @@
 {
 "name": "Afternoon",
 "temp": 4,
-"icon": "🌤️",
-"label": "Mostly clear",
+"icon": "⛅",
+"label": "Partly cloudy",
 "rain_pct": 0
 },
 {
 "name": "Evening",
 "temp": 2,
-"icon": "🌤️",
-"label": "Mostly clear",
+"icon": "⛅",
+"label": "Partly cloudy",
 "rain_pct": 0
 }
 ],
@@ -6574,9 +6586,9 @@
 "date": "2026-12-12",
 "dow": "Today",
 "dm": "12.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
-"hi": 5,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 4,
 "lo": 0,
 "rain_mm": 0,
 "rain_pct": 3,
@@ -6585,41 +6597,41 @@
 "sunrise": "08:07",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 42
+"bar_w": 40
 },
 {
 "date": "2026-12-13",
 "dow": "Sun",
 "dm": "13.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
 "hi": 8,
 "lo": 0,
-"rain_mm": 1.1,
+"rain_mm": 1.0,
 "rain_pct": 88,
-"wind": 12,
+"wind": 10,
 "uv": 0,
 "sunrise": "08:08",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 67
+"bar_w": 80
 },
 {
 "date": "2026-12-14",
 "dow": "Mon",
 "dm": "14.12.",
-"label": "Light showers",
+"label": "Light rain",
 "icon": "🌦️",
 "hi": 9,
 "lo": 6,
-"rain_mm": 7.9,
+"rain_mm": 7.2,
 "rain_pct": 80,
-"wind": 7,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 50,
-"bar_w": 25
+"bar_l": 60,
+"bar_w": 30
 },
 {
 "date": "2026-12-15",
@@ -6632,11 +6644,11 @@
 "rain_mm": 0,
 "rain_pct": 36,
 "wind": 5,
-"uv": 1,
+"uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 58
+"bar_l": 30,
+"bar_w": 70
 },
 {
 "date": "2026-12-16",
@@ -6645,15 +6657,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 10,
-"lo": 3,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 6,
+"wind": 5,
 "uv": 2,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 58
+"bar_l": 20,
+"bar_w": 80
 },
 {
 "date": "2026-12-17",
@@ -6661,67 +6673,67 @@
 "dm": "17.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 8,
-"lo": 5,
+"hi": 10,
+"lo": 1,
 "rain_mm": 0,
-"rain_pct": 31,
+"rain_pct": 14,
 "wind": 7,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 42,
-"bar_w": 25
+"bar_l": 10,
+"bar_w": 90
 },
 {
 "date": "2026-12-18",
 "dow": "Fri",
 "dm": "18.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 9,
-"lo": 5,
-"rain_mm": 0.8,
-"rain_pct": 40,
-"wind": 7,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 10,
+"lo": 2,
+"rain_mm": 0,
+"rain_pct": 32,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:12",
 "sunset": "16:39",
-"bar_l": 42,
-"bar_w": 33
+"bar_l": 20,
+"bar_w": 80
 },
 {
 "date": "2026-12-19",
 "dow": "Sat",
 "dm": "19.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 12,
-"lo": 4,
-"rain_mm": 1.9,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 9,
+"lo": 1,
+"rain_mm": 4.0,
 "rain_pct": 56,
 "wind": 11,
-"uv": 0,
+"uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
-"bar_l": 33,
-"bar_w": 67
+"bar_l": 10,
+"bar_w": 80
 },
 {
 "date": "2026-12-20",
 "dow": "Sun",
 "dm": "20.12.",
-"label": "Drizzle",
-"icon": "🌦️",
-"hi": 10,
-"lo": 5,
-"rain_mm": 7.6,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 7,
+"lo": 2,
+"rain_mm": 9.6,
 "rain_pct": 71,
-"wind": 16,
+"wind": 11,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:40",
-"bar_l": 42,
-"bar_w": 42
+"bar_l": 20,
+"bar_w": 50
 },
 {
 "date": "2026-12-21",
@@ -6729,20 +6741,20 @@
 "dm": "21.12.",
 "label": "Light drizzle",
 "icon": "🌦️",
-"hi": 6,
+"hi": 5,
 "lo": 3,
-"rain_mm": 0.6,
+"rain_mm": 0.2,
 "rain_pct": 71,
-"wind": 16,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:40",
-"bar_l": 25,
-"bar_w": 25
+"bar_l": 30,
+"bar_w": 20
 }
 ],
 "lo": 0,
-"hi": 12
+"hi": 10
 }
 }
 }
