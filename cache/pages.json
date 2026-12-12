@@ -5782,9 +5782,9 @@
 },
 "2026-12-12": {
 "date": "2026-12-12",
-"built_at": "2026-12-12T08:25:26.188980+00:00",
-"built_local": "09:25",
-"edition": "Morning",
+"built_at": "2026-12-12T14:44:04.813307+00:00",
+"built_local": "15:44",
+"edition": "Midday",
 "feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
@@ -5799,34 +5799,34 @@
 "title": null,
 "items": [
 {
-"id": "2ce7e3bf79b1e5e8",
-"title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-"url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+"id": "1e383b4b218a6eaf",
+"title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+"url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
 "source": "France 24",
-"when": "03:07",
+"when": "09:36",
 "also": [
-"Al Jazeera",
+"The Hindu",
 "DW",
-"BBC World",
-"SCMP",
-"El País English"
+"Africanews",
+"SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg",
+"image": "https://s.france24.com/media/display/57532668-f605-11f1-8d91-af8654021c81/w:1024/p:16x9/EN-20261212-090152-090521-CS.jpg",
 "excerpt": ""
 },
 {
-"id": "15600eff2680f12a",
-"title": "Massive blast at Serbian explosives factory injures many, forces evacuations",
-"url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+"id": "b31a8f65ec0adbea",
+"title": "Putin agrees to holiday ceasefire",
+"url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
 "source": "France 24",
-"when": "08:26",
+"when": "10:21",
 "also": [
 "The Hindu",
-"DW"
+"Al Jazeera",
+"SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/84b7985a-f5fb-11f1-b7a8-efe0e62d6892/w:1024/p:16x9/AFP-20261212-E2B62J3-v1-HighRes-HugeBlastHeardNearSerbianExplosivesFacility.jpg",
+"image": "https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg",
 "excerpt": ""
 },
 {
@@ -5843,19 +5843,6 @@
 "excerpt": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada."
 },
 {
-"id": "17e168f661602868",
-"title": "World’s oldest person Ethel Caterham dies at 117: researchers",
-"url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
-"source": "The Hindu",
-"when": "03:34",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.thehindu.com/theme/images/og-image.png",
-"excerpt": ""
-},
-{
 "id": "c327af94fb5bda21",
 "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
@@ -5867,19 +5854,6 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-milwaukee-1112-clip_-1797034281.png?resize=1920%2C1080&quality=80",
 "excerpt": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims."
-},
-{
-"id": "670b5f9b9dd134be",
-"title": "Can Gadi Eisenkot deliver political change in Israel?",
-"url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Fri 21:31",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "New Israeli prime minister is leading a politically disparate coalition government."
 },
 {
 "id": "9ea426c903ad78f4",
@@ -5910,15 +5884,41 @@
 "excerpt": ""
 },
 {
-"id": "d9889c6752016f38",
-"title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-"url": "http://www.africanews.com/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con/",
+"id": "9fd326a625a0a3b9",
+"title": "Japan deploys long-range missiles near Russia",
+"url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+"source": "The Hindu",
+"when": "Fri 18:22",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/32wgr2/article71805451.ece/alternates/LANDSCAPE_1200/Japan_Koreas_Tensions_44256.jpg",
+"excerpt": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack"
+},
+{
+"id": "d206a58dbe851651",
+"title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+"url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "Fri 14:52",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1bf3e2-1796994018.jpg?resize=1920%2C1440",
+"excerpt": "The 12-year-old male tiger, known as T37, broke out of his enclosure at Arignar Anna Zoological Park in southern India."
+},
+{
+"id": "cddf59c49c4b41a6",
+"title": "Guinean anti-corruption court summonses former president and French billionaire",
+"url": "http://www.africanews.com/2026/12/12/guinean-anti-corruption-court-summonses-former-president-and-french-billionaire/",
 "source": "Africanews",
-"when": "01:47",
+"when": "13:01",
 "also": [],
 "lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/03/14/44/640x360_cmsv2_f91debdd-f182-58b0-9c67-4ce0bf772081-10031444.jpg?1797035130",
-"excerpt": ""
+"image": "https://images.euronews.com/articles/stories/10/03/17/69/640x360_cmsv2_f0b70c1c-5401-5e20-9c26-48f1f58eee2c-10031769.jpg?1797071130",
+"excerpt": "Alpha Condé and businessman Vincent Bolloré face corruption and money laundering charges in connection with a 2011 port deal."
 },
 {
 "id": "015e6403b9a039a2",
@@ -5934,7 +5934,7 @@
 ]
 }
 ],
-"lead": "2ce7e3bf79b1e5e8"
+"lead": "1e383b4b218a6eaf"
 },
 {
 "id": "basel",
@@ -5947,26 +5947,48 @@
 "title": null,
 "items": [
 {
-"id": "7828b551b944b25b",
-"title": "Öffentlicher Verkehr – Der Fahrplanwechsel steht an – das ändert sich",
-"url": "https://www.srf.ch/news/schweiz/oeffentlicher-verkehr-der-fahrplanwechsel-steht-an-das-aendert-sich",
+"id": "59532dbb6871a859",
+"title": "Abbau im Güterverkehr – Ein Fünftel weniger: SBB Cargo reduziert das Güternetz",
+"url": "https://www.srf.ch/news/schweiz/abbau-im-gueterverkehr-ein-fuenftel-weniger-sbb-cargo-reduziert-das-gueternetz",
 "source": "SRF News",
-"when": "08:28",
+"when": "15:34",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/61dbdc.webp",
-"excerpt": "Am 13. Dezember gilt der neue Schweizer ÖV-Fahrplan. Das sind die wichtigsten Änderungen."
+"image": "https://www.srf.ch/static/cms/images//320ws/b554a8.webp",
+"excerpt": "Zum Fahrplanwechsel am Sonntag gibt es auch im Güterverkehr grosse Änderungen beim Einzelwagenladungsverkehr."
 },
 {
-"id": "c1c5534055b418aa",
-"title": "Freude am Schnee – Expertin: «Schneesport ist keine Selbstverständlichkeit mehr»",
-"url": "https://www.srf.ch/news/schweiz/freude-am-schnee-expertin-schneesport-ist-keine-selbstverstaendlichkeit-mehr",
-"source": "SRF News",
-"when": "08:26",
+"id": "82c92ed213a2f219",
+"title": "Unbewilligte Demonstration: Wieder Jugendstreik: «Jugenddemo Akt III» am Samstag in Basel angekündigt",
+"url": "https://www.bazonline.ch/jugenddemo-akt-iii-am-samstag-in-basel-angekuendigt-582244399181",
+"source": "Basler Zeitung",
+"when": "15:09",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/23542e.webp",
-"excerpt": "Anna Mehr-Wallebohr von der Hochschule Luzern hat für «Go Snow» eine Untersuchung zu Schneesportlagern gemacht."
+"image": "https://cdn.unitycms.io/images/C00YPoKSK6p9DkL8aShUZS.jpg",
+"excerpt": ""
+},
+{
+"id": "654d27754e621639",
+"title": "BLKB-Chefin im Gespräch – Alexandra Scriba: «Die Bank hat die richtigen Lehren gezogen»",
+"url": "https://www.srf.ch/news/schweiz/blkb-chefin-im-gespraech-alexandra-scriba-die-bank-hat-die-richtigen-lehren-gezogen",
+"source": "SRF News",
+"when": "14:29",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/27d733c.webp",
+"excerpt": "Die neue BLKB-Chefin blickt nach vorne und will verlorenes Vertrauen zurückgewinnen."
+},
+{
+"id": "b5a2f49d347486ca",
+"title": "Nach zwei Jahren Bauzeit – Wildtierbrücke über der Autobahn A9 ist fertiggestellt",
+"url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
+"source": "SRF News",
+"when": "14:25",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/a43723.webp",
+"excerpt": "Zwischen Villeneuve (VD) und Aigle (VD) verbindet eine neue, hochkomplexe Wildtierbrücke getrennte Lebensräume."
 },
 {
 "id": "1a5e578114736556",
@@ -5980,17 +6002,6 @@
 "excerpt": ""
 },
 {
-"id": "004d93e2eabaf69d",
-"title": "Rund um die Uhr einkaufen – Wildwuchs bei Bewilligungen für unbediente 24-Stunden-Läden",
-"url": "https://www.srf.ch/news/schweiz/rund-um-die-uhr-einkaufen-wildwuchs-bei-bewilligungen-fuer-unbediente-24-stunden-laeden",
-"source": "SRF News",
-"when": "07:04",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/c4b7b9.webp",
-"excerpt": "Auch ein unbedienter Laden muss sich an Öffnungszeiten halten, sagen einzelne Kantone. Gemeinden sehen das anders."
-},
-{
 "id": "6770af50471b7a6c",
 "title": "Basler Beizenkenner: «Wer das Menü mit dem QR-Code scannt, kann es sich gleich nach Hause bestellen», sagt Martin Jenni",
 "url": "https://www.bazonline.ch/martin-jenni-warum-die-basler-beizen-traege-wirken-575010931890",
@@ -6002,64 +6013,53 @@
 "excerpt": ""
 },
 {
-"id": "fcff96453e0ee570",
-"title": "Adventsfotorätsel: Wo ist das?: Türchen 12: Menschenmassen pilgern nach Basel",
-"url": "https://www.bazonline.ch/adventsraetsel-basel-welche-tramhaltestelle-zeigt-das-foto-245109058148",
-"source": "Basler Zeitung",
-"when": "05:00",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/7Z25HTlL4b29vu4-wKX5pH.jpg",
-"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
-},
-{
-"id": "033df7b6afaef198",
-"title": "Nutzung der temporären Wohn- und Schulmodule für Geflüchtete auf dem Erlenmattplatz soll bis 2032 verlängert werden",
-"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-nutzung-der-temporaeren-wohn-und-schulmodule-fuer-gefluechtete-auf-dem-erlenmattplatz-soll-bis-2032-verlaengert-werden-0",
+"id": "53fbae0b9d9e6450",
+"title": "Radon in Schulen und Kindergärten: Vorsorgliche Massnahmen an sechs Standorten erforderlich",
+"url": "https://www.bs.ch/medienmitteilungen/gd/2026-radon-schulen-und-kindergaerten-vorsorgliche-massnahmen-sechs-standorten-erforderlich",
 "source": "Kanton Basel-Stadt",
-"when": "09:25",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/43b223a91e184fe186ef9564a49eaedb3d9bc3aa/wohn-und-schulmodule-erlenmatt.png?h=8abcec71&itok=qgYcB1Ll",
-"excerpt": ""
-},
-{
-"id": "6412c1b22e575570",
-"title": "Regierung will Hafen- und Stadtentwicklung Klybeck-Kleinhüningen weiterverfolgen",
-"url": "https://www.bs.ch/medienmitteilungen/2026-regierung-will-hafen-und-stadtentwicklung-klybeck-kleinhueningen-weiterverfolgen",
-"source": "Kanton Basel-Stadt",
-"when": "09:25",
+"when": "15:44",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "69150973481e3bf8",
-"title": "Internationaler Tag gegen Gewalt an Frauen: Digitale Gewalt im Fokus",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-internationaler-tag-gegen-gewalt-frauen-digitale-gewalt-im-fokus",
+"id": "75f5eb83eac632f7",
+"title": "Vorschau auf die Dezembersession des Grossen Rates",
+"url": "https://www.bs.ch/medienmitteilungen/grosser-rat/2026-vorschau-auf-die-dezembersession-des-grossen-rates",
 "source": "Kanton Basel-Stadt",
-"when": "09:25",
+"when": "15:44",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "0c50562df36044fd",
-"title": "LIVE-TICKER - Krieg in der Ukraine: Hochrangige ukrainische Offiziere laut Berichten getötet +++ Selenski lobt Trump für Waffenruhe-Vermittlung und lädt nach Kiew ein",
-"url": "https://www.nzz.ch/international/ukraine-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021245",
+"id": "e750f41eacded10b",
+"title": "Militärische Entlassungsfeier beider Basel 2026: Gemeinsam zum letzten Abtreten",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-militaerische-entlassungsfeier-beider-basel-2026-gemeinsam-zum-letzten-abtreten",
+"source": "Kanton Basel-Stadt",
+"when": "15:44",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "d32c7f3f76fb8ada",
+"title": "Die Grünen fordern 1,5 Millionen Franken Mehrausgaben, um den Bau von Velo-Highways zu beschleunigen",
+"url": "https://www.nzz.ch/zuerich/die-gruenen-fordern-15-millionen-franken-mehrausgaben-fuer-velo-highways-ld.10090595",
 "source": "NZZ",
-"when": "09:17",
+"when": "15:38",
 "also": [],
 "lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/11/b6f42155-19e9-4e51-92ea-c560580b6824.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3333,3333,x834,y0",
-"excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
+"image": "https://img-msp-prod.nzz.ch/2026/12/02/52574301-f441-4de6-a435-f58cdd7b9e3c.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3667,3667,x917,y0",
+"excerpt": "Die Bürgerlichen sehen bei geplanten Veloinfrastrukturen Sparpotenzial und weibeln für den Erhalt der Yonex-Halle."
 }
 ]
 }
 ],
-"lead": "7828b551b944b25b"
+"lead": "59532dbb6871a859"
 },
 {
 "id": "sport",
@@ -6072,91 +6072,91 @@
 "title": "Cycling",
 "items": [
 {
-"id": "71edc3c67996eba5",
-"title": "Your chance to ask Sean Kelly anything about his legendary career, modern cycling, and life behind the mic - AskCN",
-"url": "https://www.cyclingnews.com/cycling-culture/your-chance-to-ask-sean-kelly-anything-about-his-legendary-career-modern-cycling-and-life-behind-the-mic-askcn/",
+"id": "d748bd1d998f9ef6",
+"title": "'The knockout blow that will be our undoing' - Warren Barguil downbeat on Picnic PostNL status as UCI reject WorldTour license application",
+"url": "https://www.cyclingnews.com/pro-cycling/the-knockout-blow-that-will-be-our-undoing-warren-barguil-downbeat-on-picnic-postnl-status-as-uci-reject-worldtour-license-application/",
 "source": "Cyclingnews",
-"when": "Fri 21:58",
+"when": "14:26",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/ggodBLJREhAdghMLZf4J6f-1920-80.png",
-"excerpt": "A rare opportunity to put a question to one of cycling's greatest Classics riders of all time"
+"image": "https://cdn.mos.cms.futurecdn.net/EdBYBNc5CKi9U39ZRBFZE9-1920-80.jpg",
+"excerpt": "Doubt over future of team persists following a difficult year for the Dutch organisation"
 },
 {
-"id": "555dde0c183b445b",
-"title": "'It's a dangerous situation' - Red Bull boss calls for budget cap in pro cycling after Picnic PostNL licence refusal",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-a-dangerous-situation-red-bull-boss-calls-for-budget-cap-in-pro-cycling-after-picnic-postnl-licence-refusal/",
+"id": "ae1af7dd9d12327c",
+"title": "USA Cycling Cyclocross National Championships: Garrett Beshore holds off strong field to clinch U23 title",
+"url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/u23-men/results/",
 "source": "Cyclingnews",
-"when": "Fri 20:50",
+"when": "12:02",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/yRgcL3bheZJU2gWRz3mzUj-1920-80.jpg",
-"excerpt": "Ralph Denk remains sceptical about the Collective Cycling Group"
+"image": "https://cdn.mos.cms.futurecdn.net/jPuD3YxLcKNMSKbNaez3DX-1920-80.jpg",
+"excerpt": "Second-year U23 Beshore holds his nerve to fend off challengers in Fayetteville"
 },
 {
-"id": "0c50a98a547d24f7",
-"title": "'Maybe it's better to step a little bit back' Florian Lipowitz to race Giro d'Italia as part of Red Bull's three-leader approach",
-"url": "https://www.cyclingnews.com/pro-cycling/training-camps/maybe-its-better-to-step-a-little-bit-back-florian-lipowitz-to-take-a-stab-at-the-giro-d-italia-as-part-of-red-bulls-three-leader-approach/",
+"id": "bbcba0e75e88fd5d",
+"title": "'If we would not believe I can try and go for the win we would not have to start' - Remco Evenepoel bullish but realistic ahead of 2027 Tour de France bid",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/if-we-would-not-believe-i-can-try-and-go-for-the-win-we-would-not-have-to-start-remco-evenepoel-bullish-but-realistic-ahead-of-2027-tour-de-france-bid/",
 "source": "Cyclingnews",
-"when": "Fri 19:57",
+"when": "10:21",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/xgLoaxHhnrBeLBV2wx2KfG-1920-80.jpg",
-"excerpt": "German rider will lead the squad alongside Jai Hindley and Giulio Pellizzari"
+"image": "https://cdn.mos.cms.futurecdn.net/TGXFWo4E3BoY7sA5qnQoAH-1920-80.jpg",
+"excerpt": "Belgian details his 2027 programme including his cobbled Classics programme and a June stage race"
 },
 {
-"id": "1f1c2b998b33e1f6",
-"title": "Velo Poll: What Are the New Monuments of Gravel?",
-"url": "https://velo.outsideonline.com/gravel/gravel-gear/velo-poll-new-monuments-of-gravel/",
-"source": "Velo",
-"when": "Fri 22:46",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2022/10/22bigsugar_lindaguerrette-910906.jpg?width=1200",
-"excerpt": "What are the biggest races on the US gravel calendar? Help us decide. Read the full article at Velo Poll: What Are the New Monuments of Gravel? on Velo ."
-},
-{
-"id": "56023003623a36a6",
-"title": "Smaller Grand Tour teams and shortening the Giro and Vuelta? The UCI continues to ponder changes",
-"url": "https://escapecollective.com/smaller-grand-tour-teams-and-shortening-the-giro-and-vuelta-the-uci-continues-to-ponder-changes/",
+"id": "1221b506c99ded94",
+"title": "Pidcock puts Monument goals over Tour de France GC",
+"url": "https://escapecollective.com/pidcock-puts-monument-goals-over-tour-de-france-gc/",
 "source": "Escape Collective",
-"when": "Fri 22:14",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/lappartientpogacar.jpeg",
-"excerpt": "So... how likely are the changes and what would they actually accomplish?"
-},
-{
-"id": "f810c085184752b1",
-"title": "Evenepoel will make his San Remo debut and return to Flanders next year",
-"url": "https://escapecollective.com/evenepoel-will-make-his-san-remo-debut-and-return-to-flanders-next-year/",
-"source": "Escape Collective",
-"when": "Fri 20:31",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/happyrev.jpeg",
-"excerpt": "The Belgian star is beefing up his Classics program ahead of the Tour de France, with Florian Lipowitz set to race the Giro."
-},
-{
-"id": "7fa7e82cbc9e8c99",
-"title": "Picnic plans to take WorldTeam license denial case to CAS",
-"url": "https://escapecollective.com/picnic-plans-to-take-worldteam-license-denial-case-to-cas/",
-"source": "Escape Collective",
-"when": "Fri 20:15",
+"when": "15:15",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "ef05a4e818c68d3e",
-"title": "Roka San Remo Air Photochromic Glasses Are 25% Off Right Now",
-"url": "https://velo.outsideonline.com/gravel/gravel-gear/roka-san-remo-photochromic-glasses-deal/",
-"source": "Velo",
-"when": "Fri 19:41",
+"id": "0c0f8e4dd2d5f128",
+"title": "Chris Harper suffers facial trauma and injuries to both hands in pothole crash",
+"url": "https://escapecollective.com/chris-harper-suffers-facial-trauma-and-injuries-to-both-hands-in-pothole-crash/",
+"source": "Escape Collective",
+"when": "15:01",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Roka-San-Remo-3.jpg?width=1200",
+"image": "https://escapecollective.com/content/images/2026/12/Screenshot-2026-12-12-at-13.25.36.png",
+"excerpt": ""
+},
+{
+"id": "40eee8aeb703d44f",
+"title": "A look inside Trek's two-person sustainability team",
+"url": "https://escapecollective.com/a-look-inside-treks-two-person-sustainability-team/",
+"source": "Escape Collective",
+"when": "13:45",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/Joel-demeritt-trek-1.jpg",
+"excerpt": "Joel Demeritt runs sustainability at one of the industry's biggest brands with just a single colleague. We asked him about how he creates real change."
+},
+{
+"id": "af9da5d84e5f73ea",
+"title": "‘You’re Not Racing to Win’: Have Rivals Given Up Trying to Beat Tadej Pogačar?",
+"url": "https://velo.outsideonline.com/road/road-racing/what-its-like-racing-against-tadej-pogacar/",
+"source": "Velo",
+"when": "13:07",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2286023988.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "0431ca0ca0f0b5e1",
+"title": "Face to Face with Quinn Simmons—The Pro Cyclist Who Refuses to Conform",
+"url": "https://velo.outsideonline.com/news/quinn-simmons-refuses-conform-feature/",
+"source": "Velo",
+"when": "10:39",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Quinn-Simmons-Photos-5.jpg?width=1200",
 "excerpt": ""
 }
 ]
@@ -6222,7 +6222,7 @@
 "items": []
 }
 ],
-"lead": "71edc3c67996eba5"
+"lead": "d748bd1d998f9ef6"
 },
 {
 "id": "chess",
@@ -6234,6 +6234,17 @@
 "id": "chess",
 "title": null,
 "items": [
+{
+"id": "8e01bc711db12bf5",
+"title": "Roman Vidonyak – Interview with a world champion's coach",
+"url": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+"source": "ChessBase",
+"when": "15:35",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133714_l200",
+"excerpt": ""
+},
 {
 "id": "660fc7e23acf0321",
 "title": "Javokhir Sindarov: “I just want to play chess and love the game”",
@@ -6273,17 +6284,6 @@
 "excerpt": ""
 },
 {
-"id": "dd0c055941cb8d53",
-"title": "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis",
-"url": "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
-"source": "Chess.com",
-"when": "Fri 21:57",
-"also": [],
-"lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2310581.6087ec7e.5000x5000o.29ab68440744.jpg",
-"excerpt": ""
-},
-{
 "id": "d6335f91ec239049",
 "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
 "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
@@ -6306,14 +6306,14 @@
 "excerpt": ""
 },
 {
-"id": "5f5fe54411ec4d14",
-"title": "What's on the Telly? (1)",
-"url": "https://en.chessbase.com/post/what-s-on-the-telly-1",
-"source": "ChessBase",
-"when": "Fri 17:45",
+"id": "dd0c055941cb8d53",
+"title": "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis",
+"url": "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
+"source": "Chess.com",
+"when": "Fri 21:57",
 "also": [],
 "lang": "en",
-"image": "https://en.chessbase.com/thumb/133412_l200",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2310581.6087ec7e.5000x5000o.29ab68440744.jpg",
 "excerpt": ""
 },
 {
@@ -6330,7 +6330,7 @@
 ]
 }
 ],
-"lead": "660fc7e23acf0321"
+"lead": "8e01bc711db12bf5"
 },
 {
 "id": "ai",
@@ -6446,6 +6446,28 @@
 "title": null,
 "items": [
 {
+"id": "84b7204176534676",
+"title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+"url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+"source": "Endpoints News",
+"when": "14:01",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2026/06/BeOne-Medicines-website-tile1.jpg",
+"excerpt": ""
+},
+{
+"id": "1568e3342882a438",
+"title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+"url": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+"source": "Endpoints News",
+"when": "12:00",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2019/12/endpts_SM_05.jpg",
+"excerpt": ""
+},
+{
 "id": "063666444cd4f86d",
 "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
 "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
@@ -6454,17 +6476,6 @@
 "also": [],
 "lang": "en",
 "image": "https://endpoints.news/wp-content/uploads/2025/03/News-Briefing-Social-and-Tile.jpg",
-"excerpt": ""
-},
-{
-"id": "73f6c1e97693287f",
-"title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
-"url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
-"source": "Endpoints News",
-"when": "Fri 14:00",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2025/05/Heart-shutterstock-4.jpg",
 "excerpt": ""
 },
 {
@@ -6487,17 +6498,6 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
-"excerpt": ""
-},
-{
-"id": "db4f3d86ef6fff0e",
-"title": "Takeda outlines ambitions to maintain leadership in orexin space",
-"url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
-"source": "Endpoints News",
-"when": "Fri 21:09",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2026/11/Julie-Kim-Takeda-Getty-social.jpg",
 "excerpt": ""
 },
 {
@@ -6536,7 +6536,7 @@
 ]
 }
 ],
-"lead": "063666444cd4f86d"
+"lead": "84b7204176534676"
 }
 ],
 "weather": {
@@ -6547,7 +6547,7 @@
 "dm": "12.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 4,
+"hi": 5,
 "lo": 0,
 "rain_mm": 0,
 "rain_pct": 3,
@@ -6556,7 +6556,7 @@
 "sunrise": "08:07",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 40
+"bar_w": 50
 },
 "slots": [
 {
@@ -6568,16 +6568,16 @@
 },
 {
 "name": "Afternoon",
-"temp": 4,
-"icon": "⛅",
-"label": "Partly cloudy",
+"temp": 5,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 },
 {
 "name": "Evening",
 "temp": 2,
-"icon": "⛅",
-"label": "Partly cloudy",
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 }
 ],
@@ -6588,7 +6588,7 @@
 "dm": "12.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 4,
+"hi": 5,
 "lo": 0,
 "rain_mm": 0,
 "rain_pct": 3,
@@ -6597,24 +6597,24 @@
 "sunrise": "08:07",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 40
+"bar_w": 50
 },
 {
 "date": "2026-12-13",
 "dow": "Sun",
 "dm": "13.12.",
-"label": "Light showers",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 8,
+"hi": 9,
 "lo": 0,
 "rain_mm": 1.0,
-"rain_pct": 88,
-"wind": 10,
+"rain_pct": 83,
+"wind": 13,
 "uv": 0,
 "sunrise": "08:08",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 80
+"bar_w": 90
 },
 {
 "date": "2026-12-14",
@@ -6622,15 +6622,15 @@
 "dm": "14.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 9,
-"lo": 6,
-"rain_mm": 7.2,
-"rain_pct": 80,
-"wind": 9,
+"hi": 8,
+"lo": 5,
+"rain_mm": 2.1,
+"rain_pct": 56,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 60,
+"bar_l": 50,
 "bar_w": 30
 },
 {
@@ -6639,16 +6639,16 @@
 "dm": "15.12.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 10,
-"lo": 3,
+"hi": 9,
+"lo": 4,
 "rain_mm": 0,
-"rain_pct": 36,
-"wind": 5,
+"rain_pct": 14,
+"wind": 4,
 "uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 30,
-"bar_w": 70
+"bar_l": 40,
+"bar_w": 50
 },
 {
 "date": "2026-12-16",
@@ -6656,7 +6656,7 @@
 "dm": "16.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 10,
+"hi": 8,
 "lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
@@ -6665,7 +6665,7 @@
 "sunrise": "08:11",
 "sunset": "16:38",
 "bar_l": 20,
-"bar_w": 80
+"bar_w": 60
 },
 {
 "date": "2026-12-17",
@@ -6674,15 +6674,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 10,
-"lo": 1,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 14,
 "wind": 7,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 10,
-"bar_w": 90
+"bar_l": 20,
+"bar_w": 80
 },
 {
 "date": "2026-12-18",
@@ -6727,7 +6727,7 @@
 "hi": 7,
 "lo": 2,
 "rain_mm": 9.6,
-"rain_pct": 71,
+"rain_pct": 65,
 "wind": 11,
 "uv": 1,
 "sunrise": "08:13",
@@ -6744,9 +6744,9 @@
 "hi": 5,
 "lo": 3,
 "rain_mm": 0.2,
-"rain_pct": 71,
+"rain_pct": 53,
 "wind": 8,
-"uv": 1,
+"uv": 0,
 "sunrise": "08:14",
 "sunset": "16:40",
 "bar_l": 30,
