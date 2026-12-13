@@ -1,971 +1,4 @@
 {
-"2026-12-06": {
-"date": "2026-12-06",
-"built_at": "2026-12-06T22:55:24.070020+00:00",
-"built_local": "23:55",
-"edition": "Evening",
-"feeds_ok": 53,
-"feeds_total": 55,
-"sections": [
-{
-"id": "world",
-"title": "World",
-"count": 10,
-"thin": false,
-"groups": [
-{
-"id": "world",
-"title": null,
-"items": [
-{
-"id": "50fc27fd3e3306e9",
-"title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
-"url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-"source": "France 24",
-"when": "20:28",
-"also": [
-"The Hindu",
-"Al Jazeera",
-"DW",
-"SCMP"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/3ed0860e-f14f-11f1-8f22-bb901a9e300d/w:1024/p:16x9/2026-12-01T133517Z-1553880880-RC2OPOATB90N-RTRMADP-3-ISRAEL-POLITICS.jpg",
-"excerpt": ""
-},
-{
-"id": "a934149996025d38",
-"title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-"url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-"source": "France 24",
-"when": "16:37",
-"also": [
-"The Hindu",
-"Al Jazeera",
-"DW",
-"BBC World",
-"SCMP"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/55271726-f189-11f1-8bb9-7347ce762d59/w:1024/p:16x9/EN-20261206-131905-132108-CS.jpg",
-"excerpt": ""
-},
-{
-"id": "a5d8ec5e905c122a",
-"title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-"url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "22:19",
-"also": [
-"DW"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15c4cb3ee1d-1796588747.jpg?resize=1920%2C1440",
-"excerpt": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe."
-},
-{
-"id": "41e058c64aa9da2b",
-"title": "Commission says Manchester City officials misled inquiry into club finances",
-"url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "17:43",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b158f67c3-1796575079_ebb631-1796575360.jpg?resize=1200%2C630&quality=80",
-"excerpt": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules."
-},
-{
-"id": "95dbfb1906133e6f",
-"title": "Gambians await vote results as incumbent Barrow seeks third term",
-"url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
-"source": "Africanews",
-"when": "09:25",
-"also": [
-"The Hindu",
-"SCMP"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/02/22/81/640x360_cmsv2_f00ac954-0964-5090-a086-db3df91c563e-10022281.jpg?1796505126",
-"excerpt": ""
-},
-{
-"id": "c088f4728a908d1d",
-"title": "Australia remembers Bondi shooting victims, almost one year on",
-"url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "14:02",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T102645Z_1640520539_RC292PATE9W3_RTRMADP_3_AUSTRALIA-CRIME-BONDI-1796558565.jpg?resize=1920%2C1440",
-"excerpt": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks."
-},
-{
-"id": "3f10b73c68566557",
-"title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-"url": "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
-"source": "The Hindu",
-"when": "04:01",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/byqipn/article71782974.ece/alternates/LANDSCAPE_1200/UnitedHealthcare_CEO_Killed_77858.jpg",
-"excerpt": "Mangione admitted in court this summer that he came to New York to kill Thompson and then shot him from behind on a Manhattan street on December 4, 2024"
-},
-{
-"id": "93422a32d5390060",
-"title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
-"url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
-"source": "The Hindu",
-"when": "Sat 13:20",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/ucw7hx/article71780744.ece/alternates/LANDSCAPE_1200/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.JPG",
-"excerpt": ""
-},
-{
-"id": "bc21a208b1e450e5",
-"title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
-"url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
-"source": "The Hindu",
-"when": "23:45",
-"also": [],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/8v8iqz/article71785001.ece/alternates/LANDSCAPE_1200/Pentagon_69980.jpg",
-"excerpt": ""
-},
-{
-"id": "0abb5db25d80dc96",
-"title": "Russian journalists, activists, and lawyers resist persecution: ‘The repression never stops; it’s growing harsher’",
-"url": "https://english.elpais.com/international/2026-12-06/russian-journalists-activists-and-lawyers-resist-persecution-the-repression-never-stops-its-growing-harsher.html",
-"source": "El País English",
-"when": "05:00",
-"also": [],
-"lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/BYJQP4MNIFBPFAMQPBHPRAWFRA.jpg?auth=bec7e85708ee07319b6c4e598de4c272e1c6aad0f8db24675c028778546914f7",
-"excerpt": ""
-}
-]
-}
-],
-"lead": "50fc27fd3e3306e9"
-},
-{
-"id": "basel",
-"title": "Basel",
-"count": 10,
-"thin": false,
-"groups": [
-{
-"id": "basel",
-"title": null,
-"items": [
-{
-"id": "dfdcb7ddfc02d779",
-"title": "Neues Basel Haus in der Hauptpost eröffnet",
-"url": "https://bajour.ch/a/neues-basel-haus-in-der-hauptpost-eroeffnet",
-"source": "Bajour",
-"when": "22:24",
-"also": [
-"Basler Zeitung"
-],
-"lang": "de",
-"image": null,
-"excerpt": "Das neue Besuchercenter soll Gästen und Einheimischen Basel auf interaktive Weise näherbringen."
-},
-{
-"id": "599b1e7747ec6be8",
-"title": "Schwitzst du schon?",
-"url": "https://bajour.ch/a/sauna-in-basel-von-geheimtipp-bis-guenstigem-angebot",
-"source": "Bajour",
-"when": "23:40",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a23c95-b894-708c-8b74-28bef860f0e0?quality=80&sig=ii7CMfc0AX6rRRgCX9oQ5Db1r1oZgQN8mrpcx4S8oW5YLCqxIwElh3r_qYcoMa4uPpiF7X8p8B-Oo4Wtqn14DA",
-"excerpt": ""
-},
-{
-"id": "c372cfe84c0bb1e2",
-"title": "Weniger Schulden = weniger Ungleichheit",
-"url": "https://bajour.ch/a/luca-urgese-ueber-die-wachsenden-staatsschulden",
-"source": "Bajour",
-"when": "23:30",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a24203-b8ff-74cc-940c-eb8c5c6e3075?quality=80&sig=BMBRxxsWy7O2txrlxCLec-P-CvdHT6QqnazLL9YXa-QOmmJJpMmQ1G4-ixt1LJo52nEQ_8vFbEGDuXCqj1ydCA",
-"excerpt": ""
-},
-{
-"id": "688fbf79f63743ac",
-"title": "Parmelin-Nachfolge – Michael Graber zieht Bundesratskandidatur zurück – das Wichtigste",
-"url": "https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste",
-"source": "SRF News",
-"when": "20:22",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/53d467.webp",
-"excerpt": "Der Walliser SVP-Nationalrat verzichtet auf eine Kandidatur für den Bundesrat. Das Wichtigste in der Übersicht."
-},
-{
-"id": "1e9abd465fcb3e2a",
-"title": "Den Bogen überspannt – Aus der Krise könnte eine Chance werden",
-"url": "https://www.srf.ch/news/schweiz/bundesratswahl/den-bogen-ueberspannt-aus-der-krise-koennte-eine-chance-werden",
-"source": "SRF News",
-"when": "20:12",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/959036.webp",
-"excerpt": "SVP-Bundesratskandidat Michael Graber wirft das Handtuch. Der Eklat bietet auch Chancen."
-},
-{
-"id": "5fa9d0ca29b03bc4",
-"title": "Kommende Bundesratswahl – Was bedeutet Grabers Rückzug für die SVP?",
-"url": "https://www.srf.ch/news/schweiz/kommende-bundesratswahl-was-bedeutet-grabers-rueckzug-fuer-die-svp",
-"source": "SRF News",
-"when": "20:11",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/645c18.webp",
-"excerpt": "Wie weiter? SRF-Bundeshausredaktorin Ruth Wittwer ordnet die Situation ein, in der sich die SVP nun befindet."
-},
-{
-"id": "bb084ab31caeb76c",
-"title": "Advent mit dem Sinfonieorchester: «Eine Reise vom Dunkel ins Licht»: Anna Handler dirigiert in Basel",
-"url": "https://www.bazonline.ch/adventskonzert-basel-tschaikowsky-und-glasklare-stimmen-149653863254",
-"source": "Basler Zeitung",
-"when": "20:05",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/AgLRVePj4m_B_4PnU2CoUb.jpg",
-"excerpt": "Beim Adventskonzert des Sinfonieorchesters Basel führt Anna Handler mit präzisen Erläuterungen durch das Programm."
-},
-{
-"id": "3d732d48cffd694e",
-"title": "«Freude statt Perfektion»: Dieser Basler Spitzengastronom will Kinder fürs Kochen begeistern",
-"url": "https://www.bazonline.ch/manfred-moeller-basler-spitzenkoch-schreibt-kinderkochbuch-854183782127",
-"source": "Basler Zeitung",
-"when": "16:06",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/AZ6W-Jz34UM9X0DSg3j2WL.jpg",
-"excerpt": ""
-},
-{
-"id": "6addd4371a37623e",
-"title": "Basler Dinnershow: Im Palazzo Colombino muss sich das Publikum vor einer Dusche schützen",
-"url": "https://www.bazonline.ch/palazzo-colombino-basel-variete-feiert-25-jahr-jubilaeum-618059783512",
-"source": "Basler Zeitung",
-"when": "15:25",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/DscoO6vdqh7AJf7H7gMu9K.jpg",
-"excerpt": ""
-},
-{
-"id": "3efdb064372ccf2e",
-"title": "LIVE-TICKER - Iran-Krieg: US-Streitkräfte haben offenbar eigenen Kampfjet zum Absturz gebracht",
-"url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246",
-"source": "NZZ",
-"when": "22:21",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/08/05/8c9250b3-e58b-46be-b675-1593273eb305.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1690,1690,x919,y0",
-"excerpt": "Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker."
-}
-]
-}
-],
-"lead": "599b1e7747ec6be8"
-},
-{
-"id": "sport",
-"title": "Sport",
-"count": 13,
-"thin": false,
-"groups": [
-{
-"id": "cycling",
-"title": "Cycling",
-"items": [
-{
-"id": "f1cadc0933e92893",
-"title": "‘I have a great understanding with Pedersen’ - Jonathan Milan dismisses internal competition fears at Lidl-Trek",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-have-a-great-understanding-with-pedersen-jonathan-milan-dismisses-internal-competition-fears-at-lidl-trek/",
-"source": "Cyclingnews",
-"when": "19:22",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/SCjThtz8oE5jArwFHNogBN-1920-80.jpg",
-"excerpt": "Italian welcomes new addition Jordi Meeus who ‘will be part of my team’"
-},
-{
-"id": "f598f6f6a80904aa",
-"title": "‘I didn't have any money’ - Afonso Eulálio went from considering quitting cycling to Giro d’Italia breakthrough",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-didnt-have-any-money-afonso-eulalio-went-from-considering-quitting-cycling-to-giro-ditalia-breakthrough/",
-"source": "Cyclingnews",
-"when": "18:22",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/CzmxU2pzLjcG4DcujETKDE-1920-80.jpg",
-"excerpt": "After spending nine days in maglia rosa in 2026, Bahrain Victorious rider is ready for ‘more responsibility’ next season"
-},
-{
-"id": "76399bdef0b9811e",
-"title": "Telenet Superprestige - Ruddervoorde: Michael Vanthourenhout takes back to back Sinterklaascross victories",
-"url": "https://www.cyclingnews.com/races/superprestige-ruddervoorde-2026/elite-men/results/",
-"source": "Cyclingnews",
-"when": "16:47",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/Fn3JKbDjTv6DBaoFHHjxM7-1920-80.jpg",
-"excerpt": "Belgian claims 40th pro win in three-way battle with Kevin Kuhn abd Joran Wyseure"
-},
-{
-"id": "70be7b8b3044565a",
-"title": "‘Everything Felt Overwhelming’: Tough News for Partner of Jasper Philipsen, Melanie Peetermans",
-"url": "https://velo.outsideonline.com/road/road-racing/tough-news-for-partner-of-jasper-philipsen-melanie-peetermans/",
-"source": "Velo",
-"when": "20:28",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2287119923.jpg?width=1200",
-"excerpt": ""
-},
-{
-"id": "d5466b5964f1516e",
-"title": "Important Show of Confidence in Brandon McNulty as New Season Nears",
-"url": "https://velo.outsideonline.com/road/road-racing/important-show-of-confidence-in-brandon-mcnulty-as-new-season-nears/",
-"source": "Velo",
-"when": "19:06",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2300820354.jpg?width=1200",
-"excerpt": ""
-},
-{
-"id": "78aed6f4a647da9c",
-"title": "Seixas isn't the only 20-year-old in the eye of a hype storm",
-"url": "https://escapecollective.com/seixas-isnt-the-only-20-year-old-in-the-eye-of-a-hype-storm/",
-"source": "Escape Collective",
-"when": "18:33",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/whippersnappers2.jpg",
-"excerpt": ""
-},
-{
-"id": "796d2eb39b1acebd",
-"title": "Sam Oomen close to signing for Decathlon-CMA CGM",
-"url": "https://escapecollective.com/sam-oomen-close-to-signing-for-decathlon-cma-cgm/",
-"source": "Escape Collective",
-"when": "15:54",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
-},
-{
-"id": "6bd0d668c791f5b4",
-"title": "Almeida and UAE primed for career renaissance in 2027",
-"url": "https://escapecollective.com/almeida-and-uae-primed-for-career-renaissance-in-2027/",
-"source": "Escape Collective",
-"when": "14:51",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
-}
-]
-},
-{
-"id": "teams",
-"title": "Teams",
-"items": [
-{
-"id": "18a4db228e22390f",
-"title": "Week 13 Inactives: Bills at Patriots",
-"url": "https://www.patriots.com/news/week-13-inactives-bills-at-patriots",
-"source": "Patriots.com",
-"when": "20:57",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/c63m1jfcuh69zxst8zgs.png",
-"excerpt": "The New England Patriots and Buffalo Bills announce the following inactive players ahead of their NFL Week 13 game on December 6, 2026."
-},
-{
-"id": "e942805fe2724634",
-"title": "EM-kvalet lottat",
-"url": "https://www.svenskfotboll.se/nyheter/landslag/2026/12/herr-em-kvallottningen-belfast/",
-"source": "SvFF",
-"when": "19:52",
-"also": [],
-"lang": "sv",
-"image": "https://www.svenskfotboll.se/cdn-cgi/image/f=auto/4adf19/globalassets/svff/bilderblock/2612/000em-kvalet_grupper.jpg",
-"excerpt": ""
-},
-{
-"id": "5121b7db6c49b625",
-"title": "16. Runde in der Super League – Celar rettet Basel mit Penalty in letzter Minute ein Remis",
-"url": "https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-celar-rettet-basel-mit-penalty-in-letzter-minute-ein-remis",
-"source": "SRF Sport",
-"when": "18:28",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/89ff18.webp",
-"excerpt": "Basel kommt im St. Jakob-Park gegen Servette gerade noch um eine weitere Pleite herum. Das 1:1 fällt in der 96. Minute."
-},
-{
-"id": "7d540fd699e60f52",
-"title": "Hugo Larssons första mål i Premier League",
-"url": "https://www.sydsvenskan.se/sport/sydsvenskan-sport-direkt-de-senaste-nyheterna/?ifr-dir-postId=732e1033-4a3a-48be-9cc1-7dc9a4d874c4",
-"source": "Sydsvenskan",
-"when": "15:49",
-"also": [],
-"lang": "sv",
-"image": null,
-"excerpt": "Ex-MFF:aren kvitterade."
-},
-{
-"id": "51bbb44cb1914105",
-"title": "Hines Scores Career-High 22 In Setback At #4 Illinois",
-"url": "https://uconnhuskies.com/news/2026/12/4/mens-basketball-hines-scores-career-high-22-in-setback-at-4-illinois",
-"source": "UConn Huskies",
-"when": "Sat 04:15",
-"also": [],
-"lang": "en",
-"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Hines-1.png",
-"excerpt": ""
-}
-]
-},
-{
-"id": "cfb",
-"title": "College football",
-"items": []
-},
-{
-"id": "sumo",
-"title": "Sumo",
-"items": []
-}
-],
-"lead": "f1cadc0933e92893"
-},
-{
-"id": "chess",
-"title": "Chess",
-"count": 8,
-"thin": false,
-"groups": [
-{
-"id": "chess",
-"title": null,
-"items": [
-{
-"id": "b3cf51c91fb86648",
-"title": "Salesforce FIDE World Championship Match 2026, Game 10: Gukesh misses a chance to strike back",
-"url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
-"source": "FIDE",
-"when": "23:20",
-"also": [
-"ChessBase",
-"Lichess"
-],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WCM-2026-D10.jpg",
-"excerpt": ""
-},
-{
-"id": "64a36c21992eac5c",
-"title": "ChessBase on site: All about the new products at the World Championship stand in Geneva",
-"url": "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
-"source": "ChessBase",
-"when": "Sat 17:40",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133625_l200",
-"excerpt": ""
-},
-{
-"id": "2a6564355cb3b163",
-"title": "Ask ChessBase on the Mac",
-"url": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-"source": "ChessBase",
-"when": "09:00",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133623_l200",
-"excerpt": ""
-},
-{
-"id": "735da3993dd0c542",
-"title": "Abdusattorov and Svane clinch titles at London Chess Classic",
-"url": "https://en.chessbase.com/post/london-chess-classic-2026-9",
-"source": "ChessBase",
-"when": "04:35",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133627_l200",
-"excerpt": ""
-},
-{
-"id": "454fb5470f9ad91e",
-"title": "Yakubboev Claims First In Four-Way Freestyle Friday Tie",
-"url": "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
-"source": "Chess.com",
-"when": "Sat 05:33",
-"also": [],
-"lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2291825.f62e42e6.5000x5000o.06327ae03e99.png",
-"excerpt": ""
-},
-{
-"id": "b52f0020c332b2d0",
-"title": "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges",
-"url": "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
-"source": "Chess.com",
-"when": "Sat 04:02",
-"also": [],
-"lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2290919.2f00c384.5000x5000o.89122d248e49.jpg",
-"excerpt": ""
-},
-{
-"id": "9dceb49598fe040a",
-"title": "Abdusattorov Wins London Chess Classic, Yip Scores 3rd GM Norm In Challengers",
-"url": "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane",
-"source": "Chess.com",
-"when": "Sat 03:25",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
-"id": "a7b3bd94e20de39c",
-"title": "WCC 2026 Round 9: Mutual mistakes surprisingly lead to a draw",
-"url": "https://lichess.org/@/Lichess/blog/wcc-2026-round-9-mutual-mistakes-surprisingly-lead-to-a-draw/26kMccRa",
-"source": "Lichess",
-"when": "Sat 04:51",
-"also": [],
-"lang": "en",
-"image": "https://image.lichess.org/display?fmt=webp&h=550&op=thumbnail&path=Tl3kNqC6b7wy.webp&w=880&sig=e0126fa2158e936ef098fd0cbcde0caf4db1c385",
-"excerpt": ""
-}
-]
-}
-],
-"lead": "b3cf51c91fb86648"
-},
-{
-"id": "ai",
-"title": "AI",
-"count": 8,
-"thin": false,
-"groups": [
-{
-"id": "ai",
-"title": null,
-"items": [
-{
-"id": "af55acb035a8d49e",
-"title": "How to read Unity Catalog Iceberg tables on GCP",
-"url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-"source": "Databricks",
-"when": "Fri 19:10",
-"also": [],
-"lang": "en",
-"image": "https://www.databricks.com/sites/default/files/2026-12/blog-og-How-to-read-Unity-Catalog-Iceberg-tables-on-GCP.png",
-"excerpt": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet..."
-},
-{
-"id": "6f1dfad4f5539cfa",
-"title": "How partners use Lakebase Postgres branching on Azure Databricks",
-"url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-"source": "Databricks",
-"when": "Fri 19:00",
-"also": [],
-"lang": "en",
-"image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-How-partners-use-Lakebase-branching-on-Azure-Databricks-OG-1200x628-2x.png",
-"excerpt": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data..."
-},
-{
-"id": "54347c3b2c66f643",
-"title": "Beyond the semantic model: composable metrics for AI agents",
-"url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-"source": "Databricks",
-"when": "Thu 22:17",
-"also": [],
-"lang": "en",
-"image": "https://www.databricks.com/sites/default/files/blog_images/beyond-the-semantic-model-composable-metrics-for-blog-img-og.png",
-"excerpt": "Traditional semantic models bring together the tables, relationships, and metrics..."
-},
-{
-"id": "20f6e2688d0f9861",
-"title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-"url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-"source": "Simon Willison",
-"when": "00:57",
-"also": [],
-"lang": "en",
-"image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
-"excerpt": ""
-},
-{
-"id": "48812a228abd5d71",
-"title": "datasette-llm 0.2a0",
-"url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-"source": "Simon Willison",
-"when": "00:12",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
-"id": "8e162a55c9becb49",
-"title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-"url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-"source": "Simon Willison",
-"when": "22:40",
-"also": [],
-"lang": "en",
-"image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
-"excerpt": ""
-},
-{
-"id": "3726592b3ce34817",
-"title": "Warehouse and Product Analytics with SAP and Snowflake",
-"url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/sap-warehouse-product-analytics",
-"source": "Snowflake blog",
-"when": "Thu 21:58",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": "See how SAP and Snowflake zero-copy integration delivers live warehouse and product data for predictive inventory, BOM and fulfillment analytics."
-},
-{
-"id": "65d7ce813f87ae07",
-"title": "Snowflake and AWS: A Connected Foundation for the Agentic Enterprise",
-"url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise",
-"source": "Snowflake blog",
-"when": "Wed 19:50",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": "At AWS re:Invent 2026, Snowflake and AWS share new partner milestones, open data interoperability and Cortex AI integrations for the agentic enterprise."
-}
-]
-}
-],
-"lead": "af55acb035a8d49e"
-},
-{
-"id": "rd",
-"title": "R&D",
-"count": 6,
-"thin": false,
-"groups": [
-{
-"id": "rd",
-"title": null,
-"items": [
-{
-"id": "3695af2539b9796a",
-"title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
-"url": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
-"source": "Endpoints News",
-"when": "Sat 12:00",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2019/12/endpts_SM_06.jpg",
-"excerpt": ""
-},
-{
-"id": "51c9be1e487f1473",
-"title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
-"url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
-"source": "Fierce Biotech",
-"when": "19:52",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/abbottlingo.jpeg?VersionId=CMIXzk.iZ02LYfw3s9InGzUFuKw8QhBX",
-"excerpt": ""
-},
-{
-"id": "def78aa581766356",
-"title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
-"url": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
-"source": "Fierce Pharma",
-"when": "Sat 00:30",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/fiercepharma/1643640526/Genentech.jpg/Genentech.jpg?VersionId=cGoD932izo4L_HKmcWhhxWZimXGqNQ14",
-"excerpt": ""
-},
-{
-"id": "64f5570dc00c619c",
-"title": "Calling all rising stars in pharma marketing: Nominations open for Fierce feature series",
-"url": "https://www.fiercepharma.com/marketing/calling-all-rising-stars-pharma-marketing-nominations-open-fierce-feature-series",
-"source": "Fierce Pharma",
-"when": "19:52",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/Rising%20Stars%20Article%20Hero%20QA.png?VersionId=eV_cpdwqOGZxdJSMXwOllp9fp8mAzKgs",
-"excerpt": "Nominate up-and-coming early-career pharma marketing pros here to be featured in Fierce's \"Rising Stars\" Q&A series."
-},
-{
-"id": "1bd7c705f37f081d",
-"title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-"url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-"source": "Fierce Biotech",
-"when": "Sat 08:38",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-474045836.jpg?VersionId=ZrON.9gb_kdB6Eg3v6PzrOmMBLN2o4F4",
-"excerpt": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
-},
-{
-"id": "6a93bf771baad797",
-"title": "Judge rejects hospitals' bid to block impending 340B rebate pilot",
-"url": "https://www.fiercepharma.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
-"source": "Fierce Pharma",
-"when": "Sat 00:30",
-"also": [],
-"lang": "en",
-"image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-1446012135.jpg?VersionId=OTwb.WqFGnDXUdfkrjVLooZNyYMBldHo",
-"excerpt": ""
-}
-]
-}
-],
-"lead": "3695af2539b9796a"
-}
-],
-"weather": {
-"place": "Münchenstein",
-"today": {
-"date": "2026-12-06",
-"dow": "Today",
-"dm": "06.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 1,
-"lo": -1,
-"rain_mm": 0,
-"rain_pct": 0,
-"wind": 7,
-"uv": 2,
-"sunrise": "08:02",
-"sunset": "16:38",
-"bar_l": 15,
-"bar_w": 15
-},
-"slots": [
-{
-"name": "Morning",
-"temp": -1,
-"icon": "⛅",
-"label": "Partly cloudy",
-"rain_pct": 0
-},
-{
-"name": "Afternoon",
-"temp": 1,
-"icon": "☁️",
-"label": "Overcast",
-"rain_pct": 0
-},
-{
-"name": "Evening",
-"temp": 0,
-"icon": "☁️",
-"label": "Overcast",
-"rain_pct": 0
-}
-],
-"days": [
-{
-"date": "2026-12-06",
-"dow": "Today",
-"dm": "06.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 1,
-"lo": -1,
-"rain_mm": 0,
-"rain_pct": 0,
-"wind": 7,
-"uv": 2,
-"sunrise": "08:02",
-"sunset": "16:38",
-"bar_l": 15,
-"bar_w": 15
-},
-{
-"date": "2026-12-07",
-"dow": "Mon",
-"dm": "07.12.",
-"label": "Fog",
-"icon": "🌫️",
-"hi": 2,
-"lo": -2,
-"rain_mm": 0,
-"rain_pct": 0,
-"wind": 7,
-"uv": 2,
-"sunrise": "08:03",
-"sunset": "16:38",
-"bar_l": 8,
-"bar_w": 31
-},
-{
-"date": "2026-12-08",
-"dow": "Tue",
-"dm": "08.12.",
-"label": "Fog",
-"icon": "🌫️",
-"hi": 1,
-"lo": -2,
-"rain_mm": 0,
-"rain_pct": 0,
-"wind": 3,
-"uv": 1,
-"sunrise": "08:04",
-"sunset": "16:38",
-"bar_l": 8,
-"bar_w": 23
-},
-{
-"date": "2026-12-09",
-"dow": "Wed",
-"dm": "09.12.",
-"label": "Snow",
-"icon": "🌨️",
-"hi": 5,
-"lo": -1,
-"rain_mm": 4.5,
-"rain_pct": 99,
-"wind": 13,
-"uv": 0,
-"sunrise": "08:05",
-"sunset": "16:38",
-"bar_l": 15,
-"bar_w": 46
-},
-{
-"date": "2026-12-10",
-"dow": "Thu",
-"dm": "10.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 10,
-"lo": 5,
-"rain_mm": 4.8,
-"rain_pct": 95,
-"wind": 17,
-"uv": 1,
-"sunrise": "08:06",
-"sunset": "16:38",
-"bar_l": 62,
-"bar_w": 38
-},
-{
-"date": "2026-12-11",
-"dow": "Fri",
-"dm": "11.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 10,
-"lo": 2,
-"rain_mm": 4.5,
-"rain_pct": 98,
-"wind": 23,
-"uv": 0,
-"sunrise": "08:06",
-"sunset": "16:38",
-"bar_l": 38,
-"bar_w": 62
-},
-{
-"date": "2026-12-12",
-"dow": "Sat",
-"dm": "12.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 2,
-"lo": -2,
-"rain_mm": 0,
-"rain_pct": 38,
-"wind": 5,
-"uv": 1,
-"sunrise": "08:07",
-"sunset": "16:38",
-"bar_l": 8,
-"bar_w": 31
-},
-{
-"date": "2026-12-13",
-"dow": "Sun",
-"dm": "13.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
-"hi": 2,
-"lo": -3,
-"rain_mm": 0.0,
-"rain_pct": 16,
-"wind": 4,
-"uv": 1,
-"sunrise": "08:08",
-"sunset": "16:38",
-"bar_l": 0,
-"bar_w": 38
-},
-{
-"date": "2026-12-14",
-"dow": "Mon",
-"dm": "14.12.",
-"label": "Drizzle",
-"icon": "🌦️",
-"hi": 8,
-"lo": 1,
-"rain_mm": 6.1,
-"rain_pct": 27,
-"wind": 22,
-"uv": 1,
-"sunrise": "08:09",
-"sunset": "16:38",
-"bar_l": 31,
-"bar_w": 54
-},
-{
-"date": "2026-12-15",
-"dow": "Tue",
-"dm": "15.12.",
-"label": "Drizzle",
-"icon": "🌦️",
-"hi": 8,
-"lo": 5,
-"rain_mm": 1.8,
-"rain_pct": 25,
-"wind": 20,
-"uv": 1,
-"sunrise": "08:10",
-"sunset": "16:38",
-"bar_l": 62,
-"bar_w": 23
-}
-],
-"lo": -3,
-"hi": 10
-}
-},
 "2026-12-07": {
 "date": "2026-12-07",
 "built_at": "2026-12-07T07:59:43.855431+00:00",
@@ -6755,6 +5788,982 @@
 ],
 "lo": 0,
 "hi": 10
+}
+},
+"2026-12-13": {
+"date": "2026-12-13",
+"built_at": "2026-12-13T02:19:26.197157+00:00",
+"built_local": "03:19",
+"edition": "Morning",
+"feeds_ok": 52,
+"feeds_total": 55,
+"sections": [
+{
+"id": "world",
+"title": "World",
+"count": 10,
+"thin": false,
+"groups": [
+{
+"id": "world",
+"title": null,
+"items": [
+{
+"id": "15600eff2680f12a",
+"title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+"url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+"source": "France 24",
+"when": "Sat 09:50",
+"also": [
+"The Hindu",
+"DW",
+"Africanews",
+"BBC World"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/0978cbe4-f62f-11f1-8a4c-2733bb4eb9ba/w:1024/p:16x9/AP26346351201244.jpg",
+"excerpt": ""
+},
+{
+"id": "0964538b3d29cb78",
+"title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+"url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+"source": "France 24",
+"when": "Sat 15:45",
+"also": [
+"SCMP",
+"BBC World"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/ab80fc44-f63a-11f1-9ea1-2733bb4eb9ba/w:1024/p:16x9/4c47d2bb165811b50f1f207e65174a6a509a18c7.jpg",
+"excerpt": ""
+},
+{
+"id": "95ef21be875a963e",
+"title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+"url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+"source": "The Hindu",
+"when": "03:05",
+"also": [
+"BBC World"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/qx8jez/article71809013.ece/alternates/LANDSCAPE_1200/2026-12-12T225738Z_1991879286_RC2L6PAMLMHN_RTRMADP_3_CANADA-INDIA.JPG",
+"excerpt": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”"
+},
+{
+"id": "a171387ccbe84bd8",
+"title": "1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns",
+"url": "https://www.thehindu.com/news/international/1450-myanmar-nationals-arrive-from-malaysia-in-2nd-sea-based-repatriation-despite-safety-concerns/article71808607.ece",
+"source": "The Hindu",
+"when": "Sat 17:43",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/dngxin/article71808688.ece/alternates/LANDSCAPE_1200/AFP_E2AZ2X6.jpg",
+"excerpt": ""
+},
+{
+"id": "eef1775b2a31ec39",
+"title": "India’s Modi faces Sikh protesters at Toronto rally",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "Sat 07:39",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-modi-protest-1112-1797057339.png?resize=1920%2C1080&quality=80",
+"excerpt": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada."
+},
+{
+"id": "c327af94fb5bda21",
+"title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "Sat 01:12",
+"also": [
+"BBC World"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-milwaukee-1112-clip_-1797034281.png?resize=1920%2C1080&quality=80",
+"excerpt": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims."
+},
+{
+"id": "679bf2409bee5d4d",
+"title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 Leaders’ meeting in U.S.",
+"url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+"source": "The Hindu",
+"when": "03:08",
+"also": [],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/3yxl2b/article71809892.ece/alternates/LANDSCAPE_1200/2026-12-13T013158Z_1715871268_RC2J6PA20AC3_RTRMADP_3_CANADA-INDIA.JPG",
+"excerpt": "Nrendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney"
+},
+{
+"id": "3dc6692206798801",
+"title": "Nearly 1,000 Santas take over London streets for charity ride",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "02:44",
+"also": [],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797126283.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride."
+},
+{
+"id": "ae025909e982d754",
+"title": "G20 Summit: Trump excludes South Africa from Florida gathering",
+"url": "http://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/",
+"source": "Africanews",
+"when": "Sat 17:16",
+"also": [],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/03/19/09/640x360_cmsv2_88ee9ca3-7d70-5741-88d3-7546c760f9ba-10031909.jpg?1797087399",
+"excerpt": "The decision stems from a major diplomatic falling-out between Washington and Pretoria since Donald Trump's return to office."
+},
+{
+"id": "015e6403b9a039a2",
+"title": "Valle de Bravo, a ‘magical town’ besieged by law enforcement where fear still reigns: ‘La Familia Michoacana is still here’",
+"url": "https://english.elpais.com/international/2026-12-12/valle-de-bravo-a-magical-town-besieged-by-law-enforcement-where-fear-still-reigns-la-familia-michoacana-is-still-here.html",
+"source": "El País English",
+"when": "Sat 05:00",
+"also": [],
+"lang": "en",
+"image": "https://images.english.elpais.com/resizer/v2/QMKTGNFC4NBHLDFAECOT2P5PWU.jpg?auth=52970836eeb64a7eb3e12cfa5d0a3f695b4c54eb92c07932d08d237e4c899716",
+"excerpt": ""
+}
+]
+}
+],
+"lead": "15600eff2680f12a"
+},
+{
+"id": "basel",
+"title": "Basel",
+"count": 10,
+"thin": false,
+"groups": [
+{
+"id": "basel",
+"title": null,
+"items": [
+{
+"id": "6c912c2d759ea07f",
+"title": "Druck aus den USA – Medikamentenpreis-Dilemma: Die Diskussion geht erst richtig los",
+"url": "https://www.srf.ch/news/schweiz/druck-aus-den-usa-medikamentenpreis-dilemma-die-diskussion-geht-erst-richtig-los",
+"source": "SRF News",
+"when": "Sat 20:45",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/bd9dcf.webp",
+"excerpt": "Der Pharmastandort Schweiz steht wegen den USA unter Druck. Eine Expertengruppe schlägt Massnahmen vor. Eine Analyse."
+},
+{
+"id": "ba3951cc2d0db265",
+"title": "Überalterung – Erwerbstätige und Senioren – Schieflage in kleinen Kantonen",
+"url": "https://www.srf.ch/news/schweiz/ueberalterung-erwerbstaetige-und-senioren-schieflage-in-kleinen-kantonen",
+"source": "SRF News",
+"when": "Sat 18:51",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/94e3d5.webp",
+"excerpt": "Wer bezahlt eine funktionierende Pflege- und Gesundheitsversorgung? Glarus und Appenzell Ausserrhoden suchen Antworten."
+},
+{
+"id": "7d08d7dc484b5352",
+"title": "Budgetdebatte im Parlament – Zürcher Schulen sollen Klimaanlagen erhalten",
+"url": "https://www.srf.ch/news/schweiz/budgetdebatte-im-parlament-zuercher-schulen-sollen-klimaanlagen-erhalten",
+"source": "SRF News",
+"when": "Sat 18:14",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/82ff65.webp",
+"excerpt": "Das Stadtzürcher Parlament hat beschlossen, die Schulen bis zum nächsten Sommer mit den Geräten auszustatten."
+},
+{
+"id": "81496e9e1c83c328",
+"title": "Unbewilligte Demonstration ohne Sachbeschädigungen",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-unbewilligte-demonstration-ohne-sachbeschaedigungen",
+"source": "Kanton Basel-Stadt",
+"when": "03:19",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "82c92ed213a2f219",
+"title": "Unbewilligte Jugend-Demonstration: Grosseinsatz der Polizei bei Jugendstreik in Basel",
+"url": "https://www.bazonline.ch/jugenddemo-akt-iii-am-samstag-in-basel-angekuendigt-582244399181",
+"source": "Basler Zeitung",
+"when": "Sat 15:09",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/A76rF8k5KfoB3JRD6NwICX.jpg",
+"excerpt": ""
+},
+{
+"id": "4ae4ee773aef90f7",
+"title": "Vögel sind auch nur Menschen",
+"url": "https://onlinereports.ch/a/lucia-di-lammermoor-am-theater-basel-voegel-sind-auch-nur-menschen",
+"source": "OnlineReports",
+"when": "01:28",
+"also": [],
+"lang": "de",
+"image": "https://media-onlinereports.wepublish.cloud/01a26cbd-79e7-73fc-9a98-c5278e82b682?quality=80&sig=fc9LJQH9A1JmOkrfmwWQHaqH9IA9Hxm0C-YZoBxvCDdAskACY-cdtHic2z5Zg3Nn1erMA5pRAe3zuyu8KRI2DA",
+"excerpt": "Im Fokus: Regula Mühlemann. Sie singt am Theater Basel die mörderische Titelpartie."
+},
+{
+"id": "ae0f5ea39cc03d11",
+"title": "«Ich wollte euch Danke sagen für euren Mut»: Die AfD-Chefin Alice Weidel besucht die Schweizer Freiheitstrychler",
+"url": "https://www.nzz.ch/schweiz/ich-wollte-euch-danke-sagen-fuer-euren-mut-die-afd-chefin-alice-weidel-besucht-die-schweizer-freiheitstrychler-ld.10087335",
+"source": "NZZ",
+"when": "Sat 21:50",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/11/2d064e98-3c73-475b-b048-d737337fcfbf.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3061,3061,x803,y0",
+"excerpt": ""
+},
+{
+"id": "1a5e578114736556",
+"title": "Pro Natura in der Kritik: «Schlimmer als die Zeugen Jehovas»: Aufdringliche Werber verärgern Gundeli-Bewohner",
+"url": "https://www.bazonline.ch/pro-natura-aufdringliche-werber-im-basler-gundeli-703246241401",
+"source": "Basler Zeitung",
+"when": "Sat 07:07",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/DgBXtNqt49FB7uRuYC2PJB.jpg",
+"excerpt": ""
+},
+{
+"id": "6770af50471b7a6c",
+"title": "Basler Beizenkenner: «Wer das Menü mit dem QR-Code scannt, kann es sich gleich nach Hause bestellen», sagt Martin Jenni",
+"url": "https://www.bazonline.ch/martin-jenni-warum-die-basler-beizen-traege-wirken-575010931890",
+"source": "Basler Zeitung",
+"when": "Sat 06:36",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/413msnaWa7p8zrGHbRs2ki.jpg",
+"excerpt": ""
+},
+{
+"id": "53fbae0b9d9e6450",
+"title": "Radon in Schulen und Kindergärten: Vorsorgliche Massnahmen an sechs Standorten erforderlich",
+"url": "https://www.bs.ch/medienmitteilungen/gd/2026-radon-schulen-und-kindergaerten-vorsorgliche-massnahmen-sechs-standorten-erforderlich",
+"source": "Kanton Basel-Stadt",
+"when": "Sat 15:44",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+}
+]
+}
+],
+"lead": "6c912c2d759ea07f"
+},
+{
+"id": "sport",
+"title": "Sport",
+"count": 13,
+"thin": false,
+"groups": [
+{
+"id": "cycling",
+"title": "Cycling",
+"items": [
+{
+"id": "bdc2a5cc600c20b7",
+"title": "US Cyclocross National Championships: Eric Brunner solos to back-to-back elite men’s title",
+"url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/elite-men/results/",
+"source": "Cyclingnews",
+"when": "00:23",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/Vw3mgY5EU3DSkAaE2ckEY8-1920-80.jpg",
+"excerpt": "Ivan Sippy is second and Dylan Zakrajsek takes third in Fayetteville"
+},
+{
+"id": "d80f99b037855929",
+"title": "US Cyclocross National Championships: Pan-Am champion Alyssa Sarkisov dedicates elite women's title to Tofik Bashir",
+"url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/elite-women/results/",
+"source": "Cyclingnews",
+"when": "Sat 23:20",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/2kVQPVofM2ov6HF3bqaNtg-1920-80.jpg",
+"excerpt": "Bloodied-knee Lidia Cusack is second and Mia Aseltine takes third in Fayetteville"
+},
+{
+"id": "d748bd1d998f9ef6",
+"title": "'The knockout blow that will be our undoing' - Warren Barguil downbeat on Picnic PostNL status as UCI reject WorldTour license application",
+"url": "https://www.cyclingnews.com/pro-cycling/the-knockout-blow-that-will-be-our-undoing-warren-barguil-downbeat-on-picnic-postnl-status-as-uci-reject-worldtour-license-application/",
+"source": "Cyclingnews",
+"when": "Sat 14:26",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/EdBYBNc5CKi9U39ZRBFZE9-1920-80.jpg",
+"excerpt": "Doubt over future of team persists following a difficult year for the Dutch organisation"
+},
+{
+"id": "5e047023e4888430",
+"title": "Picnic-PostNL to ride Lauf bikes in 2027",
+"url": "https://escapecollective.com/picnic-postnl-to-ride-lauf-bikes-in-2027/",
+"source": "Escape Collective",
+"when": "Sat 21:11",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
+},
+{
+"id": "80e1211d6e8085c2",
+"title": "‘Privacy Mode Off’: Van Der Poel Finally Confirms Tight Cyclocross Schedule",
+"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/van-der-poel-confirms-cyclocross-schedule/",
+"source": "Velo",
+"when": "Sat 20:15",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2259420625.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "c34f990bb5a19c2a",
+"title": "Van der Poel will race CX this winter after all, starting next weekend",
+"url": "https://escapecollective.com/van-der-poel-will-race-cx-this-winter-after-all-starting-next-weekend/",
+"source": "Escape Collective",
+"when": "Sat 19:32",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
+},
+{
+"id": "0a0014821ac72594",
+"title": "‘Pro Cyclist Meat’ for the Cannibal: Unexpected Return of One of the Biggest Cyclocross Stars in History",
+"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/pro-cyclist-meat-for-the-cannibal-unexpected-return-of-one-of-the-biggest-cyclocross-stars-in-history/",
+"source": "Velo",
+"when": "Sat 19:22",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-532836948.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "5f08c5eeb0fb47c9",
+"title": "Pro Cyclists Are Testing a 160-Gram Airbag Jersey",
+"url": "https://velo.outsideonline.com/road/road-gear/castelli-160-gram-cycling-airbag-jersey/",
+"source": "Velo",
+"when": "Sat 18:55",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/07/PRETDF26-5821.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "1f6567b15f8717f6",
+"title": "'Everyone thinks this is the end of the team' – Barguil on Picnic-PostNL saga",
+"url": "https://escapecollective.com/everyone-thinks-this-is-the-end-of-the-team-barguil-on-picnic-postnl-saga/",
+"source": "Escape Collective",
+"when": "Sat 16:39",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/corvos-alpes-maritimes-2026-barguil.jpg",
+"excerpt": "Warren Barguil describes Picnic-PostNL's shaky foundations as the team enters legal proceedings protesting the UCI's denial of its WorldTeam status."
+}
+]
+},
+{
+"id": "teams",
+"title": "Teams",
+"items": [
+{
+"id": "1dc76a8947c536cf",
+"title": "Reliving Fred Lynn's monster night in the Motor City",
+"url": "https://www.mlb.com/redsox/news/fred-lynn-3-homer-10-rbi-game-in-detroit",
+"source": "MLB.com",
+"when": "Sat 21:03",
+"also": [],
+"lang": "en",
+"image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/prt9db57ptbwgpzbggkt.jpg",
+"excerpt": ""
+},
+{
+"id": "a70443cd1e6c50a0",
+"title": "After Further Review: what trends are forming for the Tommy DeVito-led Patriots offense?",
+"url": "https://www.patriots.com/news/after-further-review-what-trends-are-forming-for-the-tommy-devito-led-patriots-offense",
+"source": "Patriots.com",
+"when": "Fri 23:34",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/opthg3ugfgetea90lzly.jpg",
+"excerpt": "With three starts under his belt, how are defenses adjusting to the Patriots offense with DeVito now under center?"
+},
+{
+"id": "42911c78d17330cf",
+"title": "Två SM-guld med MFF – varvar ner i femman",
+"url": "https://www.sydsvenskan.se/sport/sydsvenskan-sport-direkt-de-senaste-nyheterna/?ifr-dir-postId=f5ff1fae-9b12-4da5-943f-95a525e1f140",
+"source": "Sydsvenskan",
+"when": "Fri 12:09",
+"also": [],
+"lang": "sv",
+"image": null,
+"excerpt": "Lägger inte skorna på hyllan."
+},
+{
+"id": "986266eaf25d1e4d",
+"title": "No. 20 UConn Hosts No. 5 Kansas On Saturday Night",
+"url": "https://uconnhuskies.com/news/2026/12/10/mens-basketball-no-20-uconn-hosts-no-5-kansas-on-saturday-night",
+"source": "UConn Huskies",
+"when": "Fri 03:28",
+"also": [],
+"lang": "en",
+"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/CM9_2354.JPG",
+"excerpt": ""
+}
+]
+},
+{
+"id": "cfb",
+"title": "College football",
+"items": []
+},
+{
+"id": "sumo",
+"title": "Sumo",
+"items": []
+}
+],
+"lead": "bdc2a5cc600c20b7"
+},
+{
+"id": "chess",
+"title": "Chess",
+"count": 8,
+"thin": false,
+"groups": [
+{
+"id": "chess",
+"title": null,
+"items": [
+{
+"id": "465b2be99d36267b",
+"title": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
+"url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
+"source": "FIDE",
+"when": "00:01",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WCM-2026-Closing.jpg",
+"excerpt": ""
+},
+{
+"id": "68fa4f4e92b136db",
+"title": "Gukesh opens up about life beyond the World Championship",
+"url": "https://www.fide.com/gukesh-opens-up-about-life-beyond-the-world-championship/",
+"source": "FIDE",
+"when": "Sat 18:57",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/Gukesh-Interview-00.jpg",
+"excerpt": ""
+},
+{
+"id": "2355274a4c8cbbec",
+"title": "Gukesh, the day after: \"I don't have any regrets\"",
+"url": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+"source": "ChessBase",
+"when": "Sat 21:00",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133718_l200",
+"excerpt": ""
+},
+{
+"id": "660fc7e23acf0321",
+"title": "Javokhir Sindarov: “I just want to play chess and love the game”",
+"url": "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/",
+"source": "FIDE",
+"when": "Sat 01:53",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/Sindarov-Interview.jpg",
+"excerpt": ""
+},
+{
+"id": "7c3a5c798f28064d",
+"title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
+"url": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
+"source": "ChessBase",
+"when": "Sat 17:08",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133713_l200",
+"excerpt": ""
+},
+{
+"id": "8e01bc711db12bf5",
+"title": "Roman Vidonyak – Interview with a world champion's coach",
+"url": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+"source": "ChessBase",
+"when": "Sat 15:35",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133714_l200",
+"excerpt": ""
+},
+{
+"id": "dd0c055941cb8d53",
+"title": "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis",
+"url": "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
+"source": "Chess.com",
+"when": "Fri 21:57",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2310581.6087ec7e.5000x5000o.29ab68440744.jpg",
+"excerpt": ""
+},
+{
+"id": "c38f64b4e1602c02",
+"title": "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13",
+"url": "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
+"source": "Chess.com",
+"when": "Sat 02:01",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2309491.fc7f4e0b.5000x5000o.74f87959b2b5.jpg",
+"excerpt": ""
+}
+]
+}
+],
+"lead": "465b2be99d36267b"
+},
+{
+"id": "ai",
+"title": "AI",
+"count": 8,
+"thin": false,
+"groups": [
+{
+"id": "ai",
+"title": null,
+"items": [
+{
+"id": "88cf522fa48ba21d",
+"title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+"url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+"source": "Databricks",
+"when": "Fri 17:00",
+"also": [],
+"lang": "en",
+"image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-Instructed-Retriever-2-frontier-quality-search-across-enterprise-data-OG-1200x628-2x.png",
+"excerpt": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built..."
+},
+{
+"id": "685e8636885ae4b8",
+"title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+"url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+"source": "Databricks",
+"when": "Fri 00:00",
+"also": [],
+"lang": "en",
+"image": "https://www.databricks.com/sites/default/files/2026-12/Copy-of-Industry-Blog-OG-Images-5.png",
+"excerpt": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data..."
+},
+{
+"id": "69c7c123990ff96c",
+"title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+"url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+"source": "Databricks",
+"when": "Thu 23:00",
+"also": [],
+"lang": "en",
+"image": "https://www.databricks.com/sites/default/files/blog_images/power-genie-agents-with-snomed-ct-and-blog-img-og.png",
+"excerpt": "Healthcare and life sciences organizations are accelerating and standardizing their..."
+},
+{
+"id": "a48f6577ca650589",
+"title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+"url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+"source": "Simon Willison",
+"when": "Sat 00:52",
+"also": [],
+"lang": "en",
+"image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+"excerpt": ""
+},
+{
+"id": "56da291582f2d1ac",
+"title": "datasette-graphql 3.2a0",
+"url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+"source": "Simon Willison",
+"when": "Fri 22:16",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "d109eb668f30a72c",
+"title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+"url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+"source": "Simon Willison",
+"when": "00:54",
+"also": [],
+"lang": "en",
+"image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+"excerpt": ""
+},
+{
+"id": "27db0d8290a60bc7",
+"title": "Scaling agentic AI across the healthcare revenue cycle",
+"url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+"source": "McKinsey",
+"when": "Fri 01:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "962f8099c4bde667",
+"title": "The future of marketing: Unlocking enterprise growth with AI",
+"url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+"source": "McKinsey",
+"when": "Thu 01:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+}
+]
+}
+],
+"lead": "88cf522fa48ba21d"
+},
+{
+"id": "rd",
+"title": "R&D",
+"count": 8,
+"thin": false,
+"groups": [
+{
+"id": "rd",
+"title": null,
+"items": [
+{
+"id": "84b7204176534676",
+"title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+"url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+"source": "Endpoints News",
+"when": "Sat 14:01",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2026/06/BeOne-Medicines-website-tile1.jpg",
+"excerpt": ""
+},
+{
+"id": "063666444cd4f86d",
+"title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+"url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+"source": "Endpoints News",
+"when": "Fri 16:55",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2025/03/News-Briefing-Social-and-Tile.jpg",
+"excerpt": ""
+},
+{
+"id": "73f6c1e97693287f",
+"title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
+"url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
+"source": "Endpoints News",
+"when": "Fri 14:00",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2025/05/Heart-shutterstock-4.jpg",
+"excerpt": ""
+},
+{
+"id": "fba54a810db836c9",
+"title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+"url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+"source": "EMA",
+"when": "Fri 12:01",
+"also": [],
+"lang": "en",
+"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2026-06/2026_CHMP_WEB_AD486628907_0.png.webp?itok=Qucz1sa3",
+"excerpt": ""
+},
+{
+"id": "4a2367b3a8aa953d",
+"title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+"url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+"source": "FDA",
+"when": "Fri 23:29",
+"also": [],
+"lang": "en",
+"image": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+"excerpt": ""
+},
+{
+"id": "fe5b38176aa60f04",
+"title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+"url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+"source": "BioPharma Dive",
+"when": "Fri 17:32",
+"also": [],
+"lang": "en",
+"image": "https://imgproxy.divecdn.com/XrOr5R9UQcX8yg9ryEQ70Jfa38cFD8cZBYkwUmjb1LQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzAxMzE5MTc0LmpwZw==.webp",
+"excerpt": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy."
+},
+{
+"id": "cba0b24b6d361232",
+"title": "This week in charts: the year in biotech M&A and IPOs",
+"url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+"source": "BioPharma Dive",
+"when": "Fri 13:00",
+"also": [],
+"lang": "en",
+"image": "https://imgproxy.divecdn.com/noY6Oanv5v-_yDQZKEqBBDkEKvecYGoj9vaCkgyW_q0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgxODMyMjUyX20yY2w4SnouanBn.webp",
+"excerpt": ""
+},
+{
+"id": "5b77cdf26b822504",
+"title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+"url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+"source": "BioPharma Dive",
+"when": "Fri 18:12",
+"also": [],
+"lang": "en",
+"image": "https://imgproxy.divecdn.com/idsdMAHsPbXObDUtQW2qRG7uveBUVv6HCTn9NTtlDOI/g:nowe:0:0/c:1207:682/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgzOTIxNzkzLmpwZw==.webp",
+"excerpt": ""
+}
+]
+}
+],
+"lead": "84b7204176534676"
+}
+],
+"weather": {
+"place": "Münchenstein",
+"today": {
+"date": "2026-12-13",
+"dow": "Today",
+"dm": "13.12.",
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 9,
+"lo": 0,
+"rain_mm": 0.7,
+"rain_pct": 98,
+"wind": 14,
+"uv": 0,
+"sunrise": "08:08",
+"sunset": "16:38",
+"bar_l": 0,
+"bar_w": 75
+},
+"slots": [
+{
+"name": "Morning",
+"temp": 2,
+"icon": "🌦️",
+"label": "Light rain",
+"rain_pct": 38
+},
+{
+"name": "Afternoon",
+"temp": 7,
+"icon": "☁️",
+"label": "Overcast",
+"rain_pct": 53
+},
+{
+"name": "Evening",
+"temp": 8,
+"icon": "☁️",
+"label": "Overcast",
+"rain_pct": 58
+}
+],
+"days": [
+{
+"date": "2026-12-13",
+"dow": "Today",
+"dm": "13.12.",
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 9,
+"lo": 0,
+"rain_mm": 0.7,
+"rain_pct": 98,
+"wind": 14,
+"uv": 0,
+"sunrise": "08:08",
+"sunset": "16:38",
+"bar_l": 0,
+"bar_w": 75
+},
+{
+"date": "2026-12-14",
+"dow": "Mon",
+"dm": "14.12.",
+"label": "Overcast",
+"icon": "☁️",
+"hi": 8,
+"lo": 5,
+"rain_mm": 0,
+"rain_pct": 38,
+"wind": 9,
+"uv": 1,
+"sunrise": "08:09",
+"sunset": "16:38",
+"bar_l": 42,
+"bar_w": 25
+},
+{
+"date": "2026-12-15",
+"dow": "Tue",
+"dm": "15.12.",
+"label": "Fog",
+"icon": "🌫️",
+"hi": 10,
+"lo": 3,
+"rain_mm": 0,
+"rain_pct": 4,
+"wind": 5,
+"uv": 2,
+"sunrise": "08:10",
+"sunset": "16:38",
+"bar_l": 25,
+"bar_w": 58
+},
+{
+"date": "2026-12-16",
+"dow": "Wed",
+"dm": "16.12.",
+"label": "Fog",
+"icon": "🌫️",
+"hi": 10,
+"lo": 2,
+"rain_mm": 0,
+"rain_pct": 0,
+"wind": 5,
+"uv": 2,
+"sunrise": "08:11",
+"sunset": "16:38",
+"bar_l": 17,
+"bar_w": 67
+},
+{
+"date": "2026-12-17",
+"dow": "Thu",
+"dm": "17.12.",
+"label": "Fog",
+"icon": "🌫️",
+"hi": 11,
+"lo": 1,
+"rain_mm": 0,
+"rain_pct": 31,
+"wind": 5,
+"uv": 1,
+"sunrise": "08:11",
+"sunset": "16:39",
+"bar_l": 8,
+"bar_w": 83
+},
+{
+"date": "2026-12-18",
+"dow": "Fri",
+"dm": "18.12.",
+"label": "Fog",
+"icon": "🌫️",
+"hi": 9,
+"lo": 2,
+"rain_mm": 0,
+"rain_pct": 47,
+"wind": 5,
+"uv": 1,
+"sunrise": "08:12",
+"sunset": "16:39",
+"bar_l": 17,
+"bar_w": 58
+},
+{
+"date": "2026-12-19",
+"dow": "Sat",
+"dm": "19.12.",
+"label": "Light showers",
+"icon": "🌦️",
+"hi": 12,
+"lo": 2,
+"rain_mm": 2.5,
+"rain_pct": 68,
+"wind": 15,
+"uv": 0,
+"sunrise": "08:13",
+"sunset": "16:39",
+"bar_l": 17,
+"bar_w": 83
+},
+{
+"date": "2026-12-20",
+"dow": "Sun",
+"dm": "20.12.",
+"label": "Light showers",
+"icon": "🌦️",
+"hi": 9,
+"lo": 4,
+"rain_mm": 6.1,
+"rain_pct": 66,
+"wind": 28,
+"uv": 0,
+"sunrise": "08:13",
+"sunset": "16:40",
+"bar_l": 33,
+"bar_w": 42
+},
+{
+"date": "2026-12-21",
+"dow": "Mon",
+"dm": "21.12.",
+"label": "Drizzle",
+"icon": "🌦️",
+"hi": 4,
+"lo": 3,
+"rain_mm": 6.2,
+"rain_pct": 39,
+"wind": 23,
+"uv": 1,
+"sunrise": "08:14",
+"sunset": "16:40",
+"bar_l": 25,
+"bar_w": 8
+},
+{
+"date": "2026-12-22",
+"dow": "Tue",
+"dm": "22.12.",
+"label": "Light snow",
+"icon": "🌨️",
+"hi": 6,
+"lo": 0,
+"rain_mm": 7.6,
+"rain_pct": 41,
+"wind": 12,
+"uv": 1,
+"sunrise": "08:14",
+"sunset": "16:41",
+"bar_l": 0,
+"bar_w": 50
+}
+],
+"lo": 0,
+"hi": 12
 }
 }
 }
