@@ -5823,10 +5823,10 @@
 },
 "2026-12-14": {
 "date": "2026-12-14",
-"built_at": "2026-12-14T06:44:33.418680+00:00",
-"built_local": "07:44",
-"edition": "Morning",
-"feeds_ok": 51,
+"built_at": "2026-12-14T13:57:27.877788+00:00",
+"built_local": "14:57",
+"edition": "Midday",
+"feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
 {
@@ -5840,11 +5840,11 @@
 "title": null,
 "items": [
 {
-"id": "47432292c59d4f2d",
-"title": "Former Canadian Prime Minister Paul Martin dies at 88",
-"url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
-"source": "DW",
-"when": "03:54",
+"id": "241ec6b521f83d5d",
+"title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+"url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+"source": "France 24",
+"when": "12:27",
 "also": [
 "The Hindu",
 "Al Jazeera",
@@ -5852,20 +5852,37 @@
 "SCMP"
 ],
 "lang": "en",
-"image": "https://static.dw.com/image/80214444_6.jpg",
-"excerpt": "Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999."
+"image": "https://s.france24.com/media/display/c2d70a56-f7ab-11f1-9f64-79671445f994/w:1024/p:16x9/EN-20261214-101341-101534-CS.jpg",
+"excerpt": ""
 },
 {
-"id": "87d83e5e4345d36b",
-"title": "About 40 Indian miners trapped after explosion in coal mine",
-"url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+"id": "65e5bd7f15bba9f2",
+"title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+"url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
 "source": "France 24",
-"when": "Sun 22:07",
+"when": "09:05",
 "also": [
-"Al Jazeera"
+"The Hindu",
+"Al Jazeera",
+"DW",
+"SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/4ba2883a-f737-11f1-addb-efe0e62d6892/w:1024/p:16x9/AFP-20210516-chakraborty-notitle210516-np86T-v1-HighRes-CoronavirusEmergencyInI.jpg",
+"image": "https://s.france24.com/media/display/1b60b488-f793-11f1-9531-efe0e62d6892/w:1024/p:16x9/AP26345428099165.jpg",
+"excerpt": ""
+},
+{
+"id": "119d30401da0bae9",
+"title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+"url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
+"source": "Africanews",
+"when": "10:21",
+"also": [
+"DW",
+"The Hindu"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/03/33/82/640x360_cmsv2_0630e5a6-0750-5ebd-8099-eca8cfda5d3a-10033382.jpg?1797236113",
 "excerpt": ""
 },
 {
@@ -5873,13 +5890,41 @@
 "title": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
 "url": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
 "source": "The Hindu",
-"when": "07:37",
+"when": "11:49",
 "also": [
 "Al Jazeera"
 ],
 "lang": "en",
 "image": "https://th-i.thgim.com/public/incoming/up1iuz/article71812612.ece/alternates/LANDSCAPE_1200/2309757177.jpg",
 "excerpt": "G20 Miami summit: Attending leaders, agenda on AI, trade, Ukraine, Putin via Zoom, and security–venue controversies at Trump’s Doral resort"
+},
+{
+"id": "05449ee99d8059a5",
+"title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+"url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "01:05",
+"also": [
+"The Hindu",
+"BBC World",
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1920%2C1440",
+"excerpt": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny."
+},
+{
+"id": "20b69ce635c986dd",
+"title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+"url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+"source": "The Hindu",
+"when": "08:38",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/3banvt/article71813178.ece/alternates/LANDSCAPE_1200/2026-12-11T111148Z_1725743634_RC2J5PAHWOWA_RTRMADP_3_IRAN-CRISIS-YEMEN-DRONE.JPG",
+"excerpt": ""
 },
 {
 "id": "9f116f6bca72927a",
@@ -5895,17 +5940,17 @@
 "excerpt": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks."
 },
 {
-"id": "05449ee99d8059a5",
-"title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-"url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "01:05",
+"id": "781820fa47c78cdd",
+"title": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
+"url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
+"source": "The Hindu",
+"when": "Sun 10:53",
 "also": [
 "SCMP"
 ],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1920%2C1440",
-"excerpt": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny."
+"image": "https://th-i.thgim.com/public/incoming/oyd5xc/article71810054.ece/alternates/LANDSCAPE_1200/2026-12-12T010014Z_1312601960_RC207X91ZNOM_RTRMADP_3_CHINA-POLITICS-XI.JPG",
+"excerpt": ""
 },
 {
 "id": "33ff6fa9e627e7b1",
@@ -5921,53 +5966,20 @@
 "excerpt": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism."
 },
 {
-"id": "20b69ce635c986dd",
-"title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait",
-"url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
-"source": "The Hindu",
-"when": "07:36",
-"also": [],
-"lang": "en",
-"image": "https://www.thehindu.com/theme/images/og-image.png",
-"excerpt": "In late November, two Italians were killed in ‌a drone attack in Kuwait that both Italy and Kuwait blamed on Iran, although Tehran denied any involvement."
-},
-{
-"id": "e380841508c9df5a",
-"title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
-"url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
-"source": "The Hindu",
-"when": "07:30",
-"also": [],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/v41sjn/article71812886.ece/alternates/LANDSCAPE_1200/AVI-INDIGO-CFM-GBDG9E0M7.4.jpg.jpg",
-"excerpt": ""
-},
-{
-"id": "1c2a5ae9fa82ee29",
-"title": "Iran's Araghchi denounces US pressure in visit to Libya",
-"url": "http://www.africanews.com/2026/12/14/irans-araghchi-denounces-us-pressure-in-visit-to-libya/",
-"source": "Africanews",
-"when": "07:17",
-"also": [],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/03/27/54/640x360_cmsv2_a578a3c7-210c-52ea-b250-ecb56e4cd0ee-10032754.jpg?1797179238",
-"excerpt": "Iranian Foreign Minister Abbas Araghchi met with officials in western Libya on Sunday and said \"\"Iran cannot be sanctioned or blockaded\""
-},
-{
-"id": "027e857467617130",
-"title": "A success story: Over 200 remote workers from across the globe are transforming Benarrabá, a small town in southern Spain",
-"url": "https://english.elpais.com/economy-and-business/2026-12-13/a-success-story-over-200-remote-workers-from-across-the-globe-are-transforming-benarraba-a-small-town-in-southern-spain.html",
+"id": "d321a2df1b2d6a46",
+"title": "The trilemma of decarbonizing, competing and innovating in Europe",
+"url": "https://english.elpais.com/climate/2026-12-14/the-trilemma-of-decarbonizing-competing-and-innovating-in-europe.html",
 "source": "El País English",
-"when": "Sun 05:00",
+"when": "14:11",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/3DR4A64QDNCLDF4TGCKAH3XK4I.jpg?auth=d1759c5241780a77944306c3beddf9e5f843ac70e0d1a00f82650e6d04a2e045",
-"excerpt": "Since its launch in 2024, the Rooral project in the province of Málaga has been attracting digital nomads who spend time living alongside the town’s residents"
+"image": "https://images.english.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23",
+"excerpt": "The question is not whether reducing emissions comes at a cost, but how to design the regulations so that the burden is manageable"
 }
 ]
 }
 ],
-"lead": "47432292c59d4f2d"
+"lead": "241ec6b521f83d5d"
 },
 {
 "id": "basel",
@@ -5980,119 +5992,121 @@
 "title": null,
 "items": [
 {
-"id": "097010c46b25d0d0",
-"title": "Basler Heim stösst an Grenzen: «Nächstes Jahr wirst du nicht mehr hier sein, Noa»",
-"url": "https://www.bazonline.ch/durchgangsheim-basel-kesb-meldungen-fast-verdoppelt-429666540061",
+"id": "b43a09782434a830",
+"title": "Mietgericht – Zürcher Mietgericht muss Kündigung der Sugus-Häuser prüfen",
+"url": "https://www.srf.ch/news/schweiz/mietgericht-zuercher-mietgericht-muss-kuendigung-der-sugus-haeuser-pruefen",
+"source": "SRF News",
+"when": "09:31",
+"also": [
+"NZZ"
+],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/37b9bf.webp",
+"excerpt": "Das Zürcher Obergericht hebt einen Entscheid des Mietgerichts auf. Das muss die Kündigungen nun doch inhaltlich prüfen."
+},
+{
+"id": "d84587b7b061752a",
+"title": "SVP-Nationalrat Alois Huber – Warum Schulden bei Politikern heikel sind",
+"url": "https://www.srf.ch/news/schweiz/svp-nationalrat-alois-huber-warum-schulden-bei-politikern-heikel-sind",
+"source": "SRF News",
+"when": "14:31",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/06d273.webp",
+"excerpt": "Die Aargauer SVP legt einem Nationalrat den Rücktritt nahe, wegen Steuerschulden. Ein Experte ordnet ein."
+},
+{
+"id": "b86eaaf2efc6e85f",
+"title": "Streit um Basler Dächer: Solarpflicht für 8750 Gebäude: Gegner warnen vor vorzeitigen Dachsanierungen",
+"url": "https://www.bazonline.ch/solarpflicht-basel-stadt-buendnis-ergreift-das-referendum-468306400032",
 "source": "Basler Zeitung",
-"when": "06:21",
+"when": "13:53",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/E_vlE8e64rrBllSfv6zyxI.jpg",
-"excerpt": "Das Basler Durchgangsheim hat mehr Anfragen als Plätze. Ein Besuch an einem Ort, an dem trotz unfassbaren Schicksalen ein fröhlicher Alltag möglich ist."
+"image": "https://cdn.unitycms.io/images/5qLwltfh46T8ZUkXHHb3Vb.jpg",
+"excerpt": ""
 },
 {
-"id": "54a9476748d6c1d5",
-"title": "Flexibles Arbeiten – Arbeiten, wann es passt?",
-"url": "https://www.srf.ch/news/wirtschaft/flexibles-arbeiten-arbeiten-wann-es-passt",
+"id": "f440f04f05369a3e",
+"title": "Lieferdienste – GAV bewilligt: Höhere Mindestlöhne, mehr Kontrollen ab 2027",
+"url": "https://www.srf.ch/news/schweiz/lieferdienste-gav-bewilligt-hoehere-mindestloehne-mehr-kontrollen-ab-2027",
 "source": "SRF News",
-"when": "06:16",
+"when": "13:41",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/d1d13a.webp",
-"excerpt": "Im Homeoffice ist vieles flexibler. Doch auch hier gelten Regeln."
+"image": "https://www.srf.ch/static/cms/images//320ws/b7996b.webp",
+"excerpt": "Für die Schweizer Zustellbranche gelten erstmals verbindliche Mindeststandards. Der Bundesrat hat den GAV bewilligt."
 },
 {
-"id": "1977213b0f07c72f",
-"title": "Folgen des Hitzesommers – Trockenheit trifft Christbaum-Nachwuchs hart",
-"url": "https://www.srf.ch/news/schweiz/folgen-des-hitzesommers-trockenheit-trifft-christbaum-nachwuchs-hart",
-"source": "SRF News",
-"when": "05:57",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/d8c4b0.webp",
-"excerpt": "Tausende Jungtannen in der Nordwestschweiz sind vertrocknet. Christbaum-Produzenten rechnen mit grossen Ausfällen."
-},
-{
-"id": "d73dfebd4dc58fbd",
-"title": "Polizeieinsatz in Adelboden BE – Tödliche Schüsse in Adelboden: Fünf Polizisten vor Gericht",
-"url": "https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht",
-"source": "SRF News",
-"when": "05:50",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/abd178.webp",
-"excerpt": "2020 verstarb bei einem Einsatz der Sondereinheit Enzian ein Mann. Jetzt kommt der Fall vor das Regionalgericht."
-},
-{
-"id": "74dba8ed086cf18f",
-"title": "Adventfotorätsel: Wo ist das?: Türchen 14: Das vermeintlich unseriöse Gesellschaftshaus",
-"url": "https://www.bazonline.ch/adventsraetsel-basel-tuerchen-14-zeigt-ein-gesellschaftshaus-841060730074",
-"source": "Basler Zeitung",
-"when": "05:00",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/BIfRL1nmq0Y9mZ0RbChW9J.jpg",
-"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
-},
-{
-"id": "f88f06f35dd53cea",
-"title": "Kapo wittert Trendwende",
-"url": "https://bajour.ch/a/kantonspolizei-basel-wittert-trendwende",
+"id": "c4b6912a57ce19a6",
+"title": "Lehrpersonen sprechen sich gegen Genderverbot aus",
+"url": "https://bajour.ch/a/baselbiet-lehrpersonen-sprechen-sich-gegen-genderverbot-aus",
 "source": "Bajour",
-"when": "02:00",
+"when": "13:27",
+"also": [],
+"lang": "de",
+"image": "https://media-bajour.wepublish.cloud/01a2747b-24d1-70f5-864b-ac33d7bf8267?quality=80&sig=PrtWG-hr7_kMV4lz4s_COY5pTz3jItUOmHfTmfrm4HfDV7TZmUCdFDuMqxJRAZONi05LAOpi4FF9UYkKGgP9DA",
+"excerpt": ""
+},
+{
+"id": "bc8870d36c8dd97f",
+"title": "Wahlen Herbst 2027: Balz Stückelberger (FDP) will in den Ständerat",
+"url": "https://www.bazonline.ch/balz-stueckelberger-fdp-baselland-nominiert-staenderatskandidat-877069213591",
+"source": "Basler Zeitung",
+"when": "11:31",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/FN1jK5vDKIF83ic0yF85X-.jpg",
+"excerpt": ""
+},
+{
+"id": "05cbc652ba891ee4",
+"title": "BaZ-Wochen-Memo: Mehr Covid-Fälle und 11er-Tram fährt wieder: Nützliches Wissen für die neue Woche",
+"url": "https://www.bazonline.ch/basel-neuer-bvb-fahrplan-schulferien-und-covid-anstieg-963355905815",
+"source": "Basler Zeitung",
+"when": "11:21",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/F-xnATeRaE_8y92HdJ_4OQ.jpg",
+"excerpt": "Hier finden Sie jede Woche praktische Alltagstipps. Diese Woche: steigende Covid-Fallzahlen, neuer BVB-Fahrplan und früherer Schulschluss."
+},
+{
+"id": "41b82f297bbf2ed1",
+"title": "MFP-Kreisel wird rückgebaut",
+"url": "https://bajour.ch/a/mfp-kreisel-wird-rueckgebaut",
+"source": "Bajour",
+"when": "11:04",
 "also": [],
 "lang": "de",
 "image": null,
-"excerpt": "So viele Rekrutierungen wie seit 2012 nicht mehr."
+"excerpt": "Die neue Verkehrsführung hat sich nicht bewährt."
 },
 {
-"id": "3055462805be037b",
-"title": "Jugenddemo protestiert für bessere Zukunft",
-"url": "https://bajour.ch/a/jugenddemo-protestiert-in-basel-fuer-bessere-zukunft",
-"source": "Bajour",
-"when": "02:00",
+"id": "5c161def1b6920c2",
+"title": "Der Mobilitätsfonds unterstützt ein Mobilitätskonzept für Birsfelden",
+"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-der-mobilitaetsfonds-unterstuetzt-ein-mobilitaetskonzept-fuer-birsfelden",
+"source": "Kanton Basel-Stadt",
+"when": "14:57",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2714a-cdbf-71a0-862a-b2a78b9abcee?quality=80&sig=9Ire92S4Mx466e-whnz7qw_dtnR28wlVOBQpRP69VV4djYqb7oXTFjAIGJ5lwSR5C9bO2vX_2AafNPcg3H3FBg",
-"excerpt": "100 Personen an Demo am Samstag."
-},
-{
-"id": "018dd27d469a47a3",
-"title": "Stefanie Näf-Seiler",
-"url": "https://bajour.ch/a/stefanie-naef-seiler",
-"source": "Bajour",
-"when": "02:00",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a27137-5f3c-74ed-96fe-2ce3b8578d92?quality=80&sig=aR3gWIV9M1jfFXVACSqPV90KkazfYYpXab4LF7OPbyD5OWFYvDV7iR4JU-oaSsQ7pVMekuu9e3212ekFH6HzAA",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "21c9783f56b81003",
-"title": "Kulturpolitik: Auch kleine Kerzen sollen leuchten",
-"url": "https://onlinereports.ch/a/kolumne-mit-links-kulturpolitik-auch-kleine-kerzen-sollen-leuchten",
-"source": "OnlineReports",
-"when": "07:00",
+"id": "8db8db8ba5fad31c",
+"title": "Geschädigter flüchtet von Unfallstelle",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-geschaedigter-fluechtet-von-unfallstelle",
+"source": "Kanton Basel-Stadt",
+"when": "14:57",
 "also": [],
 "lang": "de",
-"image": "https://media-onlinereports.wepublish.cloud/01a265a0-865c-717b-a85a-16ef91a6f900?quality=80&sig=F6Y1cBGFfD_ByDrsAriSSS1a936H77bdCykbwIqc9oVxS9BzY57fMQZE-QEEWkphwOHFoScHpHHOTaHngR3SDQ",
-"excerpt": ""
-},
-{
-"id": "ae7c0cd7a21b471f",
-"title": "Erdbeben im Nordwesten Chinas fordert mindestens 61 Todesopfer",
-"url": "https://www.nzz.ch/panorama/erdbeben-im-nordwesten-chinas-fordert-mindestens-61-todesopfer-ld.10091583",
-"source": "NZZ",
-"when": "06:54",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/14/bb93b3ab-140a-4d09-9eda-765285f440e4.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3072,3072,x0,y0",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "097010c46b25d0d0"
+"lead": "b43a09782434a830"
 },
 {
 "id": "sport",
@@ -6105,105 +6119,103 @@
 "title": "Cycling",
 "items": [
 {
-"id": "ff4d87958e929762",
-"title": "'Some big ambitions' – Oscar Onley returns to the scene of his first WorldTour win with Tour Down Under season start in 2027",
-"url": "https://www.cyclingnews.com/pro-cycling/racing/some-big-ambitions-oscar-onley-returns-to-the-scene-of-his-first-worldtour-win-with-tour-down-under-season-start-in-2027/",
+"id": "1725fa0c119120ce",
+"title": "Spot the difference: Is this a new Canyon Inflite cyclo-cross bike?",
+"url": "https://www.cyclingnews.com/bikes/pro-bikes/spot-the-difference-is-this-a-new-canyon-inflite-cyclo-cross-bike/",
 "source": "Cyclingnews",
-"when": "06:56",
+"when": "14:22",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/973uSvC5XQDo9U3ecyYcdd-1920-80.jpg",
-"excerpt": "Another contender with a record of January form throwing their hat into the ring at the Australian race"
+"image": "https://cdn.mos.cms.futurecdn.net/QFUEUxrsdckGkVrdQTaB8h-1920-80.jpg",
+"excerpt": "Is Mathieu Van der Poel about to make his cyclocross return aboard a brand new machine?"
 },
 {
-"id": "82e1813344d2835c",
-"title": "World Cup Glasgow: Sara Casasola powers flawlessly through mud to secure back-to-back wins in elite women's race",
-"url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-glasgow-2026/women-elite/results/",
+"id": "f7ad39789f46bf0d",
+"title": "'Huge potential' – Glasgow goes mad for Mason as UCI Cyclo-cross World Cup breathes life into British racing scene",
+"url": "https://www.cyclingnews.com/pro-cycling/racing/huge-potential-glasgow-goes-mad-for-mason-as-uci-cyclo-cross-world-cup-breathes-life-into-british-racing-scene/",
 "source": "Cyclingnews",
-"when": "Sun 14:44",
-"also": [
-"Escape Collective"
-],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/PqAByw6Aftvnz4zciQxK6d-1920-80.jpg",
-"excerpt": "Lucinda Brand claws her way back to second place, Manon Bakker takes third at Kelvingrove Park"
-},
-{
-"id": "d710d767a8b0f75c",
-"title": "‘I didn't expect it’ – Emiel Verstrynge surprises himself with second at Glasgow World Cup in first cyclo-cross race this season",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-didnt-expect-it-emiel-verstrynge-surprises-himself-with-second-in-glasgow-in-first-cyclo-cross-race-this-season/",
-"source": "Cyclingnews",
-"when": "Sun 18:32",
+"when": "14:12",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/VTKiGwjaBXNAUFFsny3EH8-1920-80.jpg",
-"excerpt": "Belgian is looking ahead to a busy Christmas campaign racing after two-month break"
+"image": "https://cdn.mos.cms.futurecdn.net/BDpn2fZ6THzKrPNpbCgebV-1920-80.jpg",
+"excerpt": "Cyclingnews was in Kelvingrove Park to take in the bagpipes and huge crowds as race organisers plan for 2027 return after massive success of inaugural edition"
 },
 {
-"id": "ae68cbbf4441175b",
-"title": "CX Gallery: Mason-mania lights up a muddy first-time World Cup in Glasgow",
-"url": "https://escapecollective.com/cx-gallery-mason-mania-lights-up-a-muddy-first-time-world-cup-in-glasgow/",
+"id": "bb749fc9cfbfe475",
+"title": "Tadej Pogačar voted BBC World Sport Star ahead of Formula 1, Winter Olympics and athletics stars – cycling's first winner since 1963",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-voted-bbc-world-sport-star-ahead-of-formula-1-winter-olympics-and-athletics-stars-cyclings-first-winner-since-1963/",
+"source": "Cyclingnews",
+"when": "13:27",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/Ght4iDN94EGqSchYxMTHZV-1920-80.png",
+"excerpt": "Scottish road and track rider Erin Boothman named as Young Sports Personality of the Year as WorldTour step-up looms"
+},
+{
+"id": "cc5b7f56b9e9b457",
+"title": "New reporting suggests Seixas has signed to race for UAE from 2028",
+"url": "https://escapecollective.com/new-reporting-suggests-seixas-has-signed-to-race-for-uae-from-2028/",
 "source": "Escape Collective",
-"when": "00:38",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/Louis-Moorehead-UCI-CX-Moustaches-EC-9-1.jpg",
-"excerpt": "Photographer Louis Moorehead joined the Escape Collective crew in Glasgow for the CX World Cup, and produced a gallery of the day's muddy action."
-},
-{
-"id": "3dc0cb2303a9fbfe",
-"title": "Pogačar is first cyclist to win BBC's World Sports Personality award since 1963",
-"url": "https://escapecollective.com/pogacar-is-first-cyclist-to-win-bbcs-world-sports-personality-award-since-1963/",
-"source": "Escape Collective",
-"when": "Sun 23:29",
+"when": "13:38",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "d5e2d6370819e093",
-"title": "Tadej Pogačar Breaks Through to Mainstream Recognition with Prestigious World Prize",
-"url": "https://velo.outsideonline.com/road/road-racing/pogacar-bbc-sportstar-year-award/",
+"id": "818e0dc3f8c24ec5",
+"title": "Velo Poll: Will Tadej Pogačar Return to His Best in 2027?",
+"url": "https://velo.outsideonline.com/road/road-racing/velo-poll-will-tadej-pogacar-return-to-his-best-in-2027/",
 "source": "Velo",
-"when": "Sun 22:17",
+"when": "12:11",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2287714419.jpg?width=1200",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2285369903.jpg?width=1200",
 "excerpt": ""
 },
 {
-"id": "92b95fdf021609e0",
-"title": "Cyclocross World Cup: Vanthourenhout Great in Glasgow Thriller, Mason Shines at Home",
-"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/glasgow-world-cup-vanthourenhout-casasola-shine/",
+"id": "c4c5c65c9f08e02d",
+"title": "Remco Evenepoel Says He Won’t Race Paris-Roubaix. But Don’t Take His Word for It.",
+"url": "https://velo.outsideonline.com/road/road-racing/evenepoel-says-he-wont-race-roubaix-red-bull-says-he-might/",
 "source": "Velo",
-"when": "Sun 17:42",
+"when": "11:32",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2309679045.jpg?width=1200",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/gels-guide-2.jpg?width=1200",
 "excerpt": ""
 },
 {
-"id": "01caf713fc25208f",
-"title": "Wilier announces the end of its XC team sponsorship",
-"url": "https://escapecollective.com/wilier-announces-the-end-of-its-xc-team-sponsorship/",
-"source": "Escape Collective",
-"when": "Sun 11:49",
+"id": "3b8218a5b7c348b0",
+"title": "Rapha Promises There’s More to Its Pro Cycling Comeback Than Its New Red Bull Kit",
+"url": "https://velo.outsideonline.com/road/road-racing/rapha-reveals-red-bull-bora-hansgrohe-kit/",
+"source": "Velo",
+"when": "11:00",
 "also": [],
 "lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Rapha-x-RBH-Remco-Evenepoel-Jai-Hindley-and-Florian-Lipowitz-1-scaled-e1797245522760.jpg?width=1200",
 "excerpt": ""
 },
 {
-"id": "60058de3e602f242",
-"title": "The Wildest Bike We’ve Seen in Years Could Be Entering the Pro Peloton in 2027",
-"url": "https://velo.outsideonline.com/road/road-racing/lauf-partners-picnic-postnl/",
-"source": "Velo",
-"when": "Sun 08:51",
+"id": "f0244a18c6607ca8",
+"title": "'It was a monster!' – Cycling Strava artist draws a supersized Santa on the streets of London",
+"url": "https://www.cyclingweekly.com/news/it-was-a-monster-cycling-strava-artist-draws-a-supersized-santa-on-the-streets-of-london",
+"source": "Cycling Weekly",
+"when": "14:22",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/gels-guide.jpg?width=1200",
-"excerpt": ""
+"image": "https://cdn.mos.cms.futurecdn.net/5e7dvFJhBYNsMQEnh843B-1920-80.jpg",
+"excerpt": "Anthony ‘Ho Ho’ Hoyle rode over 210km to create this fantastic Father Christmas image – he’s not on the good list now, he never will be"
+},
+{
+"id": "bc3847b901b201e1",
+"title": "The six races where Mathieu van der Poel and Wout van Aert will face each other this cyclo-cross season",
+"url": "https://www.cyclingweekly.com/racing/the-six-races-where-mathieu-van-der-poel-and-wout-van-aert-will-face-each-other-this-cyclo-cross-season",
+"source": "Cycling Weekly",
+"when": "13:36",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/XjnVhyUtVMBRwcGXGbqKp-1920-80.jpg",
+"excerpt": "World champion Van der Poel has announced he is back for more, despite suggesting he might give the mud a miss this year"
 }
 ]
 },
@@ -6268,7 +6280,7 @@
 "items": []
 }
 ],
-"lead": "ff4d87958e929762"
+"lead": "1725fa0c119120ce"
 },
 {
 "id": "chess",
@@ -6281,6 +6293,39 @@
 "title": null,
 "items": [
 {
+"id": "79e8f36789b008ff",
+"title": "Istanbul prepares for a spectacular end to the chess year",
+"url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+"source": "FIDE",
+"when": "14:37",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WRB-2026-Preview.jpg",
+"excerpt": ""
+},
+{
+"id": "80ff213eaf48c673",
+"title": "Kasparov, 63, on the greatest players in chess history",
+"url": "https://en.chessbase.com/post/kasparov-63-on-the-greatest-players-in-chess-history",
+"source": "ChessBase",
+"when": "13:30",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133116_l200",
+"excerpt": ""
+},
+{
+"id": "e2b221fab0a91a17",
+"title": "Faustino Oro scores impressive 9½/11 to win Argentine Championship",
+"url": "https://en.chessbase.com/post/argentine-championship-2026-report",
+"source": "ChessBase",
+"when": "10:00",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133736_l200",
+"excerpt": ""
+},
+{
 "id": "e916c75310326b22",
 "title": "A new chapter in chess history",
 "url": "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
@@ -6291,17 +6336,6 @@
 ],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133719_l200",
-"excerpt": ""
-},
-{
-"id": "ba971377b9896419",
-"title": "ChessBase in Geneva - A new world champion during L'Escalade (5)",
-"url": "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
-"source": "ChessBase",
-"when": "Sun 21:15",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133721_l200",
 "excerpt": ""
 },
 {
@@ -6325,33 +6359,11 @@
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/Italy-2026-Lodici.jpg",
 "excerpt": ""
-},
-{
-"id": "3748022b7c057494",
-"title": "Upcoming tournaments and events",
-"url": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6",
-"source": "ChessBase",
-"when": "Sun 14:00",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133469_l200",
-"excerpt": ""
-},
-{
-"id": "a1a412c4c7f2987a",
-"title": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
-"url": "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/",
-"source": "FIDE",
-"when": "Sun 12:23",
-"also": [],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/U7-17-Rapid-Amin.jpg",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "e916c75310326b22"
+"lead": "79e8f36789b008ff"
 },
 {
 "id": "ai",
@@ -6363,17 +6375,6 @@
 "id": "ai",
 "title": null,
 "items": [
-{
-"id": "3b96a5a654da00ff",
-"title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-"url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-"source": "Simon Willison",
-"when": "00:45",
-"also": [],
-"lang": "en",
-"image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
-"excerpt": ""
-},
 {
 "id": "88cf522fa48ba21d",
 "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
@@ -6408,6 +6409,39 @@
 "excerpt": "Healthcare and life sciences organizations are accelerating and standardizing their..."
 },
 {
+"id": "9f9d1a3b6ba4773d",
+"title": "A new way to forecast and shape the future",
+"url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+"source": "McKinsey",
+"when": "01:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes."
+},
+{
+"id": "3b96a5a654da00ff",
+"title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+"url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+"source": "Simon Willison",
+"when": "00:45",
+"also": [],
+"lang": "en",
+"image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+"excerpt": ""
+},
+{
+"id": "9f9d73815434dbc5",
+"title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+"url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+"source": "MIT Technology Review",
+"when": "11:00",
+"also": [],
+"lang": "en",
+"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+"excerpt": ""
+},
+{
 "id": "a48f6577ca650589",
 "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
 "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -6428,44 +6462,33 @@
 "lang": "en",
 "image": null,
 "excerpt": ""
-},
-{
-"id": "27db0d8290a60bc7",
-"title": "Scaling agentic AI across the healthcare revenue cycle",
-"url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-"source": "McKinsey",
-"when": "Fri 01:00",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
-"id": "962f8099c4bde667",
-"title": "The future of marketing: Unlocking enterprise growth with AI",
-"url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
-"source": "McKinsey",
-"when": "Thu 01:00",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "3b96a5a654da00ff"
+"lead": "88cf522fa48ba21d"
 },
 {
 "id": "rd",
 "title": "R&D",
-"count": 3,
-"thin": true,
+"count": 6,
+"thin": false,
 "groups": [
 {
 "id": "rd",
 "title": null,
 "items": [
+{
+"id": "7ac8f19b7779cbbb",
+"title": "Frontier Medicines teams with Chugai on drug R&D",
+"url": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
+"source": "Endpoints News",
+"when": "13:00",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2024/02/Chris-Varma.jpg",
+"excerpt": ""
+},
 {
 "id": "9edd9177606a05da",
 "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
@@ -6478,31 +6501,53 @@
 "excerpt": ""
 },
 {
-"id": "84b7204176534676",
-"title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-"url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+"id": "0e563f8d037d7e79",
+"title": "Bristol Myers and J&J’s blood thinner misses in another trial",
+"url": "https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial/",
 "source": "Endpoints News",
-"when": "Sat 14:01",
+"when": "13:23",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2026/06/BeOne-Medicines-website-tile1.jpg",
+"image": "https://endpoints.news/wp-content/uploads/2026/07/Bristol-Myers-Squibb-AP-social21.jpg",
 "excerpt": ""
 },
 {
-"id": "1568e3342882a438",
-"title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
-"url": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
-"source": "Endpoints News",
-"when": "Sat 12:00",
+"id": "cd46f3ddfeae1ab5",
+"title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+"url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+"source": "EMA",
+"when": "12:00",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2019/12/endpts_SM_05.jpg",
+"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2026-12/ePI%20Go%20Live.jpeg.webp?itok=_oC5lYTe",
 "excerpt": ""
+},
+{
+"id": "43a718a40bd873a8",
+"title": "From risk to readiness: Building safety evidence before submission",
+"url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
+"source": "BioPharma Dive",
+"when": "11:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays."
+},
+{
+"id": "fb5def010310f6d6",
+"title": "The expanding role of testing in clinical trial design",
+"url": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
+"source": "BioPharma Dive",
+"when": "11:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": "Clinical trials are evolving fast. Is your testing strategy keeping up?"
 }
 ]
 }
 ],
-"lead": "9edd9177606a05da"
+"lead": "7ac8f19b7779cbbb"
 }
 ],
 "weather": {
@@ -6516,13 +6561,13 @@
 "hi": 8,
 "lo": 6,
 "rain_mm": 0,
-"rain_pct": 8,
+"rain_pct": 3,
 "wind": 11,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 55,
-"bar_w": 18
+"bar_l": 56,
+"bar_w": 22
 },
 "slots": [
 {
@@ -6537,7 +6582,7 @@
 "temp": 8,
 "icon": "☁️",
 "label": "Overcast",
-"rain_pct": 5
+"rain_pct": 0
 },
 {
 "name": "Evening",
@@ -6557,13 +6602,13 @@
 "hi": 8,
 "lo": 6,
 "rain_mm": 0,
-"rain_pct": 8,
+"rain_pct": 3,
 "wind": 11,
 "uv": 1,
 "sunrise": "08:09",
 "sunset": "16:38",
-"bar_l": 55,
-"bar_w": 18
+"bar_l": 56,
+"bar_w": 22
 },
 {
 "date": "2026-12-15",
@@ -6579,8 +6624,8 @@
 "uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 36,
-"bar_w": 55
+"bar_l": 33,
+"bar_w": 67
 },
 {
 "date": "2026-12-16",
@@ -6588,8 +6633,8 @@
 "dm": "16.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 10,
-"lo": 0,
+"hi": 9,
+"lo": 1,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 6,
@@ -6597,7 +6642,7 @@
 "sunrise": "08:11",
 "sunset": "16:38",
 "bar_l": 0,
-"bar_w": 91
+"bar_w": 89
 },
 {
 "date": "2026-12-17",
@@ -6605,16 +6650,16 @@
 "dm": "17.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 11,
+"hi": 10,
 "lo": 1,
 "rain_mm": 0,
-"rain_pct": 3,
+"rain_pct": 0,
 "wind": 6,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 9,
-"bar_w": 91
+"bar_l": 0,
+"bar_w": 100
 },
 {
 "date": "2026-12-18",
@@ -6622,105 +6667,105 @@
 "dm": "18.12.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 10,
-"lo": 4,
+"hi": 9,
+"lo": 2,
 "rain_mm": 0,
-"rain_pct": 16,
-"wind": 5,
+"rain_pct": 20,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:12",
 "sunset": "16:39",
-"bar_l": 36,
-"bar_w": 55
+"bar_l": 11,
+"bar_w": 78
 },
 {
 "date": "2026-12-19",
 "dow": "Sat",
 "dm": "19.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
+"hi": 9,
 "lo": 3,
-"rain_mm": 3.9,
+"rain_mm": 3.5,
 "rain_pct": 69,
-"wind": 16,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
-"bar_l": 27,
-"bar_w": 64
+"bar_l": 22,
+"bar_w": 67
 },
 {
 "date": "2026-12-20",
 "dow": "Sun",
 "dm": "20.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
-"lo": 5,
-"rain_mm": 6.4,
+"hi": 8,
+"lo": 3,
+"rain_mm": 12.2,
 "rain_pct": 73,
-"wind": 10,
-"uv": 1,
+"wind": 7,
+"uv": 0,
 "sunrise": "08:13",
 "sunset": "16:40",
-"bar_l": 45,
-"bar_w": 36
+"bar_l": 22,
+"bar_w": 56
 },
 {
 "date": "2026-12-21",
 "dow": "Mon",
 "dm": "21.12.",
-"label": "Drizzle",
+"label": "Light drizzle",
 "icon": "🌦️",
 "hi": 7,
-"lo": 5,
-"rain_mm": 9.6,
-"rain_pct": 51,
-"wind": 21,
+"lo": 1,
+"rain_mm": 1.4,
+"rain_pct": 50,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:40",
-"bar_l": 45,
-"bar_w": 18
+"bar_l": 0,
+"bar_w": 67
 },
 {
 "date": "2026-12-22",
 "dow": "Tue",
 "dm": "22.12.",
-"label": "Drizzle",
+"label": "Light drizzle",
 "icon": "🌦️",
 "hi": 6,
 "lo": 1,
-"rain_mm": 6.8,
-"rain_pct": 53,
-"wind": 18,
-"uv": 1,
+"rain_mm": 0.4,
+"rain_pct": 39,
+"wind": 5,
+"uv": 0,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 9,
-"bar_w": 45
+"bar_l": 0,
+"bar_w": 56
 },
 {
 "date": "2026-12-23",
 "dow": "Wed",
 "dm": "23.12.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 4,
-"lo": 0,
-"rain_mm": 8.4,
-"rain_pct": 49,
-"wind": 12,
-"uv": 0,
+"label": "Light drizzle",
+"icon": "🌦️",
+"hi": 5,
+"lo": 2,
+"rain_mm": 2.2,
+"rain_pct": 41,
+"wind": 4,
+"uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 0,
-"bar_w": 36
+"bar_l": 11,
+"bar_w": 33
 }
 ],
-"lo": 0,
-"hi": 11
+"lo": 1,
+"hi": 10
 }
 }
 }
