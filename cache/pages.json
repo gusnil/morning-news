@@ -5788,9 +5788,9 @@
 },
 "2026-12-15": {
 "date": "2026-12-15",
-"built_at": "2026-12-15T07:56:43.795238+00:00",
-"built_local": "08:56",
-"edition": "Morning",
+"built_at": "2026-12-15T12:59:34.854594+00:00",
+"built_local": "13:59",
+"edition": "Midday",
 "feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
@@ -5805,57 +5805,61 @@
 "title": null,
 "items": [
 {
-"id": "0cf072999d6daeb9",
-"title": "India and US sign interim trade deal, eye $500 billion target by 2030",
-"url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+"id": "50fda5650da2842a",
+"title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+"url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "12:15",
+"also": [
+"DW",
+"The Hindu"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21011c7984-1797325084.jpg?resize=1920%2C1440",
+"excerpt": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal."
+},
+{
+"id": "717a0558d0422e6c",
+"title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+"url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
 "source": "DW",
-"when": "07:46",
+"when": "11:16",
 "also": [
 "Al Jazeera",
 "The Hindu"
 ],
 "lang": "en",
-"image": "https://static.dw.com/image/80225742_6.jpg",
-"excerpt": "India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest."
-},
-{
-"id": "2b2c3ca90ce60e7e",
-"title": "European leaders confront Putin over Ukraine war at G20 summit",
-"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-"source": "France 24",
-"when": "01:55",
-"also": [
-"The Hindu"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
+"image": "https://static.dw.com/image/80185973_6.jpg",
 "excerpt": ""
 },
 {
-"id": "a7dc50da393ded10",
-"title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-"url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+"id": "65e5bd7f15bba9f2",
+"title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+"url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
 "source": "France 24",
-"when": "01:30",
+"when": "Mon 09:05",
+"also": [
+"The Hindu",
+"Al Jazeera",
+"DW",
+"SCMP"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/1b60b488-f793-11f1-9531-efe0e62d6892/w:1024/p:16x9/AP26345428099165.jpg",
+"excerpt": ""
+},
+{
+"id": "07ab47ecdaf39607",
+"title": "Tails of two planes collide on ground at New York’s JFK airport; three people slightly hurt",
+"url": "https://www.thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece",
+"source": "The Hindu",
+"when": "10:06",
 "also": [
 "SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
-"excerpt": ""
-},
-{
-"id": "6695b832fcb41013",
-"title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "07:15",
-"also": [
-"The Hindu"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315176.jpg?resize=1620%2C1080&quality=80",
-"excerpt": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua."
+"image": "https://th-i.thgim.com/public/incoming/lgsena/article71817371.ece/alternates/LANDSCAPE_1200/2026-11-25T164329Z_1891215363_RC22VOAM6PYG_RTRMADP_3_USA-THANKSGIVING-TRAVEL.JPG",
+"excerpt": "The New York City ‌Fire Department said there were 310 passengers ​in total on both planes, and that the incident was under control"
 },
 {
 "id": "4696ed2fbbaa9b99",
@@ -5869,20 +5873,6 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797298269.jpg?resize=1920%2C1075&quality=80",
 "excerpt": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion"
-},
-{
-"id": "119d30401da0bae9",
-"title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-"url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
-"source": "Africanews",
-"when": "Mon 10:21",
-"also": [
-"DW",
-"The Hindu"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/03/33/82/640x360_cmsv2_0630e5a6-0750-5ebd-8099-eca8cfda5d3a-10033382.jpg?1797236113",
-"excerpt": ""
 },
 {
 "id": "20b69ce635c986dd",
@@ -5911,6 +5901,19 @@
 "excerpt": "Nigeria has emerged as the world's second deadliest conflict-hit country after Ukraine in 2026, according to global conflict monitor ACLED."
 },
 {
+"id": "3e77ad30566a435a",
+"title": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20",
+"url": "http://www.africanews.com/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20/",
+"source": "Africanews",
+"when": "Mon 12:15",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/03/30/93/640x360_cmsv2_8668133c-1a48-53f9-9d9b-c284b2bd30bd-10033093.jpg?1797226073",
+"excerpt": ""
+},
+{
 "id": "0f98568dd3655b58",
 "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
 "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
@@ -5924,20 +5927,20 @@
 "excerpt": "The inquiry is expected to focus on decision-making in the years before the 2023 attack."
 },
 {
-"id": "270ebb7c51afdea8",
-"title": "$3.6 Drink Ends Up Costing $7,600 as Payment Terminal Scam Hits 42 Foreign Tourists in Rio",
-"url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/36-drink-ends-up-costing-7600-as-payment-terminal-scam-hits-42-foreign-tourists-in-rio.shtml",
-"source": "Folha",
-"when": "02:01",
+"id": "27373183540a8e52",
+"title": "Paleontologists unveil a distant relative of birds with arms like a T. rex: ‘Evolution isn’t that simple’",
+"url": "https://english.elpais.com/science-tech/2026-12-15/paleontologists-unveil-a-distant-relative-of-birds-with-arms-like-a-t-rex-evolution-isnt-that-simple.html",
+"source": "El País English",
+"when": "12:22",
 "also": [],
 "lang": "en",
-"image": "https://f.i.uol.com.br/fotografia/2026/01/16/1768585568696a796070a27_1768585568_3x2_rt.jpg",
-"excerpt": ""
+"image": "https://images.english.elpais.com/resizer/v2/Q7ZSW77BD5DDZPFS3MZAZKPYI4.jpg?auth=6e4a5a2fde6c3979a5ac8e0fbe45420cfeb729f99cfec66cb6527082d2cff062",
+"excerpt": "‘Vividavenatrix pandonyx’ is one of the largest and most complete specimens of troodontid ever found. For 13 years, it sat inside a museum warehouse"
 }
 ]
 }
 ],
-"lead": "0cf072999d6daeb9"
+"lead": "50fda5650da2842a"
 },
 {
 "id": "basel",
@@ -5950,121 +5953,119 @@
 "title": null,
 "items": [
 {
-"id": "adc8742c0540c608",
-"title": "Selbst fällen im Trend: «Wir haben 20 Minuten lang diskutiert»: Sie suchen den Weihnachtsbaum direkt im Wald aus",
-"url": "https://www.bazonline.ch/weihnachtsbaum-selber-faellen-ruetihard-muttenz-399767765578",
-"source": "Basler Zeitung",
-"when": "06:02",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/B2MAjLIhq7N8iCv98s9YCY.jpg",
-"excerpt": ""
-},
-{
-"id": "5f1417a136ff8b7a",
-"title": "Vorfall im Wettsteinquartier: Mann verfolgt Elfjährige in Basel – jetzt handelt die Mutter",
-"url": "https://www.bazonline.ch/wettsteinquartier-basel-mutter-sorgt-sich-um-heimweg-533760329476",
-"source": "Basler Zeitung",
-"when": "06:01",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/FzdLSQiMKhvBWTFJU3EmQW.jpg",
-"excerpt": ""
-},
-{
-"id": "960f3451572afa1f",
-"title": "Debatte bis tief in die Nacht – Personenfreizügigkeit: Nationalrat korrigiert Kurs des Ständerats",
-"url": "https://www.srf.ch/news/schweiz/debatte-bis-tief-in-die-nacht-personenfreizuegigkeit-nationalrat-korrigiert-kurs-des-staenderats",
+"id": "b154250ed0a56c80",
+"title": "Einigung bei Armeefinanzierung – Haben Sie noch an eine Lösung geglaubt, Bundesrat Pfister?",
+"url": "https://www.srf.ch/news/schweiz/einigung-bei-armeefinanzierung-haben-sie-noch-an-eine-loesung-geglaubt-bundesrat-pfister",
 "source": "SRF News",
-"when": "05:37",
+"when": "13:16",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/310dbd.webp",
-"excerpt": "Der Nationalrat hat bei der Debatte um die Personenfreizügigkeit einige Verschärfungen des Ständerats abgelehnt."
+"image": "https://www.srf.ch/static/cms/images//320ws/7beafdf.webp",
+"excerpt": "Beim geplanten Rüstungsfonds rückt ein Kompromiss in Griffnähe. Verteidigungsminister Martin Pfister ist erleichtert."
 },
 {
-"id": "6afb8b224c144a97",
-"title": "Adventsfotorätsel: Wo ist das?: Türchen 15: Ein Park auf Tausenden Gräbern",
-"url": "https://www.bazonline.ch/adventsraetsel-basel-welcher-park-liegt-auf-dem-friedhof-925830776132",
+"id": "c1fc8ea2948a45f6",
+"title": "85 Meter hoch: Birsfelder sagen Ja zum «Bierdeckel-Turm» von Herzog und de Meuron",
+"url": "https://www.bazonline.ch/birsfelden-gemeindeversammlung-sagt-ja-zum-hochhaus-prisma-360623294899",
 "source": "Basler Zeitung",
-"when": "05:00",
+"when": "12:42",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/3WpTwDE_4h9AR_dVdSXA7b.jpg",
-"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+"image": "https://cdn.unitycms.io/images/1ZruAe07am29VFgesSBwgy.jpg",
+"excerpt": "Es dürfte eines der architektonisch aussergewöhnlichsten Projekte in der Region sein. 2031 sollen die ersten Menschen einziehen."
 },
 {
-"id": "bb7481c6e5d9a756",
-"title": "Weihnachtspäckli rechtzeitig verschicken",
-"url": "https://bajour.ch/a/weihnachtspaeckli-rechtzeitig-verschicken",
-"source": "Bajour",
-"when": "02:00",
+"id": "0238b24c6dbd7eda",
+"title": "40 Jahre nach Reaktorunglück: Noch heute finden sich Spuren von Tschernobyl in Beeren und Konfitüren",
+"url": "https://www.bazonline.ch/basel-stadt-radioaktivitaet-in-5-von-20-beerenproben-494279606939",
+"source": "Basler Zeitung",
+"when": "12:07",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2751c-924d-73b0-bf71-1c77cb3ca0c7?quality=80&sig=wU9sJIlgb8InKkZmtGTxsgOOq4AQCBkvcZy3HQmbp0rAymJAA4E-RPVFBANHNYKDPwhOV9--e9-DvmRsktLyDg",
+"image": "https://cdn.unitycms.io/images/70XJ2EjnqKKACqDeqlzl3n.jpg",
 "excerpt": ""
 },
 {
-"id": "c63e60235a4579b6",
-"title": "Andy Schaub",
-"url": "https://bajour.ch/a/andy-schaub",
-"source": "Bajour",
-"when": "02:00",
+"id": "0c0c0688a8023d28",
+"title": "Strafverfahren nach ESC-Demo: «Aussage verweigern»: Demo-Gruppe ruft Beschuldigte zum Schweigen auf",
+"url": "https://www.bazonline.ch/basel-45-strafverfahren-nach-demo-waehrend-des-esc-633993065479",
+"source": "Basler Zeitung",
+"when": "11:58",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a27517-aee4-70cc-8da6-6b9dd42d6c9a?quality=80&sig=38TfCugstZv1Kv2B9TTgPiHoQ6A1oZtVs0eScZmeQGvJfsQl3xbHirsT-bWjUbjlzvww06CSdcSN8e21FagbCg",
+"image": "https://cdn.unitycms.io/images/4PFXTlmRK3KALPWFynpIRM.jpg",
 "excerpt": ""
 },
 {
-"id": "b43a09782434a830",
-"title": "Mietgericht – Zürcher Mietgericht muss Kündigung der Sugus-Häuser prüfen",
-"url": "https://www.srf.ch/news/schweiz/mietgericht-zuercher-mietgericht-muss-kuendigung-der-sugus-haeuser-pruefen",
+"id": "3b85d47aba889092",
+"title": "Ergebnis von Studie – Wie Pestizide auf Schweizer Spielplätze gelangen",
+"url": "https://www.srf.ch/news/schweiz/ergebnis-von-studie-wie-pestizide-auf-schweizer-spielplaetze-gelangen",
 "source": "SRF News",
-"when": "Mon 16:52",
-"also": [
-"NZZ"
-],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/37b9bf.webp",
-"excerpt": "Das Zürcher Obergericht hebt einen Entscheid des Mietgerichts auf. Es muss die Kündigungen nun doch inhaltlich prüfen."
-},
-{
-"id": "e39afcb8a3f40179",
-"title": "Birsfelden will weniger Autoverkehr",
-"url": "https://bajour.ch/a/birsfelden-will-weniger-autoverkehr",
-"source": "Bajour",
-"when": "Mon 23:42",
+"when": "11:31",
 "also": [],
 "lang": "de",
-"image": null,
-"excerpt": "Der Kanton Basel-Stadt unterstützt die Gemeinde mit 40'000 Franken bei der Erarbeitung eines Mobilitätskonzepts."
+"image": "https://www.srf.ch/static/cms/images//320ws/0f1f5e.webp",
+"excerpt": "Rund drei Viertel der untersuchten Spielplätze sind kontaminiert – insbesondere in der Nähe von Landwirtschaftsflächen."
 },
 {
-"id": "0a73e8c05019115b",
-"title": "Schlussresultat der eidgenössischen Abstimmung vom 29. November 2026",
-"url": "https://www.bs.ch/medienmitteilungen/staatskanzlei/2026-schlussresultat-der-eidgenoessischen-abstimmung-vom-29-november-2026",
+"id": "4bcc812fa91d78ae",
+"title": "Boom von Rechenzentren – ABB investiert 200 Millionen Dollar in europäische Produktion",
+"url": "https://www.srf.ch/news/schweiz/boom-von-rechenzentren-abb-investiert-200-millionen-dollar-in-europaeische-produktion",
+"source": "SRF News",
+"when": "10:34",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/2c4fac.webp",
+"excerpt": "Das Schweizer Unternehmen reagiert damit auf den steigenden Strombedarf für Rechenzentren und Co."
+},
+{
+"id": "50d1ebd0492ec22e",
+"title": "Festnahmen nach Raub",
+"url": "https://www.bs.ch/medienmitteilungen/2026-festnahmen-nach-raub-3",
 "source": "Kanton Basel-Stadt",
-"when": "08:56",
+"when": "13:59",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "140747875a476a65",
-"title": "Brandfall",
-"url": "https://www.bs.ch/medienmitteilungen/2026-brandfall-24",
+"id": "a08cf56de09a5244",
+"title": "Regierungsrat gratuliert Katja Christ zur Wahl als Nationalratspräsidentin",
+"url": "https://www.bs.ch/medienmitteilungen/2026-regierungsrat-gratuliert-katja-christ-zur-wahl-als-nationalratspraesidentin",
 "source": "Kanton Basel-Stadt",
-"when": "08:56",
+"when": "13:59",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"image": "https://media.bs.ch/og_image/e8fbdd0dfa35420f51585c44b015050be879683b/foto-wahl-katja-christ.jpg?h=eb99be28&itok=DWrmIXo9",
 "excerpt": ""
+},
+{
+"id": "c77282a5dcbaf33e",
+"title": "Erster Förderaufruf für Forschungskooperationen Life Sciences",
+"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-erster-foerderaufruf-fuer-forschungskooperationen-life-sciences",
+"source": "Kanton Basel-Stadt",
+"when": "13:59",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/5c83b84a27b4cbc75db0914a9ef0b0a899f6bc28/forschungskooperationen.png?h=fff5d2cc&itok=-p44Mdm0",
+"excerpt": ""
+},
+{
+"id": "144ed066fbeff196",
+"title": "Bis zu 500 Euro für ein Selfie am Mafioso-Grab: Corleone geht gegen Cosa-Nostra-Tourismus vor",
+"url": "https://www.nzz.ch/panorama/bis-zu-500-euro-fuer-ein-selfie-am-mafioso-grab-corleone-geht-gegen-cosa-nostra-tourismus-vor-ld.10092809",
+"source": "NZZ",
+"when": "13:58",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/15/5bf71966-6832-4afa-b678-a8f3047aa142.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1813,1813,x617,y31",
+"excerpt": "Sizilien will den rufschädigenden und makabren Mafia-Tourismus eindämmen."
 }
 ]
 }
 ],
-"lead": "adc8742c0540c608"
+"lead": "b154250ed0a56c80"
 },
 {
 "id": "sport",
@@ -6077,6 +6078,28 @@
 "title": "Cycling",
 "items": [
 {
+"id": "deed2680b20212c1",
+"title": "'A groovy take on an iconic design' – Lidl-Trek unveil updated new kits for 2027",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/a-groovy-take-on-an-iconic-design-lidl-trek-unveil-updated-new-kits-for-2027/",
+"source": "Cyclingnews",
+"when": "13:41",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/n7neAswC7FsPhVsB7zZGyC-1920-80.jpg",
+"excerpt": "German team celebrates 10 years of partnership with Santini and 'a more fluid aesthetic'"
+},
+{
+"id": "3fb07127ef58998d",
+"title": "Évita Muzic joins Célia Gery on the sidelines for FDJ United-Suez after undergoing hip surgery",
+"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/evita-muzic-joins-celia-gery-on-the-sidelines-for-fdj-united-suez-after-undergoing-hip-surgery/",
+"source": "Cyclingnews",
+"when": "13:07",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/WksQC67677DdJYMmAnELAL-1920-80.jpg",
+"excerpt": "French racer set to be out of action for 'a few months' folllowing hip osteotomy procedure on Monday"
+},
+{
 "id": "45f79975a829031c",
 "title": "'I’m certainly not done with it yet' – Anna van der Breggen moves past tough end to 2026 season to lock in for another two years with SD Worx-Protime",
 "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/im-certainly-not-done-with-it-yet-anna-van-der-breggen-moves-past-tough-end-to-2026-season-to-lock-in-for-another-two-years-with-sd-worx-protime/",
@@ -6088,26 +6111,15 @@
 "excerpt": ""
 },
 {
-"id": "712dc14ce0088068",
-"title": "'I felt it became so much bigger' – Kasia Niewiadoma-Phinney says reaction to Célia Gery Tour de France Femmes incident was overblown",
-"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-felt-it-became-so-much-bigger-kasia-niewiadoma-phinney-says-reaction-to-celia-gery-tour-de-france-femmes-incident-was-overblown/",
-"source": "Cyclingnews",
-"when": "Mon 17:38",
+"id": "1ae0948e7c36897c",
+"title": "A Cyclist’s Account of Anorexia Recovery: How I Found Food Freedom in 2026",
+"url": "https://velo.outsideonline.com/road/road-culture/anorexia-recovery-and-finding-food-freedom-how-my-life-changed-in-2026/",
+"source": "Velo",
+"when": "10:37",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/6BbxnwyuVPQJr2ckQM8Ewk-1920-80.jpg",
-"excerpt": "'I did not expect that the media would pick it up so massively because then I felt like it was the drama of the Tour'"
-},
-{
-"id": "ee46948946162d82",
-"title": "'Nothing has changed' - Finlay Tarling's father frustrated with lack of information about deadly crash",
-"url": "https://www.cyclingnews.com/pro-cycling/safety/nothing-has-changed-finlay-tarlings-father-frustrated-with-lack-of-information-about-deadly-crash/",
-"source": "Cyclingnews",
-"when": "Mon 17:36",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/8LDJPgsXAodgWTgWEYMULC-1920-80.jpg",
-"excerpt": "'Let that sink in, we, as Fin's parents, haven't even been told the final cause of death' says Michael Tarling"
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-1250968016-scaled-e1797264377144.jpg?width=1200",
+"excerpt": ""
 },
 {
 "id": "2c7ee07235180a0a",
@@ -6121,6 +6133,28 @@
 "excerpt": "GIve a man a newspaper and he reads for a day. Subscribe him to seven of them and and there's no way he can keep up with all that reading."
 },
 {
+"id": "e9271e02eb52b2e9",
+"title": "Not time to 'goodbye to cycling just yet' – Anna van der Breggen extends her SD Worx-Protime contract by two years",
+"url": "https://www.cyclingweekly.com/racing/not-time-to-goodbye-to-cycling-just-yet-anna-van-der-breggen-extends-her-sd-worx-protime-contract-by-two-years",
+"source": "Cycling Weekly",
+"when": "11:45",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/T3BpHLETPPR7Q8dUrQukWC-1920-80.jpg",
+"excerpt": "Former world champion to keep riding until she's at least 38"
+},
+{
+"id": "84bc5f3be529d2cb",
+"title": "Canyon's updated Inflite cyclocross bike can now fit 42mm-wide tyres with the top-tier CFR frame weighing a claimed 755g",
+"url": "https://www.cyclingweekly.com/products/canyons-updated-inflite-cyclocross-bike-can-now-fit-42mm-wide-tyres-with-the-top-tier-cfr-frame-weighing-a-claimed-755g",
+"source": "Cycling Weekly",
+"when": "11:00",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/zmWhtATRkE4EqSbwgCwTm4-1920-80.jpg",
+"excerpt": "The new Canyon Inflite gets everything you could wish for, including improved mud clearance, double headset seals, and UDH functionality"
+},
+{
 "id": "176f56dd60488dd3",
 "title": "'No information provided': Finlay Tarling's father calls out inaction since crash",
 "url": "https://escapecollective.com/no-information-provided-finlay-tarlings-father-calls-out-inaction-since-crash/",
@@ -6130,28 +6164,6 @@
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
-},
-{
-"id": "9ca32583bd08d2e2",
-"title": "Spin Cycle: Muddy bagpipes",
-"url": "https://escapecollective.com/spin-cycle-muddy-bagpipes/",
-"source": "Escape Collective",
-"when": "Mon 15:20",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/sc-14-12-26.jpg",
-"excerpt": "Wait, is Seixas actually going to UAE?!"
-},
-{
-"id": "818e0dc3f8c24ec5",
-"title": "Velo Poll: Will Tadej Pogačar Return to His Best in 2027?",
-"url": "https://velo.outsideonline.com/road/road-racing/velo-poll-will-tadej-pogacar-return-to-his-best-in-2027/",
-"source": "Velo",
-"when": "Mon 12:11",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2285369903.jpg?width=1200",
-"excerpt": ""
 }
 ]
 },
@@ -6159,6 +6171,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "648ca80c72ef1bfa",
+"title": "Schweizer Fussball-News – Kreuzer neuer FCB-Sportdirektor – Kehrer fehlt Winterthur lange",
+"url": "https://www.srf.ch/sport/fussball/fussball-allgemein/schweizer-fussball-news-kreuzer-neuer-fcb-sportdirektor-kehrer-fehlt-winterthur-lange",
+"source": "SRF Sport",
+"when": "13:49",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/5c9b2a.webp",
+"excerpt": "Hier finden Sie die wichtigsten Neuigkeiten aus dem Schweizer Fussball."
+},
 {
 "id": "3e7b0d5832e5ebe6",
 "title": "Patriots Sign DT Eric Gregory to the 53-Man Roster from the Practice Squad; Release DT Christian Barmore; Sign DT Tommy Akingbesote to the Practice Squad",
@@ -6191,28 +6214,6 @@
 "lang": "en",
 "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/mgvz9tsk3gfjheeccmv2.jpg",
 "excerpt": ""
-},
-{
-"id": "b7949dd3f3ca67a7",
-"title": "Joker Boteli mit Siegtreffer – Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
-"url": "https://www.srf.ch/sport/fussball/super-league/joker-boteli-mit-siegtreffer-spaetes-drama-im-wallis-sion-ringt-den-fcb-mit-3-2-nieder",
-"source": "SRF Sport",
-"when": "Sun 18:52",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/5559d2d.webp",
-"excerpt": "Die Sittener schlagen den kriselnden FCB in der Super League nach einer verrückten Schlussphase mit 3:2."
-},
-{
-"id": "194324ac9152b5fc",
-"title": "Lilla MFF-panelen summerar säsongen: ”Back är ju en tråkig position”",
-"url": "https://www.sydsvenskan.se/sport/lilla-mff-panelen-summerar-sasongen-back-ar-ju-en-trakig-position/",
-"source": "Sydsvenskan",
-"when": "Sun 09:00",
-"also": [],
-"lang": "sv",
-"image": "https://static.bonniernews.se/ba/11e29833-ba59-434f-b461-d331e9fbb03f.jpeg?crop=3840%2C2160%2Cx0%2Cy0&width=1200&format=pjpg&auto=avif",
-"excerpt": "Vem gjorde årets mål och vem har snyggast målgest?"
 }
 ]
 },
@@ -6227,18 +6228,42 @@
 "items": []
 }
 ],
-"lead": "45f79975a829031c"
+"lead": "deed2680b20212c1"
 },
 {
 "id": "chess",
 "title": "Chess",
-"count": 7,
+"count": 6,
 "thin": false,
 "groups": [
 {
 "id": "chess",
 "title": null,
 "items": [
+{
+"id": "739370d80530aa4b",
+"title": "Istanbul prepares for a spectacular end to the chess year",
+"url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+"source": "ChessBase",
+"when": "12:00",
+"also": [
+"FIDE"
+],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133754_l200",
+"excerpt": ""
+},
+{
+"id": "d1610dfd0a248d89",
+"title": "What's On the Telly? (2)",
+"url": "https://en.chessbase.com/post/what-s-on-the-telly-2",
+"source": "ChessBase",
+"when": "13:25",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133648_l200",
+"excerpt": ""
+},
 {
 "id": "6516ef28839992a1",
 "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
@@ -6251,28 +6276,6 @@
 "excerpt": ""
 },
 {
-"id": "79e8f36789b008ff",
-"title": "Istanbul prepares for a spectacular end to the chess year",
-"url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
-"source": "FIDE",
-"when": "Mon 14:37",
-"also": [],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WRB-2026-Preview.jpg",
-"excerpt": ""
-},
-{
-"id": "f9e64dc7fe6eef7b",
-"title": "Lazavik, Kollars and Navara claim European titles in Portugal",
-"url": "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
-"source": "ChessBase",
-"when": "00:55",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133752_l200",
-"excerpt": ""
-},
-{
 "id": "f3eb2e9eb38cf558",
 "title": "Adar Tarhan wins 2026 Turkish Championship",
 "url": "https://www.fide.com/adar-tarhan-wins-2026-turkish-championship/",
@@ -6281,17 +6284,6 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/Turkiye-2026-Winner.jpg",
-"excerpt": ""
-},
-{
-"id": "5109b855fa2c6797",
-"title": "Who is the best chess player in the world?",
-"url": "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
-"source": "ChessBase",
-"when": "Mon 20:20",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133749_l200",
 "excerpt": ""
 },
 {
@@ -6319,7 +6311,7 @@
 ]
 }
 ],
-"lead": "6516ef28839992a1"
+"lead": "739370d80530aa4b"
 },
 {
 "id": "ai",
@@ -6398,25 +6390,25 @@
 "excerpt": ""
 },
 {
-"id": "f5a02050cc4fbeeb",
-"title": "AI in the Australian for-purpose sector: How to pilot safely",
-"url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
-"source": "McKinsey",
-"when": "01:00",
+"id": "758ec94b88589a8a",
+"title": "AI taught robots to think. Now they need to learn to move.",
+"url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+"source": "MIT Technology Review",
+"when": "09:24",
 "also": [],
 "lang": "en",
-"image": null,
-"excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation."
+"image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+"excerpt": ""
 },
 {
-"id": "43ef477ab93024aa",
-"title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-"url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+"id": "a48f6577ca650589",
+"title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+"url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
 "source": "Simon Willison",
-"when": "00:52",
+"when": "Sat 00:52",
 "also": [],
 "lang": "en",
-"image": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg",
+"image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
 "excerpt": ""
 }
 ]
@@ -6427,7 +6419,7 @@
 {
 "id": "rd",
 "title": "R&D",
-"count": 7,
+"count": 8,
 "thin": false,
 "groups": [
 {
@@ -6446,25 +6438,25 @@
 "excerpt": ""
 },
 {
+"id": "bbaa3f39b5a942f5",
+"title": "Erasca licenses PRMT5 drug from China, raises $400M",
+"url": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+"source": "Endpoints News",
+"when": "11:42",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2026/04/Erasca-shutterstock-social1.jpg",
+"excerpt": ""
+},
+{
 "id": "5d21cc379ac98779",
-"title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+"title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
 "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
 "source": "Endpoints News",
 "when": "Mon 22:00",
 "also": [],
 "lang": "en",
 "image": "https://endpoints.news/wp-content/uploads/2024/09/Sanjiv-Patel-Relay-Therapeutics.jpg",
-"excerpt": ""
-},
-{
-"id": "49d89a7e1ec136a7",
-"title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
-"url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
-"source": "Endpoints News",
-"when": "Mon 20:34",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2026/12/Belen-Garijo-Will-Lewis-social-tile-feature.jpg",
 "excerpt": ""
 },
 {
@@ -6476,6 +6468,17 @@
 "also": [],
 "lang": "en",
 "image": "https://imgproxy.divecdn.com/pxC2yW1qZhMv8FFHGtViPA2KryY3_Pfu7kxPvvCensY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjk3MDM0MzI5LmpwZw==.webp",
+"excerpt": ""
+},
+{
+"id": "d6ffc41a718e69a5",
+"title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+"url": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
+"source": "EMA",
+"when": "13:59",
+"also": [],
+"lang": "en",
+"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2024-02/2024-02_JIACRA%20report-3-_WEB_Square.png.webp?itok=4_gs8TWH",
 "excerpt": ""
 },
 {
@@ -6523,8 +6526,8 @@
 "date": "2026-12-15",
 "dow": "Today",
 "dm": "15.12.",
-"label": "Fog",
-"icon": "🌫️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 11,
 "lo": 5,
 "rain_mm": 0,
@@ -6533,8 +6536,8 @@
 "uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 50,
-"bar_w": 50
+"bar_l": 57,
+"bar_w": 43
 },
 "slots": [
 {
@@ -6547,8 +6550,8 @@
 {
 "name": "Afternoon",
 "temp": 11,
-"icon": "🌤️",
-"label": "Mostly clear",
+"icon": "☀️",
+"label": "Clear",
 "rain_pct": 0
 },
 {
@@ -6564,8 +6567,8 @@
 "date": "2026-12-15",
 "dow": "Today",
 "dm": "15.12.",
-"label": "Fog",
-"icon": "🌫️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 11,
 "lo": 5,
 "rain_mm": 0,
@@ -6574,8 +6577,8 @@
 "uv": 2,
 "sunrise": "08:10",
 "sunset": "16:38",
-"bar_l": 50,
-"bar_w": 50
+"bar_l": 57,
+"bar_w": 43
 },
 {
 "date": "2026-12-16",
@@ -6583,7 +6586,7 @@
 "dm": "16.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 9,
+"hi": 10,
 "lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
@@ -6591,8 +6594,8 @@
 "uv": 2,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 25,
-"bar_w": 58
+"bar_l": 36,
+"bar_w": 57
 },
 {
 "date": "2026-12-17",
@@ -6601,49 +6604,49 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 11,
-"lo": 1,
+"lo": 2,
 "rain_mm": 0,
-"rain_pct": 5,
-"wind": 6,
+"rain_pct": 3,
+"wind": 7,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 17,
-"bar_w": 83
+"bar_l": 36,
+"bar_w": 64
 },
 {
 "date": "2026-12-18",
 "dow": "Fri",
 "dm": "18.12.",
-"label": "Light rain",
-"icon": "🌦️",
+"label": "Fog",
+"icon": "🌫️",
 "hi": 9,
-"lo": 2,
-"rain_mm": 2.2,
-"rain_pct": 40,
+"lo": 3,
+"rain_mm": 0,
+"rain_pct": 29,
 "wind": 6,
 "uv": 1,
 "sunrise": "08:12",
 "sunset": "16:39",
-"bar_l": 25,
-"bar_w": 58
+"bar_l": 43,
+"bar_w": 43
 },
 {
 "date": "2026-12-19",
 "dow": "Sat",
 "dm": "19.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
 "hi": 10,
-"lo": 5,
-"rain_mm": 3.8,
-"rain_pct": 56,
-"wind": 8,
-"uv": 0,
+"lo": 4,
+"rain_mm": 0.6,
+"rain_pct": 59,
+"wind": 7,
+"uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
 "bar_l": 50,
-"bar_w": 42
+"bar_w": 43
 },
 {
 "date": "2026-12-20",
@@ -6652,15 +6655,15 @@
 "label": "Light rain",
 "icon": "🌦️",
 "hi": 7,
-"lo": 5,
-"rain_mm": 10.1,
+"lo": 4,
+"rain_mm": 8.2,
 "rain_pct": 62,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:40",
 "bar_l": 50,
-"bar_w": 17
+"bar_w": 21
 },
 {
 "date": "2026-12-21",
@@ -6676,8 +6679,8 @@
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:40",
-"bar_l": 8,
-"bar_w": 58
+"bar_l": 21,
+"bar_w": 50
 },
 {
 "date": "2026-12-22",
@@ -6687,31 +6690,31 @@
 "icon": "🌦️",
 "hi": 8,
 "lo": 0,
-"rain_mm": 13.4,
-"rain_pct": 53,
-"wind": 11,
+"rain_mm": 14.4,
+"rain_pct": 56,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 8,
-"bar_w": 67
+"bar_l": 21,
+"bar_w": 57
 },
 {
 "date": "2026-12-23",
 "dow": "Wed",
 "dm": "23.12.",
-"label": "Drizzle",
-"icon": "🌦️",
-"hi": 5,
-"lo": 0,
-"rain_mm": 2.8,
-"rain_pct": 38,
-"wind": 10,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 4,
+"lo": -2,
+"rain_mm": 4.2,
+"rain_pct": 53,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 8,
-"bar_w": 42
+"bar_l": 7,
+"bar_w": 43
 },
 {
 "date": "2026-12-24",
@@ -6720,18 +6723,18 @@
 "label": "Overcast",
 "icon": "☁️",
 "hi": 3,
-"lo": -1,
+"lo": -3,
 "rain_mm": 0,
-"rain_pct": 25,
-"wind": 4,
+"rain_pct": 44,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
 "bar_l": 0,
-"bar_w": 33
+"bar_w": 43
 }
 ],
-"lo": -1,
+"lo": -3,
 "hi": 11
 }
 }
