@@ -5780,8 +5780,8 @@
 },
 "2026-12-16": {
 "date": "2026-12-16",
-"built_at": "2026-12-16T04:51:34.842831+00:00",
-"built_local": "05:51",
+"built_at": "2026-12-16T07:46:17.037978+00:00",
+"built_local": "08:46",
 "edition": "Morning",
 "feeds_ok": 52,
 "feeds_total": 55,
@@ -5797,17 +5797,56 @@
 "title": null,
 "items": [
 {
-"id": "45712d182e05a3a2",
-"title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
-"url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
-"source": "The Hindu",
-"when": "03:10",
+"id": "ffc2f7ad579a17ec",
+"title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+"url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+"source": "France 24",
+"when": "04:18",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/855b916e-f8fb-11f1-a4fa-b345180e84f4/w:1024/p:16x9/AP26341647525777.jpg",
+"excerpt": ""
+},
+{
+"id": "09e09aa8ffa64656",
+"title": "India coal mine blast death toll rises to 18",
+"url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "07:55",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T052050Z_752523834_RC2S8PAM6TOH_RTRMADP_3_INDIA-BLAST-MINE-1797401476.jpg?resize=1920%2C1440",
+"excerpt": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors."
+},
+{
+"id": "8d47c8a4b7ec9d15",
+"title": "US: ICE agent who killed Alex Pretti charged with murder",
+"url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
+"source": "DW",
+"when": "06:47",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://static.dw.com/image/75660367_6.jpg",
+"excerpt": ""
+},
+{
+"id": "7e9574dacb931607",
+"title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+"url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "05:44",
 "also": [
 "SCMP"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/ahgsji/article71820757.ece/alternates/LANDSCAPE_1200/Nvidia_Congress_16231.jpg",
-"excerpt": ""
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350069922509-1797390484_99b4a1-1797393693.jpg?resize=1200%2C630&quality=80",
+"excerpt": "Police seek extradition of unnamed suspect arrested abroad on Tuesday."
 },
 {
 "id": "142a32f098c70a96",
@@ -5839,83 +5878,40 @@
 "excerpt": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates."
 },
 {
-"id": "aab79b62bb93f1ef",
-"title": "Planes collide at JFK Airport, injuring three",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Tue 17:06",
-"also": [
-"The Hindu",
-"BBC World",
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797350774.jpg?resize=1200%2C675",
-"excerpt": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport."
-},
-{
-"id": "2b2c3ca90ce60e7e",
-"title": "European leaders confront Putin over Ukraine war at G20 summit",
-"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-"source": "France 24",
-"when": "Tue 01:55",
-"also": [
-"The Hindu"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
-"excerpt": ""
-},
-{
-"id": "a7dc50da393ded10",
-"title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-"url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-"source": "France 24",
-"when": "Tue 01:30",
+"id": "45712d182e05a3a2",
+"title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
+"url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
+"source": "The Hindu",
+"when": "03:10",
 "also": [
 "SCMP"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
+"image": "https://th-i.thgim.com/public/incoming/ahgsji/article71820757.ece/alternates/LANDSCAPE_1200/Nvidia_Congress_16231.jpg",
 "excerpt": ""
 },
 {
-"id": "50fda5650da2842a",
-"title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-"url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Tue 12:15",
+"id": "3516937029a30ab1",
+"title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+"url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+"source": "France 24",
+"when": "Tue 05:09",
 "also": [
-"DW",
-"The Hindu"
+"SCMP"
 ],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21011c7984-1797325084.jpg?resize=1920%2C1440",
-"excerpt": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal."
-},
-{
-"id": "717a0558d0422e6c",
-"title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
-"url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
-"source": "DW",
-"when": "Tue 11:16",
-"also": [
-"Al Jazeera",
-"The Hindu"
-],
-"lang": "en",
-"image": "https://static.dw.com/image/80185973_6.jpg",
+"image": "https://s.france24.com/media/display/529a3ec4-f83d-11f1-9c6b-69cf48cc74da/w:1024/p:16x9/cfaf9683c3a2c646239282f6d4f400d8dd2ff47f.jpg",
 "excerpt": ""
 },
 {
-"id": "0d5b0e425f774a3d",
-"title": "Spain: Giant handcrafted nativity scene celebrates 35 years of work",
-"url": "http://www.africanews.com/2026/12/15/spain-giant-handcrafted-nativity-scene-celebrates-35-years-of-work/",
+"id": "6c87cab1a8b4f72e",
+"title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
+"url": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/",
 "source": "Africanews",
-"when": "Tue 22:45",
+"when": "08:27",
 "also": [],
 "lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/03/68/64/640x360_cmsv2_dbc01d4b-51b3-5d06-b3d2-43a1930abd78-10036864.jpg?1797369984",
+"image": "https://images.euronews.com/articles/stories/10/03/71/20/640x360_cmsv2_161658ec-af91-5f33-a8ce-394366b59f94-10037120.jpg?1797405038",
 "excerpt": ""
 },
 {
@@ -5932,7 +5928,7 @@
 ]
 }
 ],
-"lead": "45712d182e05a3a2"
+"lead": "ffc2f7ad579a17ec"
 },
 {
 "id": "basel",
@@ -5945,29 +5941,85 @@
 "title": null,
 "items": [
 {
-"id": "daff24ce90ef9ece",
-"title": "Vorstoss im Parlament – Sollen Rechenzentren in den Berggebieten gebaut werden?",
-"url": "https://www.srf.ch/news/schweiz/vorstoss-im-parlament-sollen-rechenzentren-in-den-berggebieten-gebaut-werden",
-"source": "SRF News",
-"when": "05:49",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/f591e0.webp",
-"excerpt": "Ein Vorstoss im Parlament regt an, Rechenzentren in den Berggebieten zu bauen. Auch der Bundesrat zeigt sich offen."
-},
-{
-"id": "b51be5bd3275552e",
-"title": "Hochansteckende Krankheit: Drei Masernfälle in Basel – jetzt werden mögliche Kontaktpersonen gesucht",
-"url": "https://www.bazonline.ch/masern-in-basel-drei-faelle-kontaktpersonen-gesucht-565314310673",
-"source": "Basler Zeitung",
-"when": "Tue 18:15",
+"id": "ce67a08405f54208",
+"title": "Drei Masernfälle in Basel",
+"url": "https://bajour.ch/a/drei-masernfaelle-in-basel",
+"source": "Bajour",
+"when": "06:00",
 "also": [
+"Basler Zeitung",
 "Kanton Basel-Stadt",
 "Blick Basel"
 ],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/1a7xsVwOKdt9bDGWN1XaJI.jpg",
-"excerpt": ""
+"image": null,
+"excerpt": "Das Contact Tracing wurde eingeleitet, bisher wurden aber nicht alle möglichen Betroffenen erreicht."
+},
+{
+"id": "9bbb588f1d8bfca7",
+"title": "Mit Vorstossflut – Parlament verschärft Asylkurs",
+"url": "https://www.srf.ch/news/schweiz/mit-vorstossflut-parlament-verschaerft-asylkurs",
+"source": "SRF News",
+"when": "08:41",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/943be2.webp",
+"excerpt": "Mit Dutzenden von Vorstössen haben die bürgerlichen Parteien in dieser Legislatur Verschärfungen verlangt. Mit Erfolg."
+},
+{
+"id": "2c4459e924cc2a0c",
+"title": "Denner in Rheinfelden AG – Quartierladen läuft zu gut – deshalb schliesst er im Januar",
+"url": "https://www.srf.ch/news/schweiz/denner-in-rheinfelden-ag-quartierladen-laeuft-zu-gut-deshalb-schliesst-er-im-januar",
+"source": "SRF News",
+"when": "08:11",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/da6ecc.webp",
+"excerpt": "Normalerweise schliessen Quartierläden, weil die Kundschaft fehlt. In Rheinfelden AG ist es umgekehrt."
+},
+{
+"id": "332e3d0564c02cf4",
+"title": "Gebäude in Allschwil: «Wunderbare Fügung»: Herzog & de Meurons Haus findet Hauptmieter",
+"url": "https://www.bazonline.ch/allschwil-botnar-institute-zieht-ins-neue-gebaeude-all-135610729985",
+"source": "Basler Zeitung",
+"when": "06:26",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/DfptL6A8Kf1B8jkacpvysi.jpg",
+"excerpt": "Das Botnar Institute of Immune Engineering mietet den grössten Teil des nachhaltigen Gebäudes ALL von Herzog & de Meuron."
+},
+{
+"id": "af01d83270de249e",
+"title": "IWB erhöht Trinkwassertarife",
+"url": "https://bajour.ch/a/iwb-erhoeht-trinkwassertarife",
+"source": "Bajour",
+"when": "06:00",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Gleichzeitig führt das Unternehmen eine verursachergerechte Anschlussersatzgebühr ein."
+},
+{
+"id": "b8d4438276773ed0",
+"title": "Kein schneller SIP-Dienst",
+"url": "https://bajour.ch/a/kein-schneller-sip-dienst",
+"source": "Bajour",
+"when": "06:00",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Der Regierungsrat bremst die Motion von SP-Grossrat Mahir Kabakci."
+},
+{
+"id": "4b838311bd678b98",
+"title": "Rechtshilfe für Straftäter – Beratung für Strafgefangene vor dem Aus",
+"url": "https://www.srf.ch/news/schweiz/rechtshilfe-fuer-straftaeter-beratung-fuer-strafgefangene-vor-dem-aus",
+"source": "SRF News",
+"when": "05:52",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/122cbf.webp",
+"excerpt": "Haben Strafgefangene Rechtsfragen, haben sie kaum unabhängige Hilfe. Nun droht der wichtigsten Beratungsstelle das Aus."
 },
 {
 "id": "896df9ec092eb394",
@@ -5981,86 +6033,31 @@
 "excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
 },
 {
-"id": "f317fa1875a21401",
-"title": "Fotoautomat im Klara",
-"url": "https://bajour.ch/a/fotoautomat-im-klara",
-"source": "Bajour",
-"when": "02:03",
+"id": "4a136479672222a6",
+"title": "Unterstützung durch den Swisslos-Fonds",
+"url": "https://www.bs.ch/medienmitteilungen/2026-unterstuetzung-durch-den-swisslos-fonds-25",
+"source": "Kanton Basel-Stadt",
+"when": "08:46",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a27c5f-0c4b-7238-aa7a-492a61bf281f?quality=80&sig=p6iNCWxUxBNZbj87POsRtw7qgLyQtDjc3AXueHTUAMF95ER68ft4ZbCSgTk2fT-_U9OPQdNWhtS704IxoL0dCg",
-"excerpt": ""
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": "Der Regierungsrat hat für verschiedene Projekte Swisslos-Fonds-Mittel in Höhe von insgesamt 258’000 Franken bewilligt."
 },
 {
-"id": "29eff5bb07d958a1",
-"title": "Oliver Kreuzer",
-"url": "https://bajour.ch/a/oliver-kreuzer",
-"source": "Bajour",
-"when": "02:00",
+"id": "5e467fcf9751a51a",
+"title": "Kurzmitteilungen aus der Regierungsrats-Sitzung (Bulletin)",
+"url": "https://www.bs.ch/medienmitteilungen/2026-kurzmitteilungen-aus-der-regierungsrats-sitzung-bulletin-34",
+"source": "Kanton Basel-Stadt",
+"when": "08:46",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a27c5b-cb7e-7114-99ce-3b8219f12a83?quality=80&sig=sYi7BrqbB3a1uWiM1xMvinhDd0vEbu0oSsb7gtnUKbcmEkyaV8a1cenOqpPRbCeS31BP0-9OPDC2jtGPkfvDAQ",
-"excerpt": ""
-},
-{
-"id": "be4aaec78d2a2e21",
-"title": "Ungenutzte 13. AHV. Was tun?",
-"url": "https://bajour.ch/a/ungenutzte-13-ahv-was-tun",
-"source": "Bajour",
-"when": "02:00",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a279f7-9e5c-7171-a50d-63b3b3d9edf9?quality=80&sig=tQORskk0GzXvDnYsGMH7ve_e0EM-hzEEse4Ej2OfSLnaTj6VeCI-bMu_TgcRf0VGueUFZCnEb-qs_t2YxYO7CQ",
-"excerpt": ""
-},
-{
-"id": "23bea1bee5b92407",
-"title": "Handwerk – Wo die Teddys wieder fit werden",
-"url": "https://www.srf.ch/news/schweiz/handwerk-wo-die-teddys-wieder-fit-werden",
-"source": "SRF News",
-"when": "Tue 22:01",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/d0abd09.webp",
-"excerpt": "Wenn das Stofftier ein Loch oder die Puppe eine Schramme hat, weiss Meinrad Röösli Rat. Er flickt und restauriert sie."
-},
-{
-"id": "497a2da92a7f61dc",
-"title": "Einbürgerungsinitiative – Initiative fordert einheitliche Kriterien für die Einbürgerung",
-"url": "https://www.srf.ch/news/schweiz/einbuergerungsinitiative-initiative-fordert-einheitliche-kriterien-fuer-die-einbuergerung",
-"source": "SRF News",
-"when": "Tue 20:16",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/2822eb.webp",
-"excerpt": "Die Initianten fordern einheitliche Kriterien und bemängeln eine «unfaire Einbürgerungspraxis»."
-},
-{
-"id": "1c38e98c48ec1244",
-"title": "KOMMENTAR - Klima der Angst: Mit politischen Säuberungskampagnen lähmt Xi Jinping die chinesische Wirtschaft",
-"url": "https://www.nzz.ch/meinung/klima-der-angst-mit-politischen-saeuberungskampagnen-laehmt-xi-jinping-die-chinesische-wirtschaft-ld.10089731",
-"source": "NZZ",
-"when": "05:35",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/15/019f004c-2028-4dae-b612-33782d444182.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1933,1933,x597,y0",
-"excerpt": ""
-},
-{
-"id": "4804ff75fa947741",
-"title": "Geld für Margarethenstich: Basel vergibt Tramauftrag für fast eine Million – und zwar ohne Projekt­bewilligung",
-"url": "https://www.bazonline.ch/margarethenstich-basel-auftrag-fuer-tram-vor-entscheid-254341989992",
-"source": "Basler Zeitung",
-"when": "Tue 18:11",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/6aKFTY34a0r8QELlaeZHyw.jpg",
-"excerpt": "Schon im November erteilte das BVD einem Ingenieurbüro einen Auftrag über 927’496 Franken. Der Grosse Rat berät aber erst am Mittwoch über den Margarethenstich."
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": "Der Regierungsrat hat …"
 }
 ]
 }
 ],
-"lead": "daff24ce90ef9ece"
+"lead": "9bbb588f1d8bfca7"
 },
 {
 "id": "sport",
@@ -6256,6 +6253,17 @@
 "excerpt": ""
 },
 {
+"id": "2b271853a4d768f1",
+"title": "Chess, intelligence and the business of overpromising",
+"url": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
+"source": "ChessBase",
+"when": "08:00",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133763_l200",
+"excerpt": ""
+},
+{
 "id": "387a54076920b67e",
 "title": "Vishy's verdict",
 "url": "https://en.chessbase.com/post/vishy-s-verdict",
@@ -6275,17 +6283,6 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/U7-17-2026-Blitz.jpg",
-"excerpt": ""
-},
-{
-"id": "cbf0ecc061e649b4",
-"title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
-"url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
-"source": "ChessBase",
-"when": "00:55",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133762_l200",
 "excerpt": ""
 },
 {
@@ -6403,11 +6400,11 @@
 "excerpt": ""
 },
 {
-"id": "8367564ce4accb44",
-"title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
-"url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
-"source": "McKinsey",
-"when": "Mon 01:00",
+"id": "5c2a91e2ed1f8633",
+"title": "datasette 1.0a49",
+"url": "https://simonwillison.net/2026/Dec/16/datasette/",
+"source": "Simon Willison",
+"when": "06:30",
 "also": [],
 "lang": "en",
 "image": null,
@@ -6530,25 +6527,25 @@
 "date": "2026-12-16",
 "dow": "Today",
 "dm": "16.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
+"label": "Mostly clear",
+"icon": "🌤️",
 "hi": 10,
-"lo": 3,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 4,
 "uv": 2,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 33,
-"bar_w": 58
+"bar_l": 25,
+"bar_w": 67
 },
 "slots": [
 {
 "name": "Morning",
-"temp": 3,
-"icon": "☀️",
-"label": "Clear",
+"temp": 4,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 },
 {
@@ -6560,9 +6557,9 @@
 },
 {
 "name": "Evening",
-"temp": 7,
-"icon": "☀️",
-"label": "Clear",
+"temp": 6,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 }
 ],
@@ -6571,18 +6568,18 @@
 "date": "2026-12-16",
 "dow": "Today",
 "dm": "16.12.",
-"label": "Partly cloudy",
-"icon": "⛅",
+"label": "Mostly clear",
+"icon": "🌤️",
 "hi": 10,
-"lo": 3,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 4,
 "uv": 2,
 "sunrise": "08:11",
 "sunset": "16:38",
-"bar_l": 33,
-"bar_w": 58
+"bar_l": 25,
+"bar_w": 67
 },
 {
 "date": "2026-12-17",
@@ -6591,15 +6588,15 @@
 "label": "Overcast",
 "icon": "☁️",
 "hi": 11,
-"lo": 3,
+"lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
 "wind": 7,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
-"bar_l": 33,
-"bar_w": 67
+"bar_l": 25,
+"bar_w": 75
 },
 {
 "date": "2026-12-18",
@@ -6663,7 +6660,7 @@
 "rain_mm": 0.9,
 "rain_pct": 55,
 "wind": 11,
-"uv": 0,
+"uv": 1,
 "sunrise": "08:14",
 "sunset": "16:40",
 "bar_l": 50,
@@ -6690,52 +6687,52 @@
 "date": "2026-12-23",
 "dow": "Wed",
 "dm": "23.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 6,
-"lo": -1,
-"rain_mm": 0,
+"label": "Light drizzle",
+"icon": "🌦️",
+"hi": 5,
+"lo": 1,
+"rain_mm": 1.9,
 "rain_pct": 42,
-"wind": 11,
+"wind": 7,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 0,
-"bar_w": 58
+"bar_l": 17,
+"bar_w": 33
 },
 {
 "date": "2026-12-24",
 "dow": "Thu",
 "dm": "24.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 7,
-"lo": -1,
-"rain_mm": 0,
+"label": "Light drizzle",
+"icon": "🌦️",
+"hi": 4,
+"lo": 0,
+"rain_mm": 0.6,
 "rain_pct": 37,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
-"bar_l": 0,
-"bar_w": 67
+"bar_l": 8,
+"bar_w": 33
 },
 {
 "date": "2026-12-25",
 "dow": "Fri",
 "dm": "25.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 10,
-"lo": 3,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 5,
+"lo": -1,
 "rain_mm": 0,
 "rain_pct": 27,
-"wind": 5,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 33,
-"bar_w": 58
+"bar_l": 0,
+"bar_w": 50
 }
 ],
 "lo": -1,
