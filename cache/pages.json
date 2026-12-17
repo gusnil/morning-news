@@ -5815,10 +5815,10 @@
 },
 "2026-12-17": {
 "date": "2026-12-17",
-"built_at": "2026-12-16T23:14:19.337698+00:00",
-"built_local": "00:14",
+"built_at": "2026-12-17T05:46:29.175700+00:00",
+"built_local": "06:46",
 "edition": "Morning",
-"feeds_ok": 52,
+"feeds_ok": 51,
 "feeds_total": 55,
 "sections": [
 {
@@ -5831,6 +5831,35 @@
 "id": "world",
 "title": null,
 "items": [
+{
+"id": "9b6b72270fd1132a",
+"title": "Trump vetoes Epstein files bill minutes before deadline",
+"url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+"source": "France 24",
+"when": "06:45",
+"also": [
+"Al Jazeera",
+"BBC World"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg",
+"excerpt": ""
+},
+{
+"id": "e4b2c029bf97b03a",
+"title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+"url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+"source": "The Hindu",
+"when": "03:27",
+"also": [
+"Al Jazeera",
+"DW",
+"BBC World"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/cqxtyp/article71825421.ece/alternates/LANDSCAPE_1200/2026-12-16T182248Z_2072233984_RC229PAKT2EL_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN.JPG",
+"excerpt": ""
+},
 {
 "id": "51c907f86f200cc6",
 "title": "PSG see off Sundowns to retain Intercontinental Cup",
@@ -5845,74 +5874,56 @@
 "excerpt": "Paris Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive FIFA Intercontinental Cup."
 },
 {
-"id": "2068ce6b06cfb7f0",
-"title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-"url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Wed 21:08",
-"also": [
-"DW",
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2014-08-28T120000Z_2127640487_GM1EA8S1F1901_RTRMADP_3_SYRIA-CRISIS-BORDER-FIGHTING-1797455802.jpg?resize=1920%2C1440",
-"excerpt": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government."
-},
-{
-"id": "b0f430203d39f802",
-"title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
-"url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
-"source": "DW",
-"when": "Wed 20:34",
-"also": [
-"BBC World",
-"SCMP"
-],
-"lang": "en",
-"image": "https://static.dw.com/image/65597494_6.jpg",
-"excerpt": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her."
-},
-{
-"id": "7d997ccd0e53c863",
-"title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-"url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-"source": "DW",
-"when": "Wed 12:11",
-"also": [
-"The Hindu",
-"SCMP",
-"BBC World"
-],
-"lang": "en",
-"image": "https://static.dw.com/image/80237793_6.jpg",
-"excerpt": ""
-},
-{
-"id": "0d4e9513fd4b34ff",
-"title": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
-"url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+"id": "2a194b4f778defd4",
+"title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
+"url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece",
 "source": "The Hindu",
-"when": "Wed 18:54",
+"when": "05:35",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/hl076d/article71824489.ece/alternates/LANDSCAPE_1200/iStock-1412721464.jpg",
+"excerpt": "Fox News reported that the FBI is investigating the case from the national security perspective"
+},
+{
+"id": "a05f7307630c945a",
+"title": "Security Council continues to be in deadlock over next UN chief",
+"url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
+"source": "DW",
+"when": "04:41",
 "also": [
 "Al Jazeera"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/ios9cz/article71824419.ece/alternates/LANDSCAPE_1200/France_Ukraine_79398.jpg",
+"image": "https://static.dw.com/image/80245812_6.jpg",
 "excerpt": ""
 },
 {
-"id": "142a32f098c70a96",
-"title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
-"url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
-"source": "The Hindu",
-"when": "Wed 09:34",
+"id": "3997391f298c5569",
+"title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+"url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "03:30",
 "also": [
-"BBC World",
-"SCMP"
+"DW"
 ],
 "lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/1oxvu7/article71820026.ece/alternates/LANDSCAPE_1200/Trump_21944.jpg",
-"excerpt": "A total of 1,002 prisoners from each side will be exchanged"
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JD8WF__v1__HighRes__France2027PoliticsElection-1797467896.jpg?resize=1920%2C1440",
+"excerpt": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle."
+},
+{
+"id": "6b0d029fa7bf80bd",
+"title": "How was Xi seen off in Miami after his private dinner with Trump?",
+"url": "https://www.scmp.com/news/china/diplomacy/article/3378414/how-was-xi-seen-miami-after-his-private-dinner-trump",
+"source": "SCMP",
+"when": "06:00",
+"also": [
+"El País English"
+],
+"lang": "en",
+"image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/2bc8a237-134c-42c0-8e5e-080d3fb83466_3eec269c.jpg?itok=LwRIwlEy&v=1797483446",
+"excerpt": ""
 },
 {
 "id": "0a0436f25f89fe29",
@@ -5925,19 +5936,6 @@
 ],
 "lang": "en",
 "image": "https://images.euronews.com/articles/stories/10/03/71/39/640x360_cmsv2_ae83acdd-bbdf-53f0-a01b-eb365e093f3f-10037139.jpg?1797405641",
-"excerpt": ""
-},
-{
-"id": "45712d182e05a3a2",
-"title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
-"url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
-"source": "The Hindu",
-"when": "Wed 10:02",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/ahgsji/article71820757.ece/alternates/LANDSCAPE_1200/Nvidia_Congress_16231.jpg",
 "excerpt": ""
 },
 {
@@ -5967,7 +5965,7 @@
 ]
 }
 ],
-"lead": "51c907f86f200cc6"
+"lead": "9b6b72270fd1132a"
 },
 {
 "id": "basel",
@@ -5980,40 +5978,69 @@
 "title": null,
 "items": [
 {
-"id": "ce67a08405f54208",
-"title": "Drei Masernfälle in Basel",
-"url": "https://bajour.ch/a/drei-masernfaelle-in-basel",
-"source": "Bajour",
-"when": "Wed 06:00",
-"also": [
-"Basler Zeitung",
-"Kanton Basel-Stadt",
-"Blick Basel"
-],
-"lang": "de",
-"image": null,
-"excerpt": "Das Contact Tracing wurde eingeleitet, bisher wurden aber nicht alle möglichen Betroffenen erreicht."
-},
-{
-"id": "9a56b45b6cafb724",
-"title": "Sandra Brand-Sebeseri",
-"url": "https://bajour.ch/a/sandra-brand-sebeseri",
-"source": "Bajour",
-"when": "Wed 22:19",
+"id": "feca46db133126c8",
+"title": "Kosten beim Eigenheim – Vorsicht beim Hauskauf: Die Tücken der Grundstückgewinnsteuer",
+"url": "https://www.srf.ch/news/schweiz/kosten-beim-eigenheim-vorsicht-beim-hauskauf-die-tuecken-der-grundstueckgewinnsteuer",
+"source": "SRF News",
+"when": "06:24",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a280b8-6077-7112-b350-abe331289e15?quality=80&sig=DtJXb9sIZ0Vtm_1xuOk01Eh0-W9QhFENjvQcoT_5IwOv47S97kUxzXyAmCaqzEL0VbIgY50IzS83jtrr3egGAw",
+"image": "https://www.srf.ch/static/cms/images//320ws/c423d0.webp",
+"excerpt": "Wer sein Haus oder seine Wohnung mit Gewinn verkauft, zahlt Steuern. Doch mitunter geht die Rechnung an den Käufer."
+},
+{
+"id": "b9879f9089eeaedc",
+"title": "Keine Waffe für Michael Bubendorf: «Kleiner Anarchist mit kurzer Zündschnur» verliert vor Gericht",
+"url": "https://www.bazonline.ch/michael-bubendorf-kantonsgericht-verweigert-waffenschein-232173089529",
+"source": "Basler Zeitung",
+"when": "06:16",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/9oDLhfGdKqxBHMdgw1BuIy.jpg",
 "excerpt": ""
 },
 {
-"id": "b90d1c8d5d63c4cb",
-"title": "Verbot für E-Trottinett-Verleihe gefordert",
-"url": "https://bajour.ch/a/kommerzielle-e-trottinett-verleihe-sollen-verboten-werden",
-"source": "Bajour",
-"when": "Wed 21:13",
+"id": "c29bdeff6cf07367",
+"title": "Adventsfotorätsel: Wo ist das?: Türchen 17: Kampf für verkehrsarme Innenstadt",
+"url": "https://www.bazonline.ch/adventsraetsel-basel-welches-viadukt-entstand-1969-545995404872",
+"source": "Basler Zeitung",
+"when": "05:00",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a28065-04e7-758c-85b8-13454153c43a?quality=80&sig=18NctuCroOMqqFNlT9LbVztvcskSR-Eh8bzXcLjpD31D2d6Ag3QUizo3FGbI-_65HoYkR3Wg0iE4Uq160I3DDw",
+"image": "https://cdn.unitycms.io/images/5L9r3FmgKuN9L-WLn-_TQI.jpg",
+"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+},
+{
+"id": "382d8f50439c26ff",
+"title": "Schwimm-EM in Basel wohl geplatzt",
+"url": "https://bajour.ch/a/schwimm-em-in-basel-wohl-geplatzt",
+"source": "Bajour",
+"when": "02:35",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Der Verband sucht einen anderen Ort."
+},
+{
+"id": "72c722924d61ac09",
+"title": "IWB beerdigen Wasserstoffpläne",
+"url": "https://bajour.ch/a/iwb-beerdigen-wasserstoffplaene",
+"source": "Bajour",
+"when": "02:32",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "14a056593870462e",
+"title": "Das Beste des Tages App",
+"url": "https://bajour.ch/a/das-beste-des-tages-app",
+"source": "Bajour",
+"when": "02:28",
+"also": [],
+"lang": "de",
+"image": "https://media-bajour.wepublish.cloud/01a23ea5-ab43-771a-b6ac-caedd085e3c3?quality=80&sig=QQYkB6IB46v7mnbVapipCoGpUNi8wCi22OPKXvK94TWvMlUKLWv495C8I80uTsRI-8mkalXtL6gA-U112kS8Dw",
 "excerpt": ""
 },
 {
@@ -6039,17 +6066,6 @@
 "excerpt": "Am Mittwoch wurde über die Sanierung des Spitals verhandelt. Der Konkurs rückt näher, der Entscheid steht aber noch aus."
 },
 {
-"id": "7007dc735b6fc871",
-"title": "Gegen Hass und Desinformation – Wie die Internet-Initiative die Tech-Plattformen anpacken will",
-"url": "https://www.srf.ch/news/schweiz/gegen-hass-und-desinformation-wie-die-internet-initiative-die-tech-plattformen-anpacken-will",
-"source": "SRF News",
-"when": "Wed 20:39",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/04d5ae6.webp",
-"excerpt": "Tech-Plattformen sollen aktiv Desinformation und die Verbreitung von illegalen Inhalten unterbinden müssen."
-},
-{
 "id": "a0a486edf79bd922",
 "title": "Tieferer Steuerfuss: Vom Renter bis zur Topverdienerin: So viel Steuern sparen Baselbieter 2027",
 "url": "https://www.bazonline.ch/steuererleichterung-baselland-2027-so-viel-sparen-normalverdiener-388949024814",
@@ -6061,42 +6077,20 @@
 "excerpt": "Das Vermögenszentrum hat auf Anfrage der BaZ berechnet, wie stark der Steuerbetrag im kommenden Jahr für verschiedene Haushaltstypen im Baselbiet sinkt."
 },
 {
-"id": "6f9319acd7074b8c",
-"title": "Steuersenkung im Baselbiet: Scharfe Debatte im Landrat – «Das ist eine Hauruckübung»",
-"url": "https://www.bazonline.ch/steuerfuss-baselbiet-wer-profitiert-von-der-senkung-508108337160",
-"source": "Basler Zeitung",
-"when": "Wed 19:33",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/DjMAyV_iazW86kKTIqW8iQ.jpg",
-"excerpt": ""
-},
-{
-"id": "19eb7a4e028f9293",
-"title": "Tramlinie 8: Der «Schnäppchenexpress» wird nicht verlängert",
-"url": "https://www.bazonline.ch/tramlinie-8-weil-am-rhein-stoppt-verlaengerung-nach-altweil-710987425751",
-"source": "Basler Zeitung",
-"when": "Wed 17:39",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/5CPzDZsN4vKAgW7W0_OW8G.jpg",
-"excerpt": "Das 8er-Tram soll nicht bis nach Altweil verlängert werden. Die Stadtverwaltung von Weil am Rhein lehnt dies aus finanziellen Gründen ab."
-},
-{
-"id": "6d3e3b3509668e04",
-"title": "LIVE-TICKER - Krieg in der Ukraine: Selenski bezichtigt Trump der Parteinahme für Russland +++ Mehrere Tote nach russischem Angriff in Charkiw",
-"url": "https://www.nzz.ch/international/krieg-in-der-ukraine-selenski-bezichtigt-trump-der-parteinahme-fuer-russland-mehrere-tote-nach-russischem-angriff-in-charkiw-ld.10021245",
+"id": "fb3b8e15c35e3caf",
+"title": "LIVE-TICKER - Die USA nach den Midterms: Trump legt Veto gegen Gesetz zur Aufarbeitung des Epstein-Skandals ein",
+"url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
 "source": "NZZ",
-"when": "Wed 23:46",
+"when": "05:58",
 "also": [],
 "lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/16/053e9d87-5c5c-49f5-bf34-041591267dca.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x1000,y0",
-"excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
+"image": "https://img-msp-prod.nzz.ch/2026/12/07/4f66bd39-70dd-4de7-9b86-6fac2e2e4f56.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2667,2667,x0,y0",
+"excerpt": "Die neuesten Meldungen aus der zweiten Amtszeit von Präsident Donald Trump."
 }
 ]
 }
 ],
-"lead": "9a56b45b6cafb724"
+"lead": "feca46db133126c8"
 },
 {
 "id": "sport",
@@ -6200,25 +6194,25 @@
 "title": "Teams",
 "items": [
 {
-"id": "cc7c4836b5293c4f",
-"title": "Patriots Sign TE Lance Mason to the Practice Squad",
-"url": "https://www.patriots.com/news/patriots-sign-te-lance-mason-to-the-practice-squad",
+"id": "ca877046a9e43175",
+"title": "Patriots Chairman and CEO Robert Kraft Inducted into Sports Broadcasting Hall of Fame",
+"url": "https://www.patriots.com/news/patriots-chairman-and-ceo-robert-kraft-inducted-into-sports-broadcasting-hall-of-fame",
 "source": "Patriots.com",
-"when": "Wed 22:00",
+"when": "04:32",
 "also": [],
 "lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/gnatzcpqynoo5s2umeal.png",
-"excerpt": "The Patriots announced today that they have signed TE Lance Mason to the practice squad."
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/uhqwcwtcmvhzdqsquz13.jpg",
+"excerpt": ""
 },
 {
-"id": "322f653fa604064c",
-"title": "Pullovers, polyester and pennants: Boston's bold '70s look",
-"url": "https://www.mlb.com/redsox/news/red-sox-1970s-pullover-uniforms-history",
+"id": "20a833b1577e8e1b",
+"title": "The youngest ranked pitching prospect in each farm system",
+"url": "https://www.mlb.com/redsox/news/youngest-ranked-pitching-prospect-on-each-team-2026",
 "source": "MLB.com",
-"when": "Wed 20:30",
+"when": "01:23",
 "also": [],
 "lang": "en",
-"image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/z0whtjepo01jtxeropxt.jpg",
+"image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/r4c5x3dxzfbovcd4jzj8.jpg",
 "excerpt": ""
 },
 {
@@ -6280,6 +6274,17 @@
 "title": null,
 "items": [
 {
+"id": "8522f8c116daa876",
+"title": "Sindarov Shows World Championship Form To Beat Caruana; Lazavik In Semis",
+"url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa",
+"source": "Chess.com",
+"when": "03:36",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2315205.2e6d5fa1.5000x5000o.3c245f0934a0.png",
+"excerpt": ""
+},
+{
 "id": "4e45c1868d8a03c9",
 "title": "Jon Speelman: Learning through teaching",
 "url": "https://en.chessbase.com/post/speelman-agony-246",
@@ -6288,6 +6293,17 @@
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133765_l200",
+"excerpt": ""
+},
+{
+"id": "387a54076920b67e",
+"title": "Vishy's verdict",
+"url": "https://en.chessbase.com/post/vishy-s-verdict",
+"source": "ChessBase",
+"when": "Tue 16:28",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133748_l200",
 "excerpt": ""
 },
 {
@@ -6302,25 +6318,14 @@
 "excerpt": ""
 },
 {
-"id": "301abea80d2dfca6",
-"title": "Karpov, 75, on the greatest players in chess history",
-"url": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
-"source": "ChessBase",
-"when": "Wed 12:21",
+"id": "f93aa49297f52048",
+"title": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
+"url": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
+"source": "FIDE",
+"when": "Tue 13:14",
 "also": [],
 "lang": "en",
-"image": "https://en.chessbase.com/thumb/133759_l200",
-"excerpt": ""
-},
-{
-"id": "a649d2cca175f948",
-"title": "Magistral Szmetan-Giardelli 2026 - Games and results",
-"url": "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
-"source": "The Week in Chess",
-"when": "Wed 22:43",
-"also": [],
-"lang": "en",
-"image": null,
+"image": "https://www.fide.com/wp-content/uploads/U7-17-2026-Blitz.jpg",
 "excerpt": ""
 },
 {
@@ -6335,14 +6340,14 @@
 "excerpt": ""
 },
 {
-"id": "f93aa49297f52048",
-"title": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
-"url": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
-"source": "FIDE",
-"when": "Tue 13:14",
+"id": "a649d2cca175f948",
+"title": "Magistral Szmetan-Giardelli 2026 - Games and results",
+"url": "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
+"source": "The Week in Chess",
+"when": "Wed 22:43",
 "also": [],
 "lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/U7-17-2026-Blitz.jpg",
+"image": null,
 "excerpt": ""
 },
 {
@@ -6355,22 +6360,11 @@
 "lang": "en",
 "image": "https://images.chesscomfiles.com/uploads/v1/news/2314119.d188bcab.5000x5000o.097e50ea2869.png",
 "excerpt": ""
-},
-{
-"id": "be60832fc93e50a3",
-"title": "Carlsen, Assaubayeva, Goryachkina To Defend World Rapid & Blitz Titles",
-"url": "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
-"source": "Chess.com",
-"when": "Tue 18:19",
-"also": [],
-"lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2311589.b994bce4.5000x5000o.4e4097b95949.jpg",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "4e45c1868d8a03c9"
+"lead": "8522f8c116daa876"
 },
 {
 "id": "ai",
@@ -6460,15 +6454,15 @@
 "excerpt": ""
 },
 {
-"id": "78479cdd91f3f9b6",
-"title": "xkcd 3338: Internet Friends",
-"url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-"source": "Simon Willison",
-"when": "Wed 23:17",
+"id": "1234a49109bded14",
+"title": "Multimodal Data Belongs in Your Open Lakehouse",
+"url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/multimodal-data-open-lakehouse",
+"source": "Snowflake blog",
+"when": "Wed 09:00",
 "also": [],
 "lang": "en",
 "image": null,
-"excerpt": ""
+"excerpt": "Snowflake brings documents, images, audio and video into a governed multimodal lakehouse, with FILE and VECTOR types now in preview for Iceberg tables."
 }
 ]
 }
@@ -6552,17 +6546,6 @@
 "excerpt": ""
 },
 {
-"id": "7b382033b66b2454",
-"title": "María Lamas nominated as new Executive Director of EMA",
-"url": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
-"source": "EMA",
-"when": "Wed 13:05",
-"also": [],
-"lang": "en",
-"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2024-07/EMA_building_202407_v1-copyright-EMA.png.webp?itok=1P_03bnR",
-"excerpt": ""
-},
-{
 "id": "62cb0c1b3ed65258",
 "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
 "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
@@ -6571,6 +6554,17 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+"excerpt": ""
+},
+{
+"id": "7b382033b66b2454",
+"title": "María Lamas nominated as new Executive Director of EMA",
+"url": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+"source": "EMA",
+"when": "Wed 13:05",
+"also": [],
+"lang": "en",
+"image": "https://www.ema.europa.eu/sites/default/files/styles/ema_smp_opengraph/public/2024-07/EMA_building_202407_v1-copyright-EMA.png.webp?itok=1P_03bnR",
 "excerpt": ""
 }
 ]
@@ -6591,7 +6585,7 @@
 "lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 7,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
@@ -6602,8 +6596,8 @@
 {
 "name": "Morning",
 "temp": 3,
-"icon": "⛅",
-"label": "Partly cloudy",
+"icon": "☁️",
+"label": "Overcast",
 "rain_pct": 0
 },
 {
@@ -6615,7 +6609,7 @@
 },
 {
 "name": "Evening",
-"temp": 7,
+"temp": 6,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 0
@@ -6632,7 +6626,7 @@
 "lo": 2,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 7,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:11",
 "sunset": "16:39",
@@ -6647,9 +6641,9 @@
 "icon": "🌦️",
 "hi": 10,
 "lo": 4,
-"rain_mm": 1.2,
-"rain_pct": 47,
-"wind": 5,
+"rain_mm": 1.1,
+"rain_pct": 55,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:12",
 "sunset": "16:39",
@@ -6664,9 +6658,9 @@
 "icon": "🌦️",
 "hi": 13,
 "lo": 4,
-"rain_mm": 12.9,
-"rain_pct": 99,
-"wind": 14,
+"rain_mm": 10.8,
+"rain_pct": 89,
+"wind": 10,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
@@ -6680,15 +6674,15 @@
 "label": "Light rain",
 "icon": "🌦️",
 "hi": 9,
-"lo": 3,
-"rain_mm": 11.5,
-"rain_pct": 84,
-"wind": 8,
+"lo": 4,
+"rain_mm": 6.1,
+"rain_pct": 60,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:40",
-"bar_l": 29,
-"bar_w": 43
+"bar_l": 36,
+"bar_w": 36
 },
 {
 "date": "2026-12-21",
@@ -6697,15 +6691,15 @@
 "label": "Light rain",
 "icon": "🌦️",
 "hi": 8,
-"lo": 2,
+"lo": 4,
 "rain_mm": 0.9,
 "rain_pct": 53,
-"wind": 12,
-"uv": 1,
+"wind": 5,
+"uv": 0,
 "sunrise": "08:14",
 "sunset": "16:40",
-"bar_l": 21,
-"bar_w": 43
+"bar_l": 36,
+"bar_w": 29
 },
 {
 "date": "2026-12-22",
@@ -6715,9 +6709,9 @@
 "icon": "🌦️",
 "hi": 6,
 "lo": 1,
-"rain_mm": 2.1,
-"rain_pct": 75,
-"wind": 6,
+"rain_mm": 1.9,
+"rain_pct": 70,
+"wind": 7,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
@@ -6728,18 +6722,18 @@
 "date": "2026-12-23",
 "dow": "Wed",
 "dm": "23.12.",
-"label": "Fog",
-"icon": "🌫️",
-"hi": 5,
-"lo": -1,
-"rain_mm": 0,
-"rain_pct": 40,
-"wind": 4,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 6,
+"lo": 3,
+"rain_mm": 1.4,
+"rain_pct": 33,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 0,
-"bar_w": 43
+"bar_l": 29,
+"bar_w": 21
 },
 {
 "date": "2026-12-24",
@@ -6750,8 +6744,8 @@
 "hi": 4,
 "lo": 0,
 "rain_mm": 0,
-"rain_pct": 33,
-"wind": 6,
+"rain_pct": 24,
+"wind": 4,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
@@ -6769,7 +6763,7 @@
 "rain_mm": 0.6,
 "rain_pct": 20,
 "wind": 7,
-"uv": 0,
+"uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
 "bar_l": 0,
