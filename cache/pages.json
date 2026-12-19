@@ -5657,10 +5657,10 @@
 },
 "2026-12-19": {
 "date": "2026-12-19",
-"built_at": "2026-12-19T15:36:20.782302+00:00",
-"built_local": "16:36",
+"built_at": "2026-12-19T19:57:05.883157+00:00",
+"built_local": "20:57",
 "edition": "Evening",
-"feeds_ok": 50,
+"feeds_ok": 51,
 "feeds_total": 55,
 "sections": [
 {
@@ -5691,16 +5691,31 @@
 "excerpt": ""
 },
 {
-"id": "37638a4ef2579ee6",
-"title": "In Cuba, solar power drive accelerates in face of US oil blockade",
-"url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+"id": "f115a2f3befa3067",
+"title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+"url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
 "source": "France 24",
-"when": "15:20",
+"when": "19:57",
 "also": [
-"Africanews"
+"The Hindu",
+"Al Jazeera"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
+"image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
+"excerpt": ""
+},
+{
+"id": "42bbd7e03bac21c7",
+"title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+"url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+"source": "The Hindu",
+"when": "17:52",
+"also": [
+"DW",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/a9ry54/article71836156.ece/alternates/LANDSCAPE_1200/Belgium_Europe_Summit_75_85.jpg",
 "excerpt": ""
 },
 {
@@ -5716,6 +5731,20 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b269795-1797691285.jpg?resize=1920%2C1440",
 "excerpt": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge."
+},
+{
+"id": "8ae35e587ec9fb0d",
+"title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+"url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+"source": "The Hindu",
+"when": "11:08",
+"also": [
+"DW",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg",
+"excerpt": ""
 },
 {
 "id": "3203efd02f048e63",
@@ -5744,20 +5773,6 @@
 "excerpt": "The move allows the Department of Homeland Security to begin removal proceedings. It does not mean all those affected have already received deportation orders."
 },
 {
-"id": "8ae35e587ec9fb0d",
-"title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
-"url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
-"source": "The Hindu",
-"when": "11:08",
-"also": [
-"DW",
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg",
-"excerpt": ""
-},
-{
 "id": "0aef3421a6f6bb21",
 "title": "Trump threatens to pull US troops from South Korea over trade deficit",
 "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
@@ -5783,19 +5798,6 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2653ee881a-1797673966.jpg?resize=1920%2C1440",
 "excerpt": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms."
-},
-{
-"id": "b1aa230e611be148",
-"title": "U.S. approves $6 billion in arms sales to Israel",
-"url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-"source": "The Hindu",
-"when": "08:36",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/tc4i58/article71834197.ece/alternates/LANDSCAPE_1200/Army_Drones_52948.jpg",
-"excerpt": "After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered"
 },
 {
 "id": "dded90883c77287c",
@@ -5826,37 +5828,37 @@
 "title": null,
 "items": [
 {
-"id": "e8b63436cb70457f",
-"title": "Sammelaktion «Gib es Härz» – Mit 18 Jahren auf sich allein gestellt",
-"url": "https://www.srf.ch/news/schweiz/sammelaktion-gib-es-haerz-mit-18-jahren-auf-sich-allein-gestellt",
+"id": "34009df82b95d3bc",
+"title": "Coupe de Noël – Weihnachtsschwimmen in Genf lockt 4500 Wagemutige ins Wasser",
+"url": "https://www.srf.ch/news/schweiz/coupe-de-noel-weihnachtsschwimmen-in-genf-lockt-4500-wagemutige-ins-wasser",
 "source": "SRF News",
-"when": "16:03",
+"when": "20:43",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/837aa9.webp",
-"excerpt": "Erwachsen werden ohne familiären Rückhalt: Organisationen helfen jungen Menschen im Alltag."
+"image": "https://www.srf.ch/static/cms/images//320ws/814c2a.webp",
+"excerpt": "Mehr als 4500 Schwimmerinnen und Schwimmer stürzen sich an diesem Wochenende im Genfer Seebecken ins Wasser."
 },
 {
-"id": "f803146f55adec72",
-"title": "Nachwuchs nach über 100 Jahren – Fischadler verpasst Abflug gen Süden – und reist im Flugzeug nach",
-"url": "https://www.srf.ch/news/schweiz/nachwuchs-nach-ueber-100-jahren-fischadler-verpasst-abflug-gen-sueden-und-reist-im-flugzeug-nach",
+"id": "ba75cb7e572f3e54",
+"title": "Nach Konkurs – Betrieb vorerst gesichert: Spital Wetzikon wird fortgeführt",
+"url": "https://www.srf.ch/news/schweiz/nach-konkurs-betrieb-vorerst-gesichert-spital-wetzikon-wird-fortgefuehrt",
 "source": "SRF News",
-"when": "15:55",
+"when": "17:49",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/ff03a4.webp",
-"excerpt": "Wegen eines gebrochenen Flügels hatte der Vogel den Abflug in den Süden verpasst. Nun wurde er nach Senegal geflogen."
+"image": "https://www.srf.ch/static/cms/images//320ws/326b82.webp",
+"excerpt": "Die Privatklinikgruppe Swiss Medical Network übernimmt ab Montag die Führung des Spitals."
 },
 {
-"id": "86b4c7d896131972",
-"title": "Illgau SZ und sein Restaurant – Das «Sigristenhaus» – mehr als bloss eine Beiz",
-"url": "https://www.srf.ch/news/schweiz/illgau-sz-und-sein-restaurant-das-sigristenhaus-mehr-als-bloss-eine-beiz",
+"id": "f1b211f738dec4ee",
+"title": "Bundesbericht zu Hilfsgeldern – Schweiz stärkt die Nothilfe auf Kosten der Entwicklungshilfe",
+"url": "https://www.srf.ch/news/schweiz/bundesbericht-zu-hilfsgeldern-schweiz-staerkt-die-nothilfe-auf-kosten-der-entwicklungshilfe",
 "source": "SRF News",
-"when": "15:05",
+"when": "17:45",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/2c18496.webp",
-"excerpt": "Beinahe zwei Jahre wurde das Restaurant umgebaut und saniert. Jetzt hat das Dorf Illgau seinen Treffpunkt wieder zurück."
+"image": "https://www.srf.ch/static/cms/images//320ws/1785b3.webp",
+"excerpt": "Die Kürzungen der US-Hilfsgelder zwingen auch die Schweiz, ihre internationale Zusammenarbeit neu auszurichten."
 },
 {
 "id": "80568b3117f0d7fd",
@@ -5892,53 +5894,53 @@
 "excerpt": ""
 },
 {
-"id": "da18eef99af485bb",
-"title": "Fan der Woche ist Pam, ...",
-"url": "https://bajour.ch/a/fam-der-woche-pam",
-"source": "Bajour",
-"when": "09:00",
+"id": "033df7b6afaef198",
+"title": "Nutzung der temporären Wohn- und Schulmodule für Geflüchtete auf dem Erlenmattplatz soll bis 2032 verlängert werden",
+"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-nutzung-der-temporaeren-wohn-und-schulmodule-fuer-gefluechtete-auf-dem-erlenmattplatz-soll-bis-2032-verlaengert-werden-0",
+"source": "Kanton Basel-Stadt",
+"when": "20:57",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a28b8b-8c22-75ca-90d8-cb35d91cdcfc?quality=80&sig=0QCGbZdT5_mINeH4e1iJab4igrL4bYmMNBfziZCXSbFc9V56zKe9DjKNaKlQ2azw4NtY1Q8HGzVwTgSaALdtDw",
-"excerpt": "und mit ihr all jene, die den FCB auch in schwierigen Zeiten unermüdlich auf dem Rasen unterstützen."
+"image": "https://media.bs.ch/og_image/43b223a91e184fe186ef9564a49eaedb3d9bc3aa/wohn-und-schulmodule-erlenmatt.png?h=8abcec71&itok=qgYcB1Ll",
+"excerpt": ""
 },
 {
-"id": "074f4dc4d5274539",
-"title": "«Herr Regierigsroot, s isch Sitzig!»",
-"url": "https://onlinereports.ch/a/in-gegenken-an-fritz-epple-herr-regierigsroot-s-isch-sitzig",
-"source": "OnlineReports",
-"when": "16:08",
+"id": "53fbae0b9d9e6450",
+"title": "Radon in Schulen und Kindergärten: Vorsorgliche Massnahmen an sechs Standorten erforderlich",
+"url": "https://www.bs.ch/medienmitteilungen/gd/2026-radon-schulen-und-kindergaerten-vorsorgliche-massnahmen-sechs-standorten-erforderlich",
+"source": "Kanton Basel-Stadt",
+"when": "20:57",
 "also": [],
 "lang": "de",
-"image": "https://media-onlinereports.wepublish.cloud/01a28a1b-80e9-75fe-812b-028f734125ea?quality=80&sig=P5tn_s-LEydOohTVherWZ2byR5CDqt9pj96iRbMhI_UjjjP0qT4TtHc5GNoTQWCUHgdvkHahy50ir90IV7NkCw",
-"excerpt": "Der Liestaler Sozialdemokrat war ein Überzeugungstäter, suchte aber stets überparteiliche Lösungen."
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "6412c1b22e575570",
+"title": "Regierung will Hafen- und Stadtentwicklung Klybeck-Kleinhüningen weiterverfolgen",
+"url": "https://www.bs.ch/medienmitteilungen/2026-regierung-will-hafen-und-stadtentwicklung-klybeck-kleinhueningen-weiterverfolgen",
+"source": "Kanton Basel-Stadt",
+"when": "20:57",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
 },
 {
 "id": "0bd13617a5e3a66c",
-"title": "LIVE-TICKER - Krieg in der Ukraine: Mehrere Tote nach russischen Raketenangriffen +++ Ukraine greift Ölraffinerie in Südrussland an",
+"title": "LIVE-TICKER - Krieg in der Ukraine: Tote und Verletzte bei russischen und ukrainischen Drohnenangriffen",
 "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
 "source": "NZZ",
-"when": "15:47",
+"when": "20:41",
 "also": [],
 "lang": "de",
 "image": "https://img-msp-prod.nzz.ch/2026/11/19/28e3be9f-5c51-4b36-bf8b-f4741d39e25a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5520,5520,x2090,y0",
 "excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
-},
-{
-"id": "83be95cf7e9fcfc0",
-"title": "Irritation über Vorpreschen des Kantons",
-"url": "https://bajour.ch/a/kanton-basel-stadt-veraergert-mit-mitteilung-zu-haltestelle-riehen-dorf",
-"source": "Bajour",
-"when": "Fri 17:43",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a28a08-5958-7619-b9d5-646cb93c829a?quality=80&sig=jgsDtyMPfyxCvJUArIpJyV4bnSu2Ayno2afNtnucDr607ogs9ucN8YJnfSaZmxI5kVF6ex-Rd1LAZ351QAj-DA",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "e8b63436cb70457f"
+"lead": "34009df82b95d3bc"
 },
 {
 "id": "sport",
@@ -5951,17 +5953,28 @@
 "title": "Cycling",
 "items": [
 {
-"id": "88d6550e9f0d0e36",
-"title": "World Cup Antwerp: Matthieu van der Poel takes dominant solo win as Wout van Aert surges from fifth-row start to finish third",
-"url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-antwerpen-2026/elite-men/results/",
+"id": "d72f5ecf5d9daa95",
+"title": "'Beyond my expectations' – Wout van Aert takes third on cyclo-cross return at Antwerp World Cup",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/beyond-my-expectations-wout-van-aert-takes-third-on-cyclo-cross-return-at-antwerp-world-cup/",
 "source": "Cyclingnews",
-"when": "16:27",
+"when": "17:52",
 "also": [
 "Escape Collective"
 ],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/d5tN3WG5LUdLpL4xg3xxBT-1920-80.jpg",
-"excerpt": "Alpecin-Premier Tech go 1-2 as Tibor del Grosso takes second in sand-heavy course"
+"image": "https://cdn.mos.cms.futurecdn.net/X2Epe4ML9Udk55W3aC3BvA-1920-80.jpg",
+"excerpt": "Belgian fought from 25th place after difficult start including early crash to secure a podium"
+},
+{
+"id": "28b8aa12f5b3f374",
+"title": "Belgian cyclo-cross champion Marion Norbert Riberolle sidelined again with 'cardiac arrhythmia'",
+"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/belgian-cyclo-cross-champion-marion-norbert-riberolle-sidelined-again-with-cardiac-arrhythmia/",
+"source": "Cyclingnews",
+"when": "19:09",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/kpPAf8VHYsM7yLj2YUkS3o-1920-80.jpg",
+"excerpt": "Crelan-Corendon report that Belgian ‘experienced heart palpitations’ at Superprestige Ruddervoorde"
 },
 {
 "id": "6c93e1c1e511f666",
@@ -5977,15 +5990,26 @@
 "excerpt": "New kit debuted at fan event in Poitiers as TotalEnergies switches support to women's peloton"
 },
 {
-"id": "bcd698e4aac1f059",
-"title": "Zara launches new men’s-only winter cycling apparel collection for road and gravel",
-"url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/zara-launches-new-mens-only-winter-cycling-apparel-collection-for-road-and-gravel/",
-"source": "Cyclingnews",
-"when": "14:41",
+"id": "7e8b2c07b06f3a2d",
+"title": "Pogačar's Strava KOM attempt on Coll de Rates interrupted by police – sets record anyway",
+"url": "https://escapecollective.com/police-put-a-stop-to-pogacars-strava-kom-attempt-on-coll-de-rates/",
+"source": "Escape Collective",
+"when": "17:33",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/cvH5rn5udMCt4VJjyjeV3F-1920-80.jpg",
-"excerpt": "Priced well below boutique cycling brands, Zara’s new cycling line-up includes waterproof jackets, Carvico jerseys and winter bib tights."
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
+},
+{
+"id": "fe0017d6198e1bae",
+"title": "Van der Poel Wallops Opponents in First Cyclocross Race of the Season",
+"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/van-der-poel-wallops-rivals-antwerp-world-cup/",
+"source": "Velo",
+"when": "16:45",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2310691391.jpg?width=1200",
+"excerpt": ""
 },
 {
 "id": "bc47803da4bea54c",
@@ -6021,28 +6045,6 @@
 "excerpt": ""
 },
 {
-"id": "d2b7d1cbbb3eb366",
-"title": "Canyon's new Inflite made me question how much room is left for innovation in cyclocross",
-"url": "https://escapecollective.com/why-has-cyclocross-tech-innovation-stopped/",
-"source": "Escape Collective",
-"when": "12:45",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/9.jpg",
-"excerpt": "From restrictive course regulations to the rise of gravel, several factors have shaped why cyclocross bikes have changed so little."
-},
-{
-"id": "5779ea9c40024c56",
-"title": "Grab 15% off Whoop Peak and Life memberships, including the Whoop 5.0 and MG devices – just in time for last-minute festive gifting",
-"url": "https://www.cyclingweekly.com/deals/grab-15-percent-off-whoop-peak-and-life-memberships-including-the-whoop-5-0-and-mg-devices-just-in-time-for-last-minute-festive-gifting",
-"source": "Cycling Weekly",
-"when": "12:55",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/9JvoKMCwiMEvTnKQMpnvtJ-1920-80.jpg",
-"excerpt": "Endorsed by Mathieu van der Poel, Whoop provides 24/7 insights into health, fitness, sleep and recovery, and is now at one of the best prices of the year"
-},
-{
 "id": "cb9682d44acf02a5",
 "title": "Why the Tarmac SL9 and Factor One Are Only a Few Watts Apart",
 "url": "https://velo.outsideonline.com/road/road-gear/tarmac-sl9-factor-one-aero-claims-airbag-jersey/",
@@ -6060,15 +6062,15 @@
 "title": "Teams",
 "items": [
 {
-"id": "3b42f3f8d1b14c2b",
-"title": "Week 15 Injury Report: Patriots at Chiefs",
-"url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
+"id": "98db916ed7c7cf95",
+"title": "Expert Predictions: Week 15 Picks for Patriots at Chiefs",
+"url": "https://www.patriots.com/news/expert-predictions-week-15-picks-for-patriots-at-chiefs",
 "source": "Patriots.com",
-"when": "Fri 22:27",
+"when": "19:33",
 "also": [],
 "lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ktpjsebpur3fu7wpiw9z.png",
-"excerpt": "The New England Patriots and the Kansas City Chiefs announce the following player injuries and practice participation ahead of their Week 15 game."
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/t19exuuv3m8id0ba04qp.jpg",
+"excerpt": "Experts share their picks for the Patriots Week 15 matchup against the Kansas City Chiefs."
 },
 {
 "id": "362ad8cd51bc2e45",
@@ -6127,7 +6129,7 @@
 "items": []
 }
 ],
-"lead": "88d6550e9f0d0e36"
+"lead": "d72f5ecf5d9daa95"
 },
 {
 "id": "chess",
@@ -6151,6 +6153,17 @@
 "excerpt": ""
 },
 {
+"id": "3e0dded71b55f514",
+"title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
+"url": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
+"source": "ChessBase",
+"when": "17:20",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133807_l200",
+"excerpt": ""
+},
+{
 "id": "776783dada35d9b0",
 "title": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul",
 "url": "https://www.fide.com/fide-statement-on-late-entries-for-the-world-rapid-and-blitz-championships-2026-in-istanbul/",
@@ -6170,17 +6183,6 @@
 "also": [],
 "lang": "en",
 "image": "https://images.chesscomfiles.com/uploads/v1/news/2316821.4db8aded.5000x5000o.a4457c3ffdf7.jpg",
-"excerpt": ""
-},
-{
-"id": "ad41394249261511",
-"title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
-"url": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
-"source": "ChessBase",
-"when": "Fri 19:15",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133801_l200",
 "excerpt": ""
 },
 {
@@ -6357,17 +6359,6 @@
 "excerpt": ""
 },
 {
-"id": "5564d5f5bb4a816a",
-"title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
-"url": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
-"source": "Endpoints News",
-"when": "Thu 17:17",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2021/02/mf-social.jpg",
-"excerpt": ""
-},
-{
 "id": "7e0c2954b7f90f49",
 "title": "Novo to undercut Lilly on price with new obesity drug",
 "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
@@ -6412,6 +6403,17 @@
 "excerpt": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
 },
 {
+"id": "ada43f8dd3e1739b",
+"title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+"url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+"source": "Endpoints News",
+"when": "Fri 19:39",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2025/12/FDA-headquarters-AP-social.jpg",
+"excerpt": ""
+},
+{
 "id": "87776a32790dbb71",
 "title": "EMA business hours over holiday period",
 "url": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
@@ -6423,20 +6425,20 @@
 "excerpt": ""
 },
 {
-"id": "fe8126731f775b6f",
-"title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-"url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+"id": "37320fcb7b326355",
+"title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+"url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
 "source": "FDA",
-"when": "Fri 17:47",
+"when": "Fri 23:34",
 "also": [],
 "lang": "en",
 "image": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
-"excerpt": ""
+"excerpt": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine."
 }
 ]
 }
 ],
-"lead": "5564d5f5bb4a816a"
+"lead": "7e0c2954b7f90f49"
 }
 ],
 "weather": {
@@ -6449,14 +6451,14 @@
 "icon": "🌦️",
 "hi": 12,
 "lo": 4,
-"rain_mm": 12.7,
+"rain_mm": 10.1,
 "rain_pct": 100,
 "wind": 19,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
-"bar_l": 33,
-"bar_w": 67
+"bar_l": 38,
+"bar_w": 62
 },
 "slots": [
 {
@@ -6490,31 +6492,31 @@
 "icon": "🌦️",
 "hi": 12,
 "lo": 4,
-"rain_mm": 12.7,
+"rain_mm": 10.1,
 "rain_pct": 100,
 "wind": 19,
 "uv": 1,
 "sunrise": "08:13",
 "sunset": "16:39",
-"bar_l": 33,
-"bar_w": 67
+"bar_l": 38,
+"bar_w": 62
 },
 {
 "date": "2026-12-20",
 "dow": "Sun",
 "dm": "20.12.",
-"label": "Rain",
-"icon": "🌧️",
-"hi": 9,
-"lo": 5,
-"rain_mm": 8.3,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 10,
+"lo": 6,
+"rain_mm": 3.5,
 "rain_pct": 100,
 "wind": 10,
-"uv": 1,
+"uv": 0,
 "sunrise": "08:13",
 "sunset": "16:40",
-"bar_l": 42,
-"bar_w": 33
+"bar_l": 54,
+"bar_w": 31
 },
 {
 "date": "2026-12-21",
@@ -6522,16 +6524,16 @@
 "dm": "21.12.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 7,
-"lo": 1,
-"rain_mm": 1.1,
+"hi": 8,
+"lo": 3,
+"rain_mm": 2.0,
 "rain_pct": 55,
-"wind": 12,
+"wind": 11,
 "uv": 0,
 "sunrise": "08:14",
 "sunset": "16:40",
-"bar_l": 8,
-"bar_w": 50
+"bar_l": 31,
+"bar_w": 38
 },
 {
 "date": "2026-12-22",
@@ -6539,16 +6541,16 @@
 "dm": "22.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 6,
-"lo": 1,
-"rain_mm": 5.4,
+"hi": 7,
+"lo": 2,
+"rain_mm": 2.3,
 "rain_pct": 82,
-"wind": 11,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 8,
-"bar_w": 42
+"bar_l": 23,
+"bar_w": 38
 },
 {
 "date": "2026-12-23",
@@ -6557,15 +6559,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 7,
-"lo": 1,
+"lo": 0,
 "rain_mm": 0,
 "rain_pct": 8,
 "wind": 5,
-"uv": 0,
+"uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
 "bar_l": 8,
-"bar_w": 50
+"bar_w": 54
 },
 {
 "date": "2026-12-24",
@@ -6573,50 +6575,50 @@
 "dm": "24.12.",
 "label": "Fog",
 "icon": "🌫️",
-"hi": 5,
+"hi": 6,
 "lo": 0,
 "rain_mm": 0,
-"rain_pct": 8,
-"wind": 4,
+"rain_pct": 6,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
-"bar_l": 0,
-"bar_w": 42
+"bar_l": 8,
+"bar_w": 46
 },
 {
 "date": "2026-12-25",
 "dow": "Fri",
 "dm": "25.12.",
-"label": "Fog",
-"icon": "🌫️",
-"hi": 5,
+"label": "Overcast",
+"icon": "☁️",
+"hi": 7,
 "lo": 0,
 "rain_mm": 0,
-"rain_pct": 8,
+"rain_pct": 5,
 "wind": 6,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 0,
-"bar_w": 42
+"bar_l": 8,
+"bar_w": 54
 },
 {
 "date": "2026-12-26",
 "dow": "Sat",
 "dm": "26.12.",
-"label": "Light drizzle",
-"icon": "🌦️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 10,
-"lo": 0,
-"rain_mm": 0.8,
-"rain_pct": 18,
-"wind": 20,
+"lo": 1,
+"rain_mm": 0,
+"rain_pct": 11,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 0,
-"bar_w": 83
+"bar_l": 15,
+"bar_w": 69
 },
 {
 "date": "2026-12-27",
@@ -6625,15 +6627,15 @@
 "label": "Light drizzle",
 "icon": "🌦️",
 "hi": 8,
-"lo": 4,
-"rain_mm": 2.0,
+"lo": 2,
+"rain_mm": 2.8,
 "rain_pct": 24,
-"wind": 18,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:44",
-"bar_l": 33,
-"bar_w": 33
+"bar_l": 23,
+"bar_w": 46
 },
 {
 "date": "2026-12-28",
@@ -6641,19 +6643,19 @@
 "dm": "28.12.",
 "label": "Light drizzle",
 "icon": "🌦️",
-"hi": 9,
-"lo": 5,
+"hi": 6,
+"lo": -1,
 "rain_mm": 0.2,
 "rain_pct": 25,
-"wind": 18,
+"wind": 8,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 42,
-"bar_w": 33
+"bar_l": 0,
+"bar_w": 54
 }
 ],
-"lo": 0,
+"lo": -1,
 "hi": 12
 }
 }
