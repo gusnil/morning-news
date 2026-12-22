@@ -5626,10 +5626,10 @@
 },
 "2026-12-22": {
 "date": "2026-12-22",
-"built_at": "2026-12-22T17:41:07.741391+00:00",
-"built_local": "18:41",
+"built_at": "2026-12-22T21:39:49.834503+00:00",
+"built_local": "22:39",
 "edition": "Evening",
-"feeds_ok": 51,
+"feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
 {
@@ -5659,33 +5659,17 @@
 "excerpt": ""
 },
 {
-"id": "acb00695eac680dc",
-"title": "UN Security Council picks interim chief",
-"url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+"id": "da07bdf4cef7c8a2",
+"title": "SpaceX completes historic Starship double-catch in major breakthrough",
+"url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
 "source": "France 24",
-"when": "10:29",
+"when": "18:51",
 "also": [
-"Africanews",
-"The Hindu",
-"Al Jazeera",
-"El País English"
+"SCMP",
+"BBC World"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/01cd41ce-fde9-11f1-9f2a-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090925-091101-CS.jpg",
-"excerpt": ""
-},
-{
-"id": "77328da5f7e355e8",
-"title": "Prominent arrests over 2020 Beirut blast",
-"url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-"source": "France 24",
-"when": "10:26",
-"also": [
-"The Hindu",
-"SCMP"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090429-090627-CS.jpg",
+"image": "https://s.france24.com/media/display/52cfdcfc-fe30-11f1-9f75-c96e65c7c051/w:1024/p:16x9/7da5658fbcea628852902f8b490d815d261abca5.jpg",
 "excerpt": ""
 },
 {
@@ -5769,15 +5753,26 @@
 "excerpt": ""
 },
 {
-"id": "90f5e53de3a453d7",
-"title": "Rio de Janeiro Has the Most Beaches with Very Poor Water Quality; Ipanema and Leblon Worsen",
-"url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/rio-de-janeiro-has-the-most-beaches-with-very-poor-water-quality-ipanema-and-leblon-worsen.shtml",
-"source": "Folha",
-"when": "16:38",
+"id": "ac85e7edff06dd6c",
+"title": "Father tries to build a life in Spain after Israel killed his wife and son",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "22:31",
 "also": [],
 "lang": "en",
-"image": "https://f.i.uol.com.br/fotografia/2026/12/16/17974718116b233e43845ab_1797471811_3x2_rt.jpg",
-"excerpt": ""
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974910.jpg?resize=1200%2C675",
+"excerpt": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter."
+},
+{
+"id": "35031e6a9c99b89a",
+"title": "Pets, the new darlings of a China shaped by the one-child policy",
+"url": "https://english.elpais.com/international/2026-12-22/pets-the-new-darlings-of-a-china-shaped-by-the-one-child-policy.html",
+"source": "El País English",
+"when": "21:26",
+"also": [],
+"lang": "en",
+"image": "https://images.english.elpais.com/resizer/v2/QPWHJEUKSVGC7IEKUJZCSYXVJI.jpg?auth=933300aa556f94ced8fdf92824e67ba923e934e951c91986009bcdca0d6a79cb",
+"excerpt": "In 2025, there were more than 120 million pet dogs and cats in urban areas, fueling an industry worth $45 billion a year"
 }
 ]
 }
@@ -5812,6 +5807,28 @@
 "excerpt": "Neue Ansteckungen sind keine bekannt, es handelt sich um eine Vorsichtsmassnahme."
 },
 {
+"id": "f79c11d962cab16f",
+"title": "Fondue Chinoise und Malakoff – Was hinter den exotischen Namen unserer Weihnachtsgerichte steckt",
+"url": "https://www.srf.ch/news/dialog/fondue-chinoise-und-malakoff-was-hinter-den-exotischen-namen-unserer-weihnachtsgerichte-steckt",
+"source": "SRF News",
+"when": "19:44",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/18b356.webp",
+"excerpt": "Viele Festtagsgerichte klingen exotisch. Doch hinter den Namen steckt oft mehr Schweizer Geschichte als gedacht."
+},
+{
+"id": "9e1065c522b99102",
+"title": "Showdown um Bilaterale III – Warum die Debatte über die EU-Verträge jetzt schon heiss läuft",
+"url": "https://www.srf.ch/news/schweiz/showdown-um-bilaterale-iii-warum-die-debatte-ueber-die-eu-vertraege-jetzt-schon-heiss-laeuft",
+"source": "SRF News",
+"when": "19:37",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/e11bb8.webp",
+"excerpt": "Die Kampagnen laufen, obwohl erst 2028 über das Vertragspaket abgestimmt wird. Expertin Regula Hänggli sagt, warum."
+},
+{
 "id": "ed745d90649f5a10",
 "title": "Die wichtigsten Fragen und Antworten: 73 Menschen in Quarantäne: Das müssen Sie zum Masernausbruch in Basel wissen",
 "url": "https://www.bazonline.ch/masern-in-basel-73-personen-in-quarantaene-135240013931",
@@ -5832,28 +5849,6 @@
 "lang": "de",
 "image": "https://www.srf.ch/static/cms/images//320ws/3a0781.webp",
 "excerpt": "Der neu gewählte Bundesrat erhält einen Schlüssel aus dem 3D-Drucker und einen Experimentierkasten «Brückenbau»."
-},
-{
-"id": "b2fc9c3d526d02fd",
-"title": "Nach Masernausbruch in Basel – «Nach Silvester können wir Folgeerkrankungen ausschliessen»",
-"url": "https://www.srf.ch/news/schweiz/nach-masernausbruch-in-basel-nach-silvester-koennen-wir-folgeerkrankungen-ausschliessen",
-"source": "SRF News",
-"when": "16:59",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/66639b.webp",
-"excerpt": "Die Behörden beider Basel haben rund 20 Kontaktpersonen der drei Erkrankten noch nicht erreichen können."
-},
-{
-"id": "8829082134624a55",
-"title": "Religionszugehörigkeit – Konfessionslos zu sein, bleibt in der Schweiz im Trend",
-"url": "https://www.srf.ch/news/schweiz/religionszugehoerigkeit-konfessionslos-zu-sein-bleibt-in-der-schweiz-im-trend",
-"source": "SRF News",
-"when": "16:24",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/880705.webp",
-"excerpt": "38 Prozent der Schweizer Bevölkerung sind konfessionslos. Damit bilden sie die grösste Bevölkerungsgruppe."
 },
 {
 "id": "96ec49daa3ff4cbb",
@@ -5900,11 +5895,11 @@
 "excerpt": ""
 },
 {
-"id": "75a7531269d2df83",
-"title": "Kanton Basel-Stadt schränkt über die Festtage den Zugriff auf Online-Dienste aus dem Ausland ein",
-"url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein",
+"id": "0a73e8c05019115b",
+"title": "Schlussresultat der eidgenössischen Abstimmung vom 29. November 2026",
+"url": "https://www.bs.ch/medienmitteilungen/staatskanzlei/2026-schlussresultat-der-eidgenoessischen-abstimmung-vom-29-november-2026",
 "source": "Kanton Basel-Stadt",
-"when": "18:41",
+"when": "22:39",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
@@ -5913,7 +5908,7 @@
 ]
 }
 ],
-"lead": "ed745d90649f5a10"
+"lead": "f79c11d962cab16f"
 },
 {
 "id": "sport",
@@ -5925,6 +5920,17 @@
 "id": "cycling",
 "title": "Cycling",
 "items": [
+{
+"id": "cdfd286396941665",
+"title": "Ireland and Mongolia among nations hosting debut events on 2027 UCI Gravel World Series calendar",
+"url": "https://www.cyclingnews.com/pro-cycling/racing/ireland-and-mongolia-among-nations-hosting-debut-events-on-2027-uci-gravel-world-series-calendar/",
+"source": "Cyclingnews",
+"when": "20:46",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/VKMS5vgZNx24UvghVLNwRY-1920-80.jpg",
+"excerpt": "Belgian Waffle Ride Utah newest among four events in North America for UCI Super Worlds qualification"
+},
 {
 "id": "c03c0736bbadc447",
 "title": "X2O Trofee Hofstade: Gerben Kuypers stuns with powerful late-race attack to secure solo victory in elite men's race",
@@ -5948,14 +5954,14 @@
 "excerpt": "World champion pushed on on final lap to distance her rivals"
 },
 {
-"id": "8dbdb6bafe128449",
-"title": "Gravel cycling was handed a blank sheet of paper and copied road racing's homework – here's how I'd fix it before it's too late",
-"url": "https://www.cyclingnews.com/pro-cycling/racing/gravel-cycling-was-handed-a-blank-sheet-of-paper-and-copied-road-racings-homework-heres-how-id-fix-it-before-its-too-late/",
-"source": "Cyclingnews",
-"when": "13:43",
+"id": "51cc284efc4ccda3",
+"title": "Tudor Pro Cycling Academy names 14-rider roster",
+"url": "https://escapecollective.com/tudor-pro-cycling-academy-names-14-rider-roster/",
+"source": "Escape Collective",
+"when": "19:12",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/LfxBMtTnPgri8e9ezjfhgA-1920-80.jpg",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
@@ -5975,17 +5981,6 @@
 "url": "https://escapecollective.com/nsn-announces-rory-gravelle-as-first-fin-tarling-scholarship-recipient/",
 "source": "Escape Collective",
 "when": "16:22",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
-},
-{
-"id": "6b1f3b42322a3aa2",
-"title": "Pauline van Baarle's big goal: Flanders",
-"url": "https://escapecollective.com/pauline-van-baarles-big-goal-flanders/",
-"source": "Escape Collective",
-"when": "16:14",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
@@ -6020,6 +6015,17 @@
 "title": "Teams",
 "items": [
 {
+"id": "15ee644e036decbc",
+"title": "No. 21 UConn Hosts Georgetown To Open BIG EAST Play",
+"url": "https://uconnhuskies.com/news/2026/12/22/mens-basketball-no-21-uconn-hosts-georgetown-to-open-big-east-play",
+"source": "UConn Huskies",
+"when": "19:55",
+"also": [],
+"lang": "en",
+"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/UC_Villanova_catwalk-35.jpg",
+"excerpt": ""
+},
+{
 "id": "89f4327cb2b082f2",
 "title": "Patriots-Broncos Week 17 Game to be Played on January 3 at 8:20 PM",
 "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm",
@@ -6051,17 +6057,6 @@
 "lang": "sv",
 "image": "https://static.bonniernews.se/ba/c5a722da-d8f7-4a15-9a68-58ce414eb9ff.jpeg?crop=1423%2C801%2Cx184%2Cy57&width=1200&format=pjpg&auto=avif",
 "excerpt": "Hygglig start för Malmö FF."
-},
-{
-"id": "4bfe9c3165eb99b1",
-"title": "Demary Jr. Scores 23 In Setback To No. 10 Virginia At MSG",
-"url": "https://uconnhuskies.com/news/2026/12/20/mens-basketball-demary-jr-scores-23-in-setback-to-no-10-virginia-at-msg",
-"source": "UConn Huskies",
-"when": "Mon 00:30",
-"also": [],
-"lang": "en",
-"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/UVA-24.png",
-"excerpt": ""
 }
 ]
 },
@@ -6076,12 +6071,12 @@
 "items": []
 }
 ],
-"lead": "c03c0736bbadc447"
+"lead": "cdfd286396941665"
 },
 {
 "id": "chess",
 "title": "Chess",
-"count": 7,
+"count": 8,
 "thin": false,
 "groups": [
 {
@@ -6097,6 +6092,17 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/FIDE-Circuit-December-2026.png",
+"excerpt": ""
+},
+{
+"id": "a2ece7a0b92b0f16",
+"title": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
+"url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
+"source": "FIDE",
+"when": "20:00",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
 "excerpt": ""
 },
 {
@@ -6214,14 +6220,14 @@
 "excerpt": "We're excited to announce the general availability of Search Optimization. It speeds..."
 },
 {
-"id": "3484eca12db2352f",
-"title": "AI in science: 5 existential questions, answered",
-"url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-"source": "MIT Technology Review",
-"when": "11:00",
+"id": "e81b3f938b6493d1",
+"title": "Quoting Hang Xu",
+"url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+"source": "Simon Willison",
+"when": "Fri 09:03",
 "also": [],
 "lang": "en",
-"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+"image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
 "excerpt": ""
 },
 {
@@ -6236,14 +6242,14 @@
 "excerpt": "Six AI trends for 2027 backed by 2026 data: agents in production, data readiness, a wider data stack, new data team roles, AI cost and runtime governance."
 },
 {
-"id": "e81b3f938b6493d1",
-"title": "Quoting Hang Xu",
-"url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-"source": "Simon Willison",
-"when": "Fri 09:03",
+"id": "3484eca12db2352f",
+"title": "AI in science: 5 existential questions, answered",
+"url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+"source": "MIT Technology Review",
+"when": "11:00",
 "also": [],
 "lang": "en",
-"image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
 "excerpt": ""
 },
 {
@@ -6376,14 +6382,14 @@
 "icon": "🌦️",
 "hi": 7,
 "lo": 2,
-"rain_mm": 0.6,
-"rain_pct": 15,
+"rain_mm": 0.3,
+"rain_pct": 23,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 10,
-"bar_w": 50
+"bar_l": 11,
+"bar_w": 56
 },
 "slots": [
 {
@@ -6417,14 +6423,14 @@
 "icon": "🌦️",
 "hi": 7,
 "lo": 2,
-"rain_mm": 0.6,
-"rain_pct": 15,
+"rain_mm": 0.3,
+"rain_pct": 23,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 10,
-"bar_w": 50
+"bar_l": 11,
+"bar_w": 56
 },
 {
 "date": "2026-12-23",
@@ -6432,33 +6438,33 @@
 "dm": "23.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 7,
-"lo": 5,
-"rain_mm": 1.4,
+"hi": 6,
+"lo": 4,
+"rain_mm": 0.3,
 "rain_pct": 83,
 "wind": 13,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 40,
-"bar_w": 20
+"bar_l": 33,
+"bar_w": 22
 },
 {
 "date": "2026-12-24",
 "dow": "Thu",
 "dm": "24.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 11,
-"lo": 6,
-"rain_mm": 0.1,
-"rain_pct": 55,
-"wind": 12,
+"label": "Overcast",
+"icon": "☁️",
+"hi": 8,
+"lo": 5,
+"rain_mm": 0,
+"rain_pct": 38,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
-"bar_l": 50,
-"bar_w": 50
+"bar_l": 44,
+"bar_w": 33
 },
 {
 "date": "2026-12-25",
@@ -6469,13 +6475,13 @@
 "hi": 8,
 "lo": 6,
 "rain_mm": 0.4,
-"rain_pct": 35,
+"rain_pct": 55,
 "wind": 6,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 50,
-"bar_w": 20
+"bar_l": 56,
+"bar_w": 22
 },
 {
 "date": "2026-12-26",
@@ -6486,13 +6492,13 @@
 "hi": 10,
 "lo": 3,
 "rain_mm": 0,
-"rain_pct": 5,
+"rain_pct": 0,
 "wind": 5,
 "uv": 2,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 20,
-"bar_w": 70
+"bar_l": 22,
+"bar_w": 78
 },
 {
 "date": "2026-12-27",
@@ -6503,13 +6509,13 @@
 "hi": 7,
 "lo": 6,
 "rain_mm": 0.6,
-"rain_pct": 29,
+"rain_pct": 46,
 "wind": 8,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:44",
-"bar_l": 50,
-"bar_w": 10
+"bar_l": 56,
+"bar_w": 11
 },
 {
 "date": "2026-12-28",
@@ -6525,8 +6531,8 @@
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 20,
-"bar_w": 30
+"bar_l": 22,
+"bar_w": 33
 },
 {
 "date": "2026-12-29",
@@ -6542,8 +6548,8 @@
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:45",
-"bar_l": 10,
-"bar_w": 50
+"bar_l": 11,
+"bar_w": 56
 },
 {
 "date": "2026-12-30",
@@ -6559,8 +6565,8 @@
 "uv": 0,
 "sunrise": "08:17",
 "sunset": "16:46",
-"bar_l": 10,
-"bar_w": 30
+"bar_l": 11,
+"bar_w": 33
 },
 {
 "date": "2026-12-31",
@@ -6577,11 +6583,11 @@
 "sunrise": "08:17",
 "sunset": "16:47",
 "bar_l": 0,
-"bar_w": 40
+"bar_w": 44
 }
 ],
 "lo": 1,
-"hi": 11
+"hi": 10
 }
 }
 }
