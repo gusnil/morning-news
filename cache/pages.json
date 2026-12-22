@@ -5626,10 +5626,10 @@
 },
 "2026-12-22": {
 "date": "2026-12-22",
-"built_at": "2026-12-21T23:14:40.260126+00:00",
-"built_local": "00:14",
+"built_at": "2026-12-22T06:40:17.249406+00:00",
+"built_local": "07:40",
 "edition": "Morning",
-"feeds_ok": 52,
+"feeds_ok": 49,
 "feeds_total": 55,
 "sections": [
 {
@@ -5649,25 +5649,11 @@
 "source": "France 24",
 "when": "Mon 23:46",
 "also": [
+"Al Jazeera",
 "The Hindu"
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1024/p:16x9/capture-6d7e9da6.jpg",
-"excerpt": ""
-},
-{
-"id": "d52e257b181e7c44",
-"title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-"url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-"source": "France 24",
-"when": "Mon 10:50",
-"also": [
-"Al Jazeera",
-"The Hindu",
-"BBC World"
-],
-"lang": "en",
-"image": "https://s.france24.com/media/display/3642948c-fd1b-11f1-9cc3-b345180e84f4/w:1024/p:16x9/EN-20261221-091055-091444-CS.jpg",
 "excerpt": ""
 },
 {
@@ -5683,6 +5669,20 @@
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/fb6b793c-fd1f-11f1-bc87-216aed18483f/w:1024/p:16x9/EN-20261221-101023-101210-CS.jpg",
+"excerpt": ""
+},
+{
+"id": "d52e257b181e7c44",
+"title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+"url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+"source": "France 24",
+"when": "Mon 10:50",
+"also": [
+"Al Jazeera",
+"BBC World"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/3642948c-fd1b-11f1-9cc3-b345180e84f4/w:1024/p:16x9/EN-20261221-091055-091444-CS.jpg",
 "excerpt": ""
 },
 {
@@ -5713,19 +5713,6 @@
 "excerpt": "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
 },
 {
-"id": "1fb0553830932065",
-"title": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
-"url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
-"source": "SCMP",
-"when": "Mon 17:47",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/e8195b95-ec6c-4e54-bd46-56115e641980_bad3941b.jpg?itok=67W4700Q&v=1797871533",
-"excerpt": ""
-},
-{
 "id": "c44e31d8d8339c65",
 "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
 "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
@@ -5739,15 +5726,28 @@
 "excerpt": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month."
 },
 {
-"id": "4518c451f7f155eb",
-"title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Mon 23:07",
+"id": "1fb0553830932065",
+"title": "Lance Henriksen, sci-fi staple of Aliens and The Terminator, dies at 86",
+"url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+"source": "SCMP",
+"when": "Mon 17:47",
+"also": [
+"BBC World"
+],
+"lang": "en",
+"image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/0eff5e06-8013-49b5-bf12-e14f9f3b16db_42579d2e.jpg?itok=VCVRsxUW&v=1797912559",
+"excerpt": ""
+},
+{
+"id": "c9ffe90358f92a52",
+"title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+"url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+"source": "The Hindu",
+"when": "07:13",
 "also": [],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running."
+"image": "https://th-i.thgim.com/public/incoming/jj9b4s/article71844017.ece/alternates/LANDSCAPE_1200/2026-12-14T135018Z_322864552_RC2P7PA9HLW1_RTRMADP_3_ISRAEL-POLITICS.JPG",
+"excerpt": ""
 },
 {
 "id": "df52197a46aabeb0",
@@ -5787,121 +5787,121 @@
 "title": null,
 "items": [
 {
-"id": "da2e92c7580eb594",
-"title": "Reiche zahlen am meisten: Vier Prozent der Baslerinnen und Basler zahlen ein Drittel der Einkommenssteuer",
-"url": "https://www.bazonline.ch/einkommenssteuer-basel-stadt-4-prozent-zahlen-ein-drittel-565981219061",
+"id": "3a58b97ca539fd33",
+"title": "Mieterschaft ist besorgt: Vier Wohnhäuser in Allschwil sind seit Wochen unverschlossen",
+"url": "https://www.bazonline.ch/allschwil-hauseingaenge-seit-sechs-wochen-ohne-schloss-355510218134",
 "source": "Basler Zeitung",
-"when": "Mon 17:20",
+"when": "06:35",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/BvLkaHt0q9qAypQBlQHKN9.jpg",
+"excerpt": ""
+},
+{
+"id": "279fecc96e6f9928",
+"title": "Serientäter vor Gericht: «Es war meine tägliche Beschäftigung»: Mit Ladendiebstählen und Kellereinbrüchen finanzierte er seine Drogen",
+"url": "https://www.bazonline.ch/basel-drogensuechtiger-gesteht-80-diebstaehle-und-50-einbrueche-993066204153",
+"source": "Basler Zeitung",
+"when": "06:22",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/6G3DyrPzKqg8VMegngG2rX.jpg",
+"excerpt": "Der 28-Jährige gesteht über 80 Ladendiebstähle und 50 Kellereinbrüche in Basel. Er ist einschlägig vorbestraft und zeigt sich vor Gericht geständig."
+},
+{
+"id": "7f793808f5a928b9",
+"title": "Securitas trennt sich von Ü70-Angestellten",
+"url": "https://bajour.ch/a/securitas-trennt-sich-von-ue70-angestellten",
+"source": "Bajour",
+"when": "06:00",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "17 Mitarbeitende müssen das Unternehmen per Ende Jahr verlassen – wegen ihres Alters."
+},
+{
+"id": "f97ba308f3bd4520",
+"title": "Gewalt gegen Basler Sanität nimmt zu",
+"url": "https://bajour.ch/a/gewalt-gegen-basler-sanitaet-nimmt-zu",
+"source": "Bajour",
+"when": "06:00",
+"also": [],
+"lang": "de",
+"image": null,
+"excerpt": "Dieses Jahr war jeder 60. Einsatz betroffen. Die Teams haben inzwischen Schutzwesten dabei."
+},
+{
+"id": "479e38317189ca5e",
+"title": "Gruyère unter Druck – Weniger Gruyère AOP: Branche muss Produktion drosseln",
+"url": "https://www.srf.ch/news/schweiz/gruyere-unter-druck-weniger-gruyere-aop-branche-muss-produktion-drosseln",
+"source": "SRF News",
+"when": "05:52",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/e7311a.webp",
+"excerpt": "Nächstes Jahr sollen zehn Prozent weniger Gruyère AOP produziert werden. Der Grund liegt in den USA, aber nicht nur."
+},
+{
+"id": "f9afc4f8d4aca9b8",
+"title": "Debatte um Kernenergie – AKW-Neubau: Studie warnt vor Kostenexplosionen",
+"url": "https://www.srf.ch/news/schweiz/debatte-um-kernenergie-akw-neubau-studie-warnt-vor-kostenexplosionen",
+"source": "SRF News",
+"when": "05:52",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/d41d950.webp",
+"excerpt": "Ein neues AKW dürfte zwischen 8 und 43 Milliarden Franken kosten. Eine Studie zeigt: Meist wird es noch viel teurer."
+},
+{
+"id": "9143ee9a3cc73827",
+"title": "Tragödie Crans-Montana – «Ich habe die Ereignisse Hunderte Male im Kopf durchgespielt»",
+"url": "https://www.srf.ch/news/schweiz/tragoedie-crans-montana-ich-habe-die-ereignisse-hunderte-male-im-kopf-durchgespielt",
+"source": "SRF News",
+"when": "05:51",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/cb48eb.webp",
+"excerpt": "Der Brand von Crans-Montana hat sie geprägt. Ärzte erzählen, was sie erlebt haben und was ein Jahr später davon bleibt."
+},
+{
+"id": "f592a4a47eca6cc0",
+"title": "Adventsfotorätsel: Wo ist das?: Türchen 22: Ein Garten am Rhein und ein Turm, der schrumpfte",
+"url": "https://www.bazonline.ch/adventsraetsel-basel-welcher-rheinweg-ist-hier-zu-sehen-667090923080",
+"source": "Basler Zeitung",
+"when": "05:00",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/2w7Kv7G2q4RBe1bBczIY7U.jpg",
+"excerpt": "Täglich zeigen wir ein historisches Foto aus Basel – erkennen Sie den Ort? Jedes der 24 Türchen richtig erraten und mit etwas Glück einen tollen Preis gewinnen!"
+},
+{
+"id": "9f440c7d54c22d5b",
+"title": "Fluchtauto rast bis nach Basel",
+"url": "https://bajour.ch/a/fluchtauto-rast-bis-nach-basel",
+"source": "Bajour",
+"when": "Mon 19:08",
 "also": [
-"OnlineReports"
+"Basler Zeitung"
 ],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/DbpZwpr04HJ8i51aehpWfL.jpg",
-"excerpt": ""
+"image": null,
+"excerpt": "Nach einem versuchten Einbruch in Baden entkam ein mutmasslicher Täter im St. Johann zu Fuss."
 },
 {
-"id": "131745c9e3714fe6",
-"title": "Besonderes Adventsfenster – Hommage an Caran d’Ache: Berner gestaltet Schaufenster",
-"url": "https://www.srf.ch/news/schweiz/besonderes-adventsfenster-hommage-an-caran-d-ache-berner-gestaltet-schaufenster",
-"source": "SRF News",
-"when": "Mon 17:37",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/88384ec.webp",
-"excerpt": "Die Schaufenster der Genfer Schreibwarenfirma haben Generationen begeistert. Nun hat ein Berner eine Hommage gemacht."
-},
-{
-"id": "6d00c4714866b1ab",
-"title": "Zehn-Millionen-Bahn – Eine Seilbahn bringt Blatten sicher durch den Winter",
-"url": "https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter",
-"source": "SRF News",
-"when": "Mon 16:55",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/884fec.webp",
-"excerpt": "Anderthalb Jahre nach dem Bergsturz ermöglicht eine neue Seilbahn die Rückkehr nach Blatten – auch im Winter."
-},
-{
-"id": "8c8e706f227a6ad0",
-"title": "Ursache unklar – Universitätsspital Genf kämpft mit IT-Ausfall",
-"url": "https://www.srf.ch/news/schweiz/ursache-unklar-universitaetsspital-genf-kaempft-mit-it-ausfall",
-"source": "SRF News",
-"when": "Mon 16:46",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/5b69db.webp",
-"excerpt": "Wegen Informatikproblemen ist der Betrieb eingeschränkt. Das Spital kann derzeit nur Notfalloperationen durchführen."
-},
-{
-"id": "015a8282619803a8",
-"title": "Basels verschwundene Geschichte: Als die Zunfthäuser abgerissen wurden",
-"url": "https://www.bazonline.ch/zunfthaeuser-basel-warum-viele-zuenfte-ihr-haus-verloren-690454030897",
-"source": "Basler Zeitung",
-"when": "Mon 16:13",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/BeuoZjNcqXXADofoeGb3BL.jpg",
-"excerpt": "Wegen der Strassenverbreiterungen Ende des 19. Jahrhunderts verloren viele Basler Zünfte ihre Häuser. Einige sind deshalb bis heute heimatlos."
-},
-{
-"id": "5e0c60d942d78f31",
-"title": "FCB-Stadion ist sanierungsbedürftig: Das Joggeli hat einen Dachschaden",
-"url": "https://www.bazonline.ch/joggeli-basel-video-zeigt-tropfendes-dach-im-c-sektor-363908207415",
-"source": "Basler Zeitung",
-"when": "Mon 16:08",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/DHpGcQJkqSt9wJqBn075TJ.jpg",
-"excerpt": "Ein Video zeigt, wie Regen durch das Dach des Basler Fussballstadions auf Zuschauer tropft. Der FCB erklärt die Hintergründe."
-},
-{
-"id": "5c161def1b6920c2",
-"title": "Der Mobilitätsfonds unterstützt ein Mobilitätskonzept für Birsfelden",
-"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-der-mobilitaetsfonds-unterstuetzt-ein-mobilitaetskonzept-fuer-birsfelden",
-"source": "Kanton Basel-Stadt",
-"when": "00:14",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "8db8db8ba5fad31c",
-"title": "Geschädigter flüchtet von Unfallstelle",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-geschaedigter-fluechtet-von-unfallstelle",
-"source": "Kanton Basel-Stadt",
-"when": "00:14",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "638fed18e4f588b7",
-"title": "Loïc Meillard gewinnt den ersten Nachtslalom von Alta Badia",
-"url": "https://www.nzz.ch/sport/loic-meillard-gewinnt-den-nachtslalom-von-alta-badia-ld.10099078",
+"id": "741a61c27891a186",
+"title": "Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+"url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224",
 "source": "NZZ",
-"when": "Mon 22:23",
+"when": "07:19",
 "also": [],
 "lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/21/98650018-1eec-4a5d-a9bb-ee65dfbdd057.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2550,2550,x394,y0",
-"excerpt": "Der Neuenburger platziert sich vor Clément Noël und Eduard Hallberg. Lucas Pinheiro Braathen fällt im zweiten Lauf nach Top-Zwischenzeiten zurück."
-},
-{
-"id": "d1f3e3837f6ba414",
-"title": "Pöstler am Limit: «Manche weinen bei der Arbeit»",
-"url": "https://www.20min.ch/story/post-in-lausen-zustellerin-berichtet-von-ueber-100-ueberstunden-103689515",
-"source": "20 Minuten Basel",
-"when": "Mon 18:03",
-"also": [],
-"lang": "de",
-"image": "https://image.20min.ch/2026/12/21/a4669a13-473f-44f2-9895-c298988ef914.jpg?s=58914750def8bc7e09f06dfe8f94ee2c",
-"excerpt": "In Lausen berichten Pöstler von über 100 Überstunden und zahlreichen Krankmeldungen. Die Post kündigt an, das Team zu verstärken und kürzere Touren zu planen."
+"image": "https://img-msp-prod.nzz.ch/2026/12/21/8900bd44-2a17-4b0f-bb53-485744fc7787.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2667,2667,x667,y0",
+"excerpt": "Monatelang versuchten die Staaten im Uno-Sicherheitsrat, sich auf einen neuen Generalsekretär zu einigen. Nun reicht es nur für eine Übergangslösung."
 }
 ]
 }
 ],
-"lead": "da2e92c7580eb594"
+"lead": "3a58b97ca539fd33"
 },
 {
 "id": "sport",
@@ -5936,17 +5936,6 @@
 "excerpt": "Belgian will race in Namur on December 27, in a potential bid to grab a win in a Van der Poel-free race"
 },
 {
-"id": "e593dc092319efd5",
-"title": "Why this? Why now? Leadville champ Melisa Rollins on jumping to the WorldTour",
-"url": "https://escapecollective.com/why-this-why-now-leadville-champ-melisa-rollins-on-jumping-to-the-worldtour/",
-"source": "Escape Collective",
-"when": "Mon 23:31",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/2026_Little-Sugar_Race-Day_Hunter-Long145-1.jpg",
-"excerpt": ""
-},
-{
 "id": "1469a7e1f77892f1",
 "title": "'What we're doing is not simple' – Jonathan Vaughters says underdog EF Education-EasyPost are going 'back to the future' to beat the big-budget teams in 2027",
 "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/what-were-doing-is-not-simple-jonathan-vaughters-says-underdog-ef-education-easypost-are-going-back-to-the-future-to-beat-the-big-budget-teams-in-2027/",
@@ -5956,6 +5945,17 @@
 "lang": "en",
 "image": "https://cdn.mos.cms.futurecdn.net/3KNqH4rHU6vXDoc93veubQ-1920-80.jpg",
 "excerpt": "Team boss reflects on cycling's reform efforts, Richard Carapaz's departure, and a roster of riders taking their first or second chance at results"
+},
+{
+"id": "e593dc092319efd5",
+"title": "Why this? Why now? Leadville champ Melisa Rollins on jumping to the WorldTour",
+"url": "https://escapecollective.com/why-this-why-now-leadville-champ-melisa-rollins-on-jumping-to-the-worldtour/",
+"source": "Escape Collective",
+"when": "Mon 23:31",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/2026_Little-Sugar_Race-Day_Hunter-Long145-1.jpg",
+"excerpt": ""
 },
 {
 "id": "e8dfddc5428719e2",
@@ -5997,15 +5997,15 @@
 "title": "Teams",
 "items": [
 {
-"id": "75fc2ffd40da4877",
-"title": "Patriots Place T Caleb Lomu on Injured Reserve",
-"url": "https://www.patriots.com/news/patriots-place-t-caleb-lomu-on-injured-reserve",
+"id": "8efec7d59698501a",
+"title": "Game Notes: Patriots Become First Team to Win in Kansas City This Year",
+"url": "https://www.patriots.com/news/game-notes-patriots-become-first-team-to-win-in-kansas-city-in-2026",
 "source": "Patriots.com",
-"when": "Mon 22:00",
+"when": "06:56",
 "also": [],
 "lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/gnatzcpqynoo5s2umeal.png",
-"excerpt": "The Patriots announced today that 2026 first-round draft pick T Caleb Lomu has been placed on injured reserve."
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/uy9tyxojzkvptyhlyxfq.jpg",
+"excerpt": "Game notes and stats from the Patriots Week 15 game against the Kansas City Chiefs on Monday, December 21, 2026."
 },
 {
 "id": "d2ac23d943c65dfb",
@@ -6069,7 +6069,7 @@
 {
 "id": "chess",
 "title": "Chess",
-"count": 4,
+"count": 6,
 "thin": false,
 "groups": [
 {
@@ -6077,14 +6077,58 @@
 "title": null,
 "items": [
 {
+"id": "0008a7aa3cf75f00",
+"title": "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial",
+"url": "https://en.chessbase.com/post/gashimov-memorial-2026-final",
+"source": "ChessBase",
+"when": "02:20",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133843_l200",
+"excerpt": ""
+},
+{
 "id": "b095cfd25502dfb5",
 "title": "Speed Chess Championship live: Sindarov vs Firouzja",
 "url": "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
 "source": "ChessBase",
-"when": "Mon 20:30",
+"when": "Mon 18:30",
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133840_l200",
+"excerpt": ""
+},
+{
+"id": "9767dedf74b4e25a",
+"title": "Join Danny's Christmas Bullet Bash For A Chance To Win SCC XI Finals Package",
+"url": "https://www.chess.com/news/view/announcing-dannys-christmas-bullet-bash-2026",
+"source": "Chess.com",
+"when": "Mon 18:10",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2307093.2c3e7bce.5000x5000o.4723af9f326c.png",
+"excerpt": ""
+},
+{
+"id": "cd2da0c0b70b8b7d",
+"title": "Nihal, Sindarov Stun Favorites Nakamura, Firouzja To Book Tickets For London",
+"url": "https://www.chess.com/news/view/2026-speed-chess-championship-qf-nakamura-nihal-firouzja-sindarov",
+"source": "Chess.com",
+"when": "04:50",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2318975.3cc49ca0.5000x5000o.ef477a4ce30e.png",
+"excerpt": ""
+},
+{
+"id": "d05df8f3119301a7",
+"title": "GothamChess Hits 10 Million Subscribers On YouTube",
+"url": "https://www.chess.com/news/view/gothamchess-10-million-subscribers-youtube",
+"source": "Chess.com",
+"when": "Mon 23:50",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2313307.8c4b7958.5000x5000o.20e8ae255b21.png",
 "excerpt": ""
 },
 {
@@ -6097,33 +6141,11 @@
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133670_l200",
 "excerpt": ""
-},
-{
-"id": "8149de9c21bb02d9",
-"title": "Vaclav Finek gets the better of David Navara in Prague",
-"url": "https://en.chessbase.com/post/match-navara-finek-2026-report",
-"source": "ChessBase",
-"when": "Sun 21:00",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133813_l200",
-"excerpt": ""
-},
-{
-"id": "ca0d2a392ee4788e",
-"title": "Woodward Posts 'Monster' 34-Game Winning Streak, Denies Nakamura",
-"url": "https://www.chess.com/news/view/andy-woodward-wins-bullet-brawl-dec-19-2026",
-"source": "Chess.com",
-"when": "Sun 01:47",
-"also": [],
-"lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2318213.391e0ce3.5000x5000o.fc2d59536e64.png",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "b095cfd25502dfb5"
+"lead": "0008a7aa3cf75f00"
 },
 {
 "id": "ai",
@@ -6147,26 +6169,26 @@
 "excerpt": "As frontier models become more capable and widely available, one of the most durable..."
 },
 {
-"id": "26be0ad87ea50827",
-"title": "Insights Powered by Diagnostics",
-"url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+"id": "f00bf674fc96c0c4",
+"title": "Using Lakebase to make Lakebase more reliable",
+"url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
 "source": "Databricks",
-"when": "Mon 19:59",
+"when": "Fri 15:21",
 "also": [],
 "lang": "en",
-"image": "https://www.databricks.com/sites/default/files/2026-12/Screenshot-2026-12-21-at-13.01.18.png",
-"excerpt": "Microhuman.ai is working to make better use of diagnostic information already generated..."
+"image": "https://www.databricks.com/sites/default/files/2026-12/reliability-factory.png",
+"excerpt": "Increasingly, code is written by factories of agents that run autonomously. When..."
 },
 {
-"id": "37035828a60d9493",
-"title": "AI for insurance underwriting, built on your own data",
-"url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+"id": "541fe5f0d9887828",
+"title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+"url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
 "source": "Databricks",
-"when": "Mon 19:00",
+"when": "Fri 06:30",
 "also": [],
 "lang": "en",
-"image": "https://www.databricks.com/sites/default/files/blog_images/ai-for-insurance-underwriting-built-on-your-blog-img-og.png",
-"excerpt": "It's renewal planning week. The head of underwriting needs a straight answer: which..."
+"image": "https://www.databricks.com/sites/default/files/2026-12/blog-og-search-optimization_0.png",
+"excerpt": "We're excited to announce the general availability of Search Optimization. It speeds..."
 },
 {
 "id": "1e96f7bcaf49f784",
@@ -6180,14 +6202,25 @@
 "excerpt": "Six AI trends for 2027 backed by 2026 data: agents in production, data readiness, a wider data stack, new data team roles, AI cost and runtime governance."
 },
 {
-"id": "abbe371b0dfec253",
-"title": "Datasette Files (Datasette Advent Day 21)",
-"url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+"id": "5bcae3aecd1685cc",
+"title": "Quoting Artificial Analysis",
+"url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
 "source": "Simon Willison",
-"when": "Mon 21:27",
+"when": "00:59",
 "also": [],
 "lang": "en",
-"image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "6b1f67712d95308f",
+"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"source": "Simon Willison",
+"when": "00:47",
+"also": [],
+"lang": "en",
+"image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
 "excerpt": ""
 },
 {
@@ -6200,17 +6233,6 @@
 "lang": "en",
 "image": null,
 "excerpt": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing."
-},
-{
-"id": "7a35a2509ddeb6b0",
-"title": "Why biologists sense an AI reckoning ahead",
-"url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-"source": "MIT Technology Review",
-"when": "Mon 20:26",
-"also": [],
-"lang": "en",
-"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
-"excerpt": ""
 },
 {
 "id": "e81b3f938b6493d1",
@@ -6329,35 +6351,35 @@
 "dm": "22.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 7,
-"lo": 3,
-"rain_mm": 0,
+"hi": 6,
+"lo": 2,
+"rain_mm": 1.1,
 "rain_pct": 20,
-"wind": 6,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 38,
-"bar_w": 31
+"bar_l": 10,
+"bar_w": 40
 },
 "slots": [
 {
 "name": "Morning",
-"temp": 4,
+"temp": 3,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 0
 },
 {
 "name": "Afternoon",
-"temp": 7,
+"temp": 6,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 0
 },
 {
 "name": "Evening",
-"temp": 6,
+"temp": 5,
 "icon": "☁️",
 "label": "Overcast",
 "rain_pct": 3
@@ -6370,16 +6392,16 @@
 "dm": "22.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 7,
-"lo": 3,
-"rain_mm": 0,
+"hi": 6,
+"lo": 2,
+"rain_mm": 1.1,
 "rain_pct": 20,
-"wind": 6,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:14",
 "sunset": "16:41",
-"bar_l": 38,
-"bar_w": 31
+"bar_l": 10,
+"bar_w": 40
 },
 {
 "date": "2026-12-23",
@@ -6387,33 +6409,33 @@
 "dm": "23.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 7,
+"hi": 6,
 "lo": 5,
-"rain_mm": 1.4,
+"rain_mm": 1.0,
 "rain_pct": 68,
-"wind": 13,
+"wind": 10,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:41",
-"bar_l": 54,
-"bar_w": 15
+"bar_l": 40,
+"bar_w": 10
 },
 {
 "date": "2026-12-24",
 "dow": "Thu",
 "dm": "24.12.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
+"hi": 9,
 "lo": 6,
-"rain_mm": 5.6,
+"rain_mm": 1.9,
 "rain_pct": 72,
-"wind": 24,
-"uv": 2,
+"wind": 17,
+"uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
-"bar_l": 62,
-"bar_w": 31
+"bar_l": 50,
+"bar_w": 30
 },
 {
 "date": "2026-12-25",
@@ -6423,14 +6445,14 @@
 "icon": "🌦️",
 "hi": 8,
 "lo": 5,
-"rain_mm": 5.8,
+"rain_mm": 4.8,
 "rain_pct": 47,
 "wind": 4,
 "uv": 2,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 54,
-"bar_w": 23
+"bar_l": 40,
+"bar_w": 30
 },
 {
 "date": "2026-12-26",
@@ -6439,15 +6461,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 11,
-"lo": 2,
+"lo": 4,
 "rain_mm": 0,
 "rain_pct": 15,
 "wind": 5,
 "uv": 2,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 31,
-"bar_w": 69
+"bar_l": 30,
+"bar_w": 70
 },
 {
 "date": "2026-12-27",
@@ -6455,50 +6477,50 @@
 "dm": "27.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 6,
-"lo": 2,
-"rain_mm": 1.8,
+"hi": 7,
+"lo": 4,
+"rain_mm": 0.7,
 "rain_pct": 38,
-"wind": 14,
-"uv": 0,
+"wind": 18,
+"uv": 1,
 "sunrise": "08:16",
 "sunset": "16:44",
-"bar_l": 31,
-"bar_w": 31
+"bar_l": 30,
+"bar_w": 30
 },
 {
 "date": "2026-12-28",
 "dow": "Mon",
 "dm": "28.12.",
-"label": "Fog",
-"icon": "🌫️",
-"hi": 5,
-"lo": 0,
-"rain_mm": 0,
+"label": "Overcast",
+"icon": "☁️",
+"hi": 8,
+"lo": 4,
+"rain_mm": 0.5,
 "rain_pct": 26,
 "wind": 5,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 15,
-"bar_w": 38
+"bar_l": 30,
+"bar_w": 40
 },
 {
 "date": "2026-12-29",
 "dow": "Tue",
 "dm": "29.12.",
-"label": "Fog",
-"icon": "🌫️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 6,
-"lo": -2,
+"lo": 1,
 "rain_mm": 0,
 "rain_pct": 22,
-"wind": 5,
-"uv": 1,
+"wind": 4,
+"uv": 0,
 "sunrise": "08:17",
 "sunset": "16:45",
 "bar_l": 0,
-"bar_w": 62
+"bar_w": 50
 },
 {
 "date": "2026-12-30",
@@ -6514,8 +6536,8 @@
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:46",
-"bar_l": 23,
-"bar_w": 54
+"bar_l": 0,
+"bar_w": 70
 },
 {
 "date": "2026-12-31",
@@ -6528,14 +6550,14 @@
 "rain_mm": 22.8,
 "rain_pct": 56,
 "wind": 7,
-"uv": 1,
+"uv": 0,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 23,
-"bar_w": 38
+"bar_l": 0,
+"bar_w": 50
 }
 ],
-"lo": -2,
+"lo": 1,
 "hi": 11
 }
 }
