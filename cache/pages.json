@@ -5606,10 +5606,10 @@
 },
 "2026-12-23": {
 "date": "2026-12-23",
-"built_at": "2026-12-23T17:34:10.201931+00:00",
-"built_local": "18:34",
+"built_at": "2026-12-23T21:32:32.825411+00:00",
+"built_local": "22:32",
 "edition": "Evening",
-"feeds_ok": 51,
+"feeds_ok": 52,
 "feeds_total": 55,
 "sections": [
 {
@@ -5642,18 +5642,50 @@
 "excerpt": ""
 },
 {
+"id": "84e0b3a33755dbc8",
+"title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+"url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "21:42",
+"also": [
+"The Hindu",
+"BBC World",
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c276a8861-1798055786.jpg?resize=1920%2C1440",
+"excerpt": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building."
+},
+{
 "id": "0c00ec324dfb3786",
 "title": "Russia strikes Ukraine ahead of truce",
 "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
 "source": "France 24",
 "when": "10:22",
 "also": [
-"DW",
 "Al Jazeera",
+"DW",
 "BBC World"
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/79c935d4-feb1-11f1-9311-93f4f5b28d02/w:1024/p:16x9/EN-20261223-090741-091012-CS.jpg",
+"excerpt": ""
+},
+{
+"id": "776fe7bb0adc0623",
+"title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+"url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+"source": "France 24",
+"when": "01:39",
+"also": [
+"Al Jazeera",
+"The Hindu",
+"DW",
+"BBC World",
+"SCMP"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
 "excerpt": ""
 },
 {
@@ -5671,20 +5703,6 @@
 "lang": "en",
 "image": "https://images.euronews.com/articles/stories/10/04/65/85/640x360_cmsv2_3bd148e3-8194-5517-8da8-e42866597467-10046585.jpg?1798032880",
 "excerpt": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient"
-},
-{
-"id": "f318a51b9efcae1a",
-"title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
-"url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-"source": "The Hindu",
-"when": "17:27",
-"also": [
-"SCMP",
-"BBC World"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/gj97ul/article71848004.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000008B.jpg",
-"excerpt": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year"
 },
 {
 "id": "a086f2e4ad0ead9a",
@@ -5720,8 +5738,7 @@
 "source": "The Hindu",
 "when": "Tue 17:58",
 "also": [
-"BBC World",
-"SCMP"
+"BBC World"
 ],
 "lang": "en",
 "image": "https://th-i.thgim.com/public/incoming/735ael/article71846471.ece/alternates/LANDSCAPE_1200/2026-11-09T040202Z_1147072794_RC23KOA7BB6Y_RTRMADP_3_IRAN-CRISIS-IRAQ-KHOR-MOR.JPG",
@@ -5741,28 +5758,15 @@
 "excerpt": "Ukraine has raced to develop its capabilities since Russia's full-scale invasion nearly five years ago"
 },
 {
-"id": "696eeec7d422f2a8",
-"title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-"url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Tue 13:58",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a61dc47e11-1797939676.jpg?resize=1920%2C1440",
-"excerpt": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month."
-},
-{
-"id": "35b11e28ee8a0e94",
-"title": "Who wants all our personal data? The surge in cyberattacks brings new and unknown dangers: ‘We’re in for a few years of the Wild West’",
-"url": "https://english.elpais.com/technology/2026-12-23/who-wants-all-our-personal-data-the-surge-in-cyberattacks-brings-new-and-unknown-dangers-were-in-for-a-few-years-of-the-wild-west.html",
-"source": "El País English",
-"when": "17:45",
+"id": "3843fd7ff98a3c39",
+"title": "Police Operation Targets Group Suspected of Planning Attacks in Brasília Around Lula's Inauguration",
+"url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/police-operation-targets-group-suspected-of-planning-attacks-in-brasilia-around-lulas-inauguration.shtml",
+"source": "Folha",
+"when": "21:06",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/H6N5JBQ2R5AXRHHXDIS26BZELU.jpg?auth=0e998573dfe732b3eb20c4d8f4b0b9ab38884b9fcf7d82be818882da091d32db",
-"excerpt": "A combination of outdated systems and sophisticated AI has created a global cybersecurity challenge with unpredictable consequences"
+"image": "https://f.i.uol.com.br/fotografia/2026/12/23/17980558516b2c27aba2cb0_1798055851_3x2_xl.jpg",
+"excerpt": ""
 }
 ]
 }
@@ -5780,6 +5784,39 @@
 "title": null,
 "items": [
 {
+"id": "03d623f31b256f23",
+"title": "Spitäler teils am Limit – Corona vor Weihnachten auf Mehrjahreshoch",
+"url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
+"source": "SRF News",
+"when": "20:12",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/27b3ea.webp",
+"excerpt": "Mehr als 2700 Menschen dürften die Weihnachtstage in der Schweiz krank im Bett verbringen."
+},
+{
+"id": "7a89049312659efe",
+"title": "Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können",
+"url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
+"source": "SRF News",
+"when": "20:10",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/add577.webp",
+"excerpt": "Ein Datenaustausch mit der Nato könnte der Schweiz bei Luftangriffen wichtige Minuten bringen. Doch es gibt einen Haken."
+},
+{
+"id": "27b026075c80a587",
+"title": "Spital Wetzikon – Swiss Medical Network: Wer steckt hinter dem Spitalkonzern?",
+"url": "https://www.srf.ch/news/schweiz/spital-wetzikon-swiss-medical-network-wer-steckt-hinter-dem-spitalkonzern",
+"source": "SRF News",
+"when": "19:50",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/1adfa6.webp",
+"excerpt": "Das Swiss Medical Network und Infracore wollen das Spital Wetzikon übernehmen. So funktioniert die Privatspital-Gruppe."
+},
+{
 "id": "114a5b7d2f5492f1",
 "title": "Viele Besucher und Logiernächte: Rund eine Million Personen besuchten den Basler Weihnachtsmarkt",
 "url": "https://www.bazonline.ch/basler-weihnachtsmarkt-eine-million-besuchende-gezaehlt-156054518220",
@@ -5793,6 +5830,17 @@
 "excerpt": "Der Kanton zieht ein positives Fazit zum diesjährigen Weihnachtsmarkt. Das Wienachtsdorf auf dem Theaterplatz bleibt bis zum 3. Januar 2027 offen."
 },
 {
+"id": "51011f65a2f765d9",
+"title": "Einsatz in Lörrach: Polizei fasst mutmasslichen Drogenhändler in der S-Bahn",
+"url": "https://www.bazonline.ch/loerrach-mutmasslicher-drogenhaendler-in-s-bahn-festgenommen-663533624374",
+"source": "Basler Zeitung",
+"when": "18:45",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/3SRBbEuCa-FBywcbUo8Pqj.jpg",
+"excerpt": "Bei der gezielten Aktion fand die Polizei erhebliche Mengen an Cannabisprodukten und Amphetamin."
+},
+{
 "id": "b95271daea9f99ac",
 "title": "Telefonbetrug in Allschwil: Baselbieter Polizei stoppt mutmasslichen Geldabholer",
 "url": "https://www.bazonline.ch/allschwil-bl-polizei-stoppt-mutmasslichen-geldabholer-567706618943",
@@ -5802,69 +5850,6 @@
 "lang": "de",
 "image": "https://cdn.unitycms.io/images/DeHHSgiR4hg9i1Jbaa4qOb.jpg",
 "excerpt": "Ein 50-Jähriger war aufgefordert worden, 30’000 Franken zur sichereren Aufbewahrung zu übergeben. Doch er fiel nicht auf die Betrugsmasche herein."
-},
-{
-"id": "546163f0b1d3c718",
-"title": "Gescheiterte Sparpläne – Kanton Waadt startet erstmals ohne Budget ins neue Jahr",
-"url": "https://www.srf.ch/news/schweiz/gescheiterte-sparplaene-kanton-waadt-startet-erstmals-ohne-budget-ins-neue-jahr",
-"source": "SRF News",
-"when": "11:17",
-"also": [
-"NZZ"
-],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/75907b.webp",
-"excerpt": "Nach fast 50 Stunden Debatte scheitert das Budget im Waadtländer Parlament. Zwei Stimmen haben gefehlt."
-},
-{
-"id": "ca7a91da1cb5af66",
-"title": "Auswirkung Hackerangriff – Umsatzeinbussen: Keine Fischereipatente wegen Hackerangriff",
-"url": "https://www.srf.ch/news/schweiz/auswirkung-hackerangriff-umsatzeinbussen-keine-fischereipatente-wegen-hackerangriff",
-"source": "SRF News",
-"when": "17:17",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/ac822b.webp",
-"excerpt": "Ein Cyberangriff hat das System von Fischereiinspektoraten in sechs Kantonen lahmgelegt. Das hat Folgen für das Gewerbe."
-},
-{
-"id": "7a89049312659efe",
-"title": "Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können",
-"url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
-"source": "SRF News",
-"when": "16:55",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/add577.webp",
-"excerpt": "Ein Datenaustausch mit der Nato könnte der Schweiz bei Luftangriffen wichtige Minuten bringen. Doch es gibt einen Haken."
-},
-{
-"id": "20e5e1aa845e5ed1",
-"title": "73 Personen wegen Masern in Quarantäne",
-"url": "https://bajour.ch/a/73-personen-wegen-masern-in-quarantaene",
-"source": "Bajour",
-"when": "Tue 10:32",
-"also": [
-"SRF News",
-"Basler Zeitung",
-"Kanton Basel-Stadt",
-"OnlineReports",
-"Blick Basel"
-],
-"lang": "de",
-"image": null,
-"excerpt": "Neue Ansteckungen sind keine bekannt, es handelt sich um eine Vorsichtsmassnahme."
-},
-{
-"id": "252081c21a0e3d19",
-"title": "Basler Jahresrückblick: Ikonische Gebäude, beliebte Läden, lieb gewonnene Beizen: Davon mussten wir uns 2026 verab­schieden",
-"url": "https://www.bazonline.ch/jahresrueckblick-2026-was-basel-verloren-hat-312917493552",
-"source": "Basler Zeitung",
-"when": "16:05",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/Ee0ZrKosaKx9qatnHFu2ju.jpg",
-"excerpt": "Basel musste einigen Menschen, Orten und Dingen in diesem Jahr Lebewohl sagen. Ein Überblick."
 },
 {
 "id": "2a22fa5cd8c83c90",
@@ -5889,11 +5874,22 @@
 "excerpt": "Aus verschiedenen Quartieren wurde das illegale Abbrennen von Feuerwerk gemeldet."
 },
 {
-"id": "6a735027f2515b83",
-"title": "Kantonspolizei erinnert an geltendes Feuerwerksverbot",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-kantonspolizei-erinnert-geltendes-feuerwerksverbot",
+"id": "4a136479672222a6",
+"title": "Unterstützung durch den Swisslos-Fonds",
+"url": "https://www.bs.ch/medienmitteilungen/2026-unterstuetzung-durch-den-swisslos-fonds-25",
 "source": "Kanton Basel-Stadt",
-"when": "18:34",
+"when": "22:32",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": "Der Regierungsrat hat für verschiedene Projekte Swisslos-Fonds-Mittel in Höhe von insgesamt 258’000 Franken bewilligt."
+},
+{
+"id": "524bcc80f5d8b463",
+"title": "Ab dem 1. März gelten in der Sozialhilfe ein höherer Grundbedarf und höhere Mietgrenzwerte",
+"url": "https://www.bs.ch/medienmitteilungen/wsu/2026-ab-dem-1-maerz-gelten-der-sozialhilfe-ein-hoeherer-grundbedarf-und-hoehere-mietgrenzwerte",
+"source": "Kanton Basel-Stadt",
+"when": "22:32",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
@@ -5902,7 +5898,7 @@
 ]
 }
 ],
-"lead": "114a5b7d2f5492f1"
+"lead": "03d623f31b256f23"
 },
 {
 "id": "sport",
@@ -5915,6 +5911,28 @@
 "title": "Cycling",
 "items": [
 {
+"id": "0061073a2bd16cdc",
+"title": "'Crazy atmosphere gives you an extra shot of adrenaline' - Junior women's Pan-Am and US cyclo-cross champion mounts charge for world titles",
+"url": "https://www.cyclingnews.com/pro-cycling/emerging-talents/crazy-atmosphere-gives-you-an-extra-shot-of-adrenaline-junior-womens-pan-am-and-us-cyclo-cross-champion-mounts-charge-for-world-titles/",
+"source": "Cyclingnews",
+"when": "22:21",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/VQ5an43TKEMFmNZKvXqXj4-1920-80.jpg",
+"excerpt": "Lilli O'Donnell sets path for success at World Cups now and Tour de France Femmes in the future"
+},
+{
+"id": "430838f89edeeef4",
+"title": "Two new coaches join Modern Adventure Factor Racing for season start in Colombia after 'debut season that exceeded expectations'",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/two-new-coaches-join-modern-adventure-factor-racing-for-season-start-in-colombia-after-debut-season-that-exceeded-expectations/",
+"source": "Cyclingnews",
+"when": "18:37",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/RGh27YhjtTbPZjydV2pCxE-1920-80.jpg",
+"excerpt": "Clark Sheehan moves from Human Powered Health to boost ProTeam's DS roster to four"
+},
+{
 "id": "0f6d46e5d8640730",
 "title": "Luxury, melodrama, and a WorldTour vision – Reflections from Tudor Pro Cycling'straining camp as Cancellara's team try to balance long-term ambition with short-term pragmatism",
 "url": "https://www.cyclingnews.com/pro-cycling/training-camps/luxury-melodrama-and-a-worldtour-vision-reflections-from-tudor-pro-cyclings-training-camp-as-cancellaras-team-try-to-balance-long-term-ambition-with-short-term-pragmatism/",
@@ -5926,26 +5944,15 @@
 "excerpt": ""
 },
 {
-"id": "d8480a008083d0a0",
-"title": "Campagnolo tweak board of directors bringing in more talent from outside the family company's core",
-"url": "https://www.cyclingnews.com/cycling-tech-components/campagnolo-tweak-board-of-directors-bringing-in-more-talent-from-outside-the-family-companys-core/",
-"source": "Cyclingnews",
-"when": "16:42",
+"id": "f2cfdfc3507ff8f7",
+"title": "What does the vibecoding revolution mean for cycling apps?",
+"url": "https://escapecollective.com/what-does-the-vibecoding-revolution-mean-for-cycling-apps/",
+"source": "Escape Collective",
+"when": "19:21",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/KgsdQACMt2wZQeGFfAL6hC-1920-80.jpg",
-"excerpt": "The announcement comes after an investment company bought a minority share in the historic brand"
-},
-{
-"id": "54a6d34ac5597886",
-"title": "X2O Trofee Loenhout: Joris Nieuwenhuis flawless through mud to secure elite men's victory",
-"url": "https://www.cyclingnews.com/races/x2o-trofee-loenhout-azencross-2026/elite-men/results/",
-"source": "Cyclingnews",
-"when": "16:20",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/zs8kejxbRf5riGWCre9fFN-1920-80.jpg",
-"excerpt": "Jente Michels surges for second place, Gerben Kuypers takes third"
+"image": "https://escapecollective.com/content/images/2026/12/FEAT1.jpg",
+"excerpt": "It's never been easier to make your own cycling app ... or to get overwhelmed with the options available."
 },
 {
 "id": "b3cf08a955b19831",
@@ -5979,17 +5986,6 @@
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
-},
-{
-"id": "a2331f4eb660588f",
-"title": "Ineos fill roster with Schachmann, Sütterlin signings",
-"url": "https://escapecollective.com/ineos-fill-roster-with-schachmann-sutterlin-signings/",
-"source": "Escape Collective",
-"when": "16:20",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
-"excerpt": ""
 }
 ]
 },
@@ -5997,6 +5993,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "791e7fb00b3d9239",
+"title": "Week 16 Injury Report: Patriots at Jets",
+"url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets",
+"source": "Patriots.com",
+"when": "22:12",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ktpjsebpur3fu7wpiw9z.png",
+"excerpt": "The New England Patriots and the New York Jets announce the following player injuries and practice participation ahead of their Week 16 game."
+},
 {
 "id": "0cbb05ebbdfd7b89",
 "title": "Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
@@ -6007,17 +6014,6 @@
 "lang": "de",
 "image": "https://www.srf.ch/static/cms/images//320ws/e86a59.webp",
 "excerpt": "Nach nur zehn Spielen zieht der FCB die Reissleine. Der Serbe geht mit einer Horror-Bilanz."
-},
-{
-"id": "5ce74faba09e051d",
-"title": "QB Tommy DeVito Named AFC Offensive Player of the Week",
-"url": "https://www.patriots.com/news/qb-tommy-devito-named-afc-offensive-player-of-the-week",
-"source": "Patriots.com",
-"when": "18:00",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/tlondasrxyknradg1dyi.png",
-"excerpt": ""
 },
 {
 "id": "513040d43e8b7a9b",
@@ -6065,7 +6061,7 @@
 "items": []
 }
 ],
-"lead": "0f6d46e5d8640730"
+"lead": "0061073a2bd16cdc"
 },
 {
 "id": "chess",
@@ -6091,14 +6087,14 @@
 "excerpt": ""
 },
 {
-"id": "1d62fc288ecd69d8",
-"title": "15th India National Schools Chess Championship breaks participation record",
-"url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
-"source": "FIDE",
-"when": "15:41",
+"id": "dfa8fc05df704854",
+"title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
+"url": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
+"source": "ChessBase",
+"when": "22:10",
 "also": [],
 "lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/ISC-2026.jpg",
+"image": "https://en.chessbase.com/thumb/133863_l200",
 "excerpt": ""
 },
 {
@@ -6110,6 +6106,17 @@
 "also": [],
 "lang": "en",
 "image": null,
+"excerpt": ""
+},
+{
+"id": "1d62fc288ecd69d8",
+"title": "15th India National Schools Chess Championship breaks participation record",
+"url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
+"source": "FIDE",
+"when": "12:41",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/ISC-2026.jpg",
 "excerpt": ""
 },
 {
@@ -6154,17 +6161,6 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
-"excerpt": ""
-},
-{
-"id": "f5270359183ccdb0",
-"title": "ChessBase for Mac: Why it took so long",
-"url": "https://en.chessbase.com/post/chessbase-for-mac-why-it-took-so-long",
-"source": "ChessBase",
-"when": "Tue 18:00",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133848_l200",
 "excerpt": ""
 }
 ]
@@ -6319,17 +6315,6 @@
 "excerpt": ""
 },
 {
-"id": "cba88e9d417f25d3",
-"title": "GSK stops new enrollment of key ADC to probe sepsis concern",
-"url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
-"source": "Endpoints News",
-"when": "Mon 20:19",
-"also": [],
-"lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2025/12/GSK-shutterstock-social4.jpg",
-"excerpt": ""
-},
-{
 "id": "aa8c612170330280",
 "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
 "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
@@ -6339,6 +6324,17 @@
 "lang": "en",
 "image": "https://imgproxy.divecdn.com/X3sV_EXvyvsvpYIxmtC_tj_n9c7XBDYmBNLrkm5EaVE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jYXItdF9jYW5jZXJfY2VsbF90aGVyYXB5LmpwZw==.webp",
 "excerpt": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
+},
+{
+"id": "61b3388c06d53c01",
+"title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+"url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+"source": "Endpoints News",
+"when": "Tue 16:37",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2026/05/deals-agreement-shutterstock-social.jpg",
+"excerpt": ""
 },
 {
 "id": "255699be0fa1ff5d",
@@ -6421,13 +6417,13 @@
 "date": "2026-12-24",
 "dow": "Thu",
 "dm": "24.12.",
-"label": "Light rain",
-"icon": "🌦️",
+"label": "Overcast",
+"icon": "☁️",
 "hi": 10,
 "lo": 6,
 "rain_mm": 0,
-"rain_pct": 28,
-"wind": 8,
+"rain_pct": 35,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:15",
 "sunset": "16:42",
@@ -6438,18 +6434,18 @@
 "date": "2026-12-25",
 "dow": "Fri",
 "dm": "25.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 8,
+"label": "Rain",
+"icon": "🌧️",
+"hi": 9,
 "lo": 7,
-"rain_mm": 1.3,
-"rain_pct": 70,
-"wind": 5,
+"rain_mm": 5.9,
+"rain_pct": 95,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
 "bar_l": 58,
-"bar_w": 8
+"bar_w": 17
 },
 {
 "date": "2026-12-26",
@@ -6460,7 +6456,7 @@
 "hi": 12,
 "lo": 4,
 "rain_mm": 0,
-"rain_pct": 5,
+"rain_pct": 0,
 "wind": 5,
 "uv": 2,
 "sunrise": "08:16",
@@ -6477,7 +6473,7 @@
 "hi": 7,
 "lo": 0,
 "rain_mm": 3.0,
-"rain_pct": 27,
+"rain_pct": 38,
 "wind": 15,
 "uv": 1,
 "sunrise": "08:16",
@@ -6489,34 +6485,34 @@
 "date": "2026-12-28",
 "dow": "Mon",
 "dm": "28.12.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 7,
+"label": "Fog",
+"icon": "🌫️",
+"hi": 6,
 "lo": 0,
-"rain_mm": 0.6,
-"rain_pct": 13,
-"wind": 6,
+"rain_mm": 0,
+"rain_pct": 6,
+"wind": 5,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:45",
 "bar_l": 0,
-"bar_w": 58
+"bar_w": 50
 },
 {
 "date": "2026-12-29",
 "dow": "Tue",
 "dm": "29.12.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 9,
-"lo": 5,
-"rain_mm": 1.5,
+"label": "Light rain",
+"icon": "🌦️",
+"hi": 8,
+"lo": 4,
+"rain_mm": 0.6,
 "rain_pct": 5,
-"wind": 9,
+"wind": 4,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:45",
-"bar_l": 42,
+"bar_l": 33,
 "bar_w": 33
 },
 {
@@ -6525,33 +6521,33 @@
 "dm": "30.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 8,
-"lo": 4,
-"rain_mm": 5.2,
+"hi": 10,
+"lo": 3,
+"rain_mm": 4.2,
 "rain_pct": 70,
-"wind": 15,
+"wind": 13,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:46",
-"bar_l": 33,
-"bar_w": 33
+"bar_l": 25,
+"bar_w": 58
 },
 {
 "date": "2026-12-31",
 "dow": "Thu",
 "dm": "31.12.",
-"label": "Drizzle",
+"label": "Light drizzle",
 "icon": "🌦️",
-"hi": 7,
-"lo": 1,
-"rain_mm": 3.4,
+"hi": 4,
+"lo": 0,
+"rain_mm": 4.2,
 "rain_pct": 61,
-"wind": 14,
+"wind": 10,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 8,
-"bar_w": 50
+"bar_l": 0,
+"bar_w": 33
 },
 {
 "date": "2027-01-01",
@@ -6561,9 +6557,9 @@
 "icon": "🌨️",
 "hi": 4,
 "lo": 0,
-"rain_mm": 4.0,
+"rain_mm": 3.4,
 "rain_pct": 49,
-"wind": 15,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
