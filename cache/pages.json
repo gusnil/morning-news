@@ -5727,10 +5727,10 @@
 },
 "2026-12-25": {
 "date": "2026-12-25",
-"built_at": "2026-12-25T17:23:29.855450+00:00",
-"built_local": "18:23",
+"built_at": "2026-12-25T21:34:09.942739+00:00",
+"built_local": "22:34",
 "edition": "Evening",
-"feeds_ok": 52,
+"feeds_ok": 51,
 "feeds_total": 55,
 "sections": [
 {
@@ -5750,9 +5750,9 @@
 "source": "France 24",
 "when": "11:38",
 "also": [
+"The Hindu",
 "Africanews",
 "Al Jazeera",
-"The Hindu",
 "BBC World"
 ],
 "lang": "en",
@@ -5770,6 +5770,19 @@
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
+"excerpt": ""
+},
+{
+"id": "00d33425323aaa7a",
+"title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+"url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+"source": "Africanews",
+"when": "21:24",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/04/84/00/640x360_cmsv2_b63cce18-54dc-55f2-9017-06521ef9ab1a-10048400.jpg?1798207074",
 "excerpt": ""
 },
 {
@@ -5852,20 +5865,6 @@
 "excerpt": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions."
 },
 {
-"id": "d4fda271ce7c1d4a",
-"title": "China and US agree to extend trade truce by six months",
-"url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
-"source": "Africanews",
-"when": "Thu 16:55",
-"also": [
-"The Hindu",
-"BBC World"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/04/75/90/640x360_cmsv2_8f539a2c-26c7-5b18-b60b-51a2ee125b64-10047590.jpg?1798121129",
-"excerpt": ""
-},
-{
 "id": "43b6080e5378cde6",
 "title": "Children who can’t sleep without their parents’ help: Experts explain the phenomenon",
 "url": "https://english.elpais.com/health/2026-12-25/children-who-cant-sleep-without-their-parents-help-experts-explain-the-phenomenon.html",
@@ -5891,6 +5890,17 @@
 "id": "basel",
 "title": null,
 "items": [
+{
+"id": "90b309ff612aec2f",
+"title": "Heimlich filmende Brillen – «Mittlerweile sind Millionen Smart Glasses im Umlauf»",
+"url": "https://www.srf.ch/news/schweiz/heimlich-filmende-brillen-mittlerweile-sind-millionen-smart-glasses-im-umlauf",
+"source": "SRF News",
+"when": "20:07",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/c67fbc.webp",
+"excerpt": "Der Eidg. Datenschützer Adrian Lobsiger betont, dass es eine Einwilligung jener Personen braucht, die gefilmt werden."
+},
 {
 "id": "8cefc1c6d35a4579",
 "title": "Plötzlich Rockstar – Britische Kultrocker «Nazareth» touren mit Baselbieter Leadsänger",
@@ -5925,6 +5935,50 @@
 "excerpt": "Die E-Velos mit den XXL-Reifen werden immer beliebter. Manche Modelle lassen sich mit wenigen Handgriffen entdrosseln."
 },
 {
+"id": "95c87a402470686f",
+"title": "Kunst, Kultur und Nachtschwärmerei: Der Vorverkauf für die Museumsnacht Basel ist gestartet",
+"url": "https://www.bs.ch/medienmitteilungen/pd/2026-kunst-kultur-und-nachtschwaermerei-der-vorverkauf-fuer-die-museumsnacht-basel-ist-gestartet",
+"source": "Kanton Basel-Stadt",
+"when": "22:34",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/2e8a9c055f3b549603c3c02ff743e6150cd31d5e/museumsnacht-basel-2026-kunstmuseum-basel-foto-c-damaris-tha.jpg?h=806a44a9&itok=ejmeX4bq",
+"excerpt": ""
+},
+{
+"id": "a058e7568b5d5cd9",
+"title": "Die Kantonspolizei verstärkt ihre Präsenz an den Schulen",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-die-kantonspolizei-verstaerkt-ihre-praesenz-den-schulen",
+"source": "Kanton Basel-Stadt",
+"when": "22:34",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "cc896abc3ed4b712",
+"title": "Schützenswerte Bauten im Kanton Basel-Stadt online einsehbar",
+"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-schuetzenswerte-bauten-im-kanton-basel-stadt-online-einsehbar",
+"source": "Kanton Basel-Stadt",
+"when": "22:34",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/daaef5c1b79ef53936bb69c078f52fa9cda654b0/wohnhaeuser-im-gotthelf-sennheimerstrasse-c-kathrin-schulthe.jpg?h=86289dee&itok=MF-LGGHr",
+"excerpt": ""
+},
+{
+"id": "0bd13617a5e3a66c",
+"title": "LIVE-TICKER - Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine beendet",
+"url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
+"source": "NZZ",
+"when": "22:24",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/23/58847ab6-eb53-4bbb-a5ff-e9f6c2cab4e0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1735,1735,x432,y0",
+"excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
+},
+{
 "id": "674dd33beeceb554",
 "title": "Fall von Tierquälerei im Baselbiet: Bauer liess seine Schafe bei 36 Grad Hitze draussen stehen – verurteilt",
 "url": "https://www.bazonline.ch/baselbiet-bauer-wegen-tierquaelerei-an-schafen-gebuesst-462333986080",
@@ -5936,28 +5990,6 @@
 "excerpt": "Ein Landwirt aus dem Unterbaselbiet wurde wegen fahrlässiger Tierquälerei verurteilt. Er hatte seinen Tieren zu wenig Schatten und Wasser geboten."
 },
 {
-"id": "e2f0f72dbe4820cf",
-"title": "Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff",
-"url": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
-"source": "SRF News",
-"when": "10:46",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/154b9f.webp",
-"excerpt": "Schweizer Forschungsteams haben 2026 überraschende Entwicklungen präsentiert. Sechs Beispiele."
-},
-{
-"id": "59cb365f3c95bd80",
-"title": "Festnahme nach versuchtem Einbruchdiebstahl",
-"url": "https://www.bs.ch/medienmitteilungen/2026-festnahme-nach-versuchtem-einbruchdiebstahl",
-"source": "Kanton Basel-Stadt",
-"when": "18:23",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
 "id": "1a2400a9b8894376",
 "title": "Katze wohnt im Spitaleingang: Seit 13 Jahren besucht Kater JJ täglich das Basler Claraspital",
 "url": "https://www.bazonline.ch/claraspital-basel-kater-jj-besucht-spital-seit-13-jahren-463851259526",
@@ -5967,44 +5999,11 @@
 "lang": "de",
 "image": "https://cdn.unitycms.io/images/D4TveG0k4R3B1mRyYReOQA.jpg",
 "excerpt": "Der Eingangsbereich des Basler Spitals ist sein zweites Zuhause. Dort hat der Kater seit drei Jahren sogar ein eigenes Häuschen."
-},
-{
-"id": "50326463b04b7dbc",
-"title": "Ein russischer Marschflugkörper mit Sprengstoff dringt in den finnischen Luftraum ein – das ist über den Vorfall bekannt",
-"url": "https://www.nzz.ch/international/russische-rakete-in-finnland-das-ist-ueber-den-vorfall-bekannt-ld.10101603",
-"source": "NZZ",
-"when": "17:59",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/23/ca05a863-6c38-4d20-aa40-d6a6ebff96ed.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1735,1735,x432,y0",
-"excerpt": "Die finnische Luftwaffe hat am Mittwoch ein Flugobjekt abgeschossen. In der Nähe des Absturzortes befindet sich ein Munitionslager der finnischen Streitkräfte."
-},
-{
-"id": "e1bebecf229347b3",
-"title": "19-Jähriger zieht Paintball-Waffe – Polizisten umstellen ihn",
-"url": "https://www.20min.ch/story/basel-stadt-wie-in-einem-krimi-19-jaehriger-taeuscht-mit-paintball-waffe-103691662",
-"source": "20 Minuten Basel",
-"when": "11:01",
-"also": [],
-"lang": "de",
-"image": "https://image.20min.ch/2026/12/25/6648bce3-f02c-4502-ac7d-2a21badf509b.jpg?s=1139d274e42295ff46e666cd86ea1520",
-"excerpt": ""
-},
-{
-"id": "bcf925557f7c7093",
-"title": "Verstorbene Frau konnte noch nicht identifiziert werden",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-verstorbene-frau-konnte-noch-nicht-identifiziert-werden-0",
-"source": "Kanton Basel-Stadt",
-"when": "06:54",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "8cefc1c6d35a4579"
+"lead": "90b309ff612aec2f"
 },
 {
 "id": "sport",
@@ -6089,6 +6088,17 @@
 "title": "Teams",
 "items": [
 {
+"id": "29e2d676759529c5",
+"title": "Injury Report Analysis: QB Tommy DeVito, RB Rhamondre Stevenson questionable for Sunday's game vs. the Jets",
+"url": "https://www.patriots.com/news/injury-report-analysis-qb-tommy-devito-rb-rhamondre-stevenson-questionable-for-sunday-s-game-vs-the-jets",
+"source": "Patriots.com",
+"when": "22:05",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/oon8xs99wmg0ju5ovuh9.png",
+"excerpt": "DeVito (chest) and Stevenson (knee) are officially questionbale after being limited in practice this week."
+},
+{
 "id": "437afceb7b97965e",
 "title": "Dags för Skånecupen 2026/2027!",
 "url": "https://www.mff.se/nyheter/dags-for-skanecupen-2026-2027-2026-12-25/",
@@ -6109,17 +6119,6 @@
 "lang": "en",
 "image": "https://img.mlbstatic.com/mlb-images/image/private/t_2x1/t_w1536/mlb/ykrkphocm5btgtxecgo5.jpg",
 "excerpt": ""
-},
-{
-"id": "b5fcaeb59d21df90",
-"title": "Expert Predictions: Week 16 Picks for Patriots at Jets",
-"url": "https://www.patriots.com/news/expert-predictions-week-16-picks-for-patriots-at-jets",
-"source": "Patriots.com",
-"when": "12:00",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/oooyt4uerhzbqxogdrse.jpg",
-"excerpt": "Experts share their picks for the Patriots Week 16 matchup against the New York Jets."
 },
 {
 "id": "2259dc43e7188e0d",
@@ -6181,6 +6180,17 @@
 "title": null,
 "items": [
 {
+"id": "0f468a67181625e1",
+"title": "Chess calendar 2027",
+"url": "https://en.chessbase.com/post/chess-calendar-2027",
+"source": "ChessBase",
+"when": "21:15",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133881_l200",
+"excerpt": ""
+},
+{
 "id": "8ef17fc0ef443d9a",
 "title": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
 "url": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
@@ -6227,17 +6237,6 @@
 "excerpt": ""
 },
 {
-"id": "aae00a25d3544d22",
-"title": "A Carol For Two Bishops",
-"url": "https://en.chessbase.com/post/a-carol-for-two-bishops",
-"source": "ChessBase",
-"when": "00:00",
-"also": [],
-"lang": "en",
-"image": "https://en.chessbase.com/thumb/133850_l200",
-"excerpt": ""
-},
-{
 "id": "c8acf8314c2c60b3",
 "title": "FIDE World Rapid and Blitz 2026: Defending Champions and Rising Prodigies",
 "url": "https://lichess.org/@/Lichess/blog/fide-world-rapid-and-blitz-2026-defending-champions-and-rising-prodigies/Ubx1hbIK",
@@ -6251,7 +6250,7 @@
 ]
 }
 ],
-"lead": "8ef17fc0ef443d9a"
+"lead": "0f468a67181625e1"
 },
 {
 "id": "ai",
@@ -6308,17 +6307,6 @@
 "excerpt": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens..."
 },
 {
-"id": "dcb0c706b236faaf",
-"title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-"url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-"source": "Simon Willison",
-"when": "12:31",
-"also": [],
-"lang": "en",
-"image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
-"excerpt": ""
-},
-{
 "id": "99011ebbdcd89477",
 "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
 "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -6339,6 +6327,17 @@
 "lang": "en",
 "image": "https://www.databricks.com/sites/default/files/2026-12/Screenshot-2026-12-21-at-13.01.18.png",
 "excerpt": "Microhuman.ai is working to make better use of diagnostic information already generated..."
+},
+{
+"id": "dcb0c706b236faaf",
+"title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+"url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+"source": "Simon Willison",
+"when": "12:31",
+"also": [],
+"lang": "en",
+"image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+"excerpt": ""
 },
 {
 "id": "5887aefcbd86a37b",
@@ -6392,15 +6391,15 @@
 "label": "Rain",
 "icon": "🌧️",
 "hi": 10,
-"lo": 6,
+"lo": 7,
 "rain_mm": 10.2,
 "rain_pct": 100,
 "wind": 11,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 55,
-"bar_w": 36
+"bar_l": 69,
+"bar_w": 23
 },
 "slots": [
 {
@@ -6419,7 +6418,7 @@
 },
 {
 "name": "Evening",
-"temp": 8,
+"temp": 9,
 "icon": "⛅",
 "label": "Partly cloudy",
 "rain_pct": 0
@@ -6433,15 +6432,15 @@
 "label": "Rain",
 "icon": "🌧️",
 "hi": 10,
-"lo": 6,
+"lo": 7,
 "rain_mm": 10.2,
 "rain_pct": 100,
 "wind": 11,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 55,
-"bar_w": 36
+"bar_l": 69,
+"bar_w": 23
 },
 {
 "date": "2026-12-26",
@@ -6450,15 +6449,15 @@
 "label": "Fog",
 "icon": "🌫️",
 "hi": 11,
-"lo": 3,
+"lo": 4,
 "rain_mm": 0,
 "rain_pct": 0,
-"wind": 4,
+"wind": 5,
 "uv": 2,
 "sunrise": "08:16",
 "sunset": "16:43",
-"bar_l": 27,
-"bar_w": 73
+"bar_l": 46,
+"bar_w": 54
 },
 {
 "date": "2026-12-27",
@@ -6466,16 +6465,16 @@
 "dm": "27.12.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 7,
+"hi": 6,
 "lo": 1,
-"rain_mm": 2.0,
-"rain_pct": 80,
-"wind": 12,
-"uv": 0,
+"rain_mm": 1.5,
+"rain_pct": 83,
+"wind": 13,
+"uv": 1,
 "sunrise": "08:16",
 "sunset": "16:44",
-"bar_l": 9,
-"bar_w": 55
+"bar_l": 23,
+"bar_w": 38
 },
 {
 "date": "2026-12-28",
@@ -6486,13 +6485,13 @@
 "hi": 8,
 "lo": 0,
 "rain_mm": 0.9,
-"rain_pct": 33,
-"wind": 9,
-"uv": 1,
+"rain_pct": 48,
+"wind": 5,
+"uv": 0,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 0,
-"bar_w": 73
+"bar_l": 15,
+"bar_w": 62
 },
 {
 "date": "2026-12-29",
@@ -6503,30 +6502,30 @@
 "hi": 9,
 "lo": 1,
 "rain_mm": 0.3,
-"rain_pct": 22,
-"wind": 10,
+"rain_pct": 26,
+"wind": 9,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:45",
-"bar_l": 9,
-"bar_w": 73
+"bar_l": 23,
+"bar_w": 62
 },
 {
 "date": "2026-12-30",
 "dow": "Wed",
 "dm": "30.12.",
-"label": "Fog",
-"icon": "🌫️",
+"label": "Light rain",
+"icon": "🌦️",
 "hi": 8,
 "lo": 0,
-"rain_mm": 2.0,
+"rain_mm": 3.0,
 "rain_pct": 85,
-"wind": 20,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:46",
-"bar_l": 0,
-"bar_w": 73
+"bar_l": 15,
+"bar_w": 62
 },
 {
 "date": "2026-12-31",
@@ -6534,70 +6533,70 @@
 "dm": "31.12.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 5,
-"lo": 3,
-"rain_mm": 5.0,
+"hi": 7,
+"lo": 2,
+"rain_mm": 4.1,
 "rain_pct": 91,
-"wind": 19,
+"wind": 20,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 27,
-"bar_w": 18
+"bar_l": 31,
+"bar_w": 38
 },
 {
 "date": "2027-01-01",
 "dow": "Fri",
 "dm": "01.01.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 5,
-"lo": 3,
-"rain_mm": 13.6,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 4,
+"lo": 0,
+"rain_mm": 2.9,
 "rain_pct": 56,
-"wind": 13,
+"wind": 14,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
-"bar_l": 27,
-"bar_w": 18
+"bar_l": 15,
+"bar_w": 31
 },
 {
 "date": "2027-01-02",
 "dow": "Sat",
 "dm": "02.01.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 11,
-"lo": 2,
-"rain_mm": 9.4,
+"label": "Light drizzle",
+"icon": "🌦️",
+"hi": 6,
+"lo": -2,
+"rain_mm": 1.9,
 "rain_pct": 50,
-"wind": 31,
-"uv": 0,
+"wind": 14,
+"uv": 1,
 "sunrise": "08:17",
 "sunset": "16:49",
-"bar_l": 18,
-"bar_w": 82
+"bar_l": 0,
+"bar_w": 62
 },
 {
 "date": "2027-01-03",
 "dow": "Sun",
 "dm": "03.01.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 7,
-"lo": 0,
-"rain_mm": 1.8,
+"label": "Heavy drizzle",
+"icon": "🌧️",
+"hi": 8,
+"lo": 4,
+"rain_mm": 14.8,
 "rain_pct": 59,
-"wind": 18,
+"wind": 20,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:50",
-"bar_l": 0,
-"bar_w": 64
+"bar_l": 46,
+"bar_w": 31
 }
 ],
-"lo": 0,
+"lo": -2,
 "hi": 11
 }
 }
