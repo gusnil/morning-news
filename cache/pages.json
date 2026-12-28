@@ -5530,10 +5530,10 @@
 },
 "2026-12-28": {
 "date": "2026-12-28",
-"built_at": "2026-12-28T06:16:39.151569+00:00",
-"built_local": "07:16",
-"edition": "Morning",
-"feeds_ok": 51,
+"built_at": "2026-12-28T21:09:43.745229+00:00",
+"built_local": "22:09",
+"edition": "Evening",
+"feeds_ok": 49,
 "feeds_total": 55,
 "sections": [
 {
@@ -5555,7 +5555,8 @@
 "also": [
 "The Hindu",
 "DW",
-"Al Jazeera"
+"Al Jazeera",
+"BBC World"
 ],
 "lang": "en",
 "image": "https://s.france24.com/media/display/74ca83a6-0282-11f2-9db0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T054610Z-1894801268-RC2TGPAKIS0D-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
@@ -5568,6 +5569,7 @@
 "source": "France 24",
 "when": "Sun 20:33",
 "also": [
+"Africanews",
 "Al Jazeera",
 "The Hindu",
 "DW",
@@ -5579,11 +5581,92 @@
 "excerpt": ""
 },
 {
+"id": "c16dc1df20d0078e",
+"title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
+"url": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
+"source": "Africanews",
+"when": "22:01",
+"also": [
+"The Hindu",
+"SCMP"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/05/09/09/640x360_cmsv2_22716ca8-8dc5-56ae-b897-f9561e172834-10050909.jpg?1798484232",
+"excerpt": ""
+},
+{
+"id": "682b820d940518e8",
+"title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+"url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+"source": "The Hindu",
+"when": "17:43",
+"also": [
+"Africanews",
+"Al Jazeera",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/news/national/dwjzk8/article71866260.ece/alternates/LANDSCAPE_1200/AFP__20261227__E3G46NQ__v1__HighRes__SudanEthiopiaArmyConflict.jpg",
+"excerpt": ""
+},
+{
+"id": "8b4624d772d14169",
+"title": "11-storey building collapses onto busy Istanbul highway",
+"url": "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/",
+"source": "Africanews",
+"when": "20:44",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/05/09/56/640x360_cmsv2_0959405f-c8be-5c75-9c57-b1eddf09b5b4-10050956.jpg?1798486096",
+"excerpt": ""
+},
+{
+"id": "7159249b7687f2c3",
+"title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+"url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "19:41",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261211__E27N3ZZ__v1__HighRes__ThailandPolitics-1796960335_eb2cf7-1796960450.jpg?resize=1200%2C630&quality=80",
+"excerpt": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election."
+},
+{
+"id": "a731474c19322b98",
+"title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+"url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+"source": "The Hindu",
+"when": "18:05",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/d6ijzj/article71865893.ece/alternates/LANDSCAPE_1200/2026-12-28T150328Z_1525299235_RC22HPAB4NZB_RTRMADP_3_USA-TRUMP.JPG",
+"excerpt": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump"
+},
+{
+"id": "f65082762a39ddbd",
+"title": "Trump announces United States 'precision' strike on Cuba",
+"url": "http://www.africanews.com/2026/12/28/trump-announces-united-state-precision-strike-on-cuba/",
+"source": "Africanews",
+"when": "15:13",
+"also": [
+"El País English"
+],
+"lang": "en",
+"image": "https://images.euronews.com/articles/stories/10/05/02/17/640x360_cmsv2_3f548000-efff-55e4-9260-2d9332bd3a9c-10050217.jpg?1798448049",
+"excerpt": "Cuban Foreign Minister Bruno Rodriguez condemned the US aggression, insisting Cuba had the right to defend its sovereignty and independence."
+},
+{
 "id": "2c3854a203442909",
 "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
 "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
 "source": "The Hindu",
-"when": "05:15",
+"when": "07:24",
 "also": [
 "SCMP"
 ],
@@ -5592,97 +5675,15 @@
 "excerpt": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology"
 },
 {
-"id": "be79b181d7bd7d6c",
-"title": "Helicopter crash in Nepal kills all four on board",
-"url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Sun 18:59",
-"also": [
-"DW",
-"The Hindu",
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31470e3479-1798391566.jpg?resize=1920%2C1440",
-"excerpt": "The aircraft was carrying workers and construction supplies to a hydroelectric power project."
-},
-{
-"id": "4ad0a85784d724ab",
-"title": "What to know about rising tensions between the U.S. and Cuba",
-"url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-"source": "The Hindu",
-"when": "02:57",
-"also": [
-"Al Jazeera"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/v4j0n3/article71863788.ece/alternates/LANDSCAPE_1200/AP12_24_2026_000015B.jpg",
-"excerpt": ""
-},
-{
-"id": "25928bc55b83b372",
-"title": "Hezbollah holds funeral for commander killed in Israeli strike",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Sun 17:17",
-"also": [
-"The Hindu",
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798388152.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike."
-},
-{
-"id": "b9df6a161132aeb7",
-"title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "Sun 20:27",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25."
-},
-{
-"id": "71324e7303065fad",
-"title": "Trump seeks to ban remittances from U.S. to Somalia",
-"url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-"source": "The Hindu",
-"when": "Sun 20:09",
-"also": [
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/c4enhx/article71862979.ece/alternates/LANDSCAPE_1200/Trump__9279.jpg",
-"excerpt": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House"
-},
-{
-"id": "08b22de58e0ef669",
-"title": "At least 20 women killed in second Nigeria holiday stampede",
-"url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
-"source": "Africanews",
-"when": "Sun 09:09",
-"also": [
-"DW",
-"SCMP"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/04/94/56/640x360_cmsv2_dedc60a8-1f06-524d-8417-539dfbf5b99a-10049456.jpg?1798354278",
-"excerpt": ""
-},
-{
-"id": "164000206736be84",
-"title": "Journey to Studio Ghibli: The quiet present and mysterious future of a timeless animation powerhouse",
-"url": "https://english.elpais.com/culture/2026-12-27/journey-to-studio-ghibli-the-quiet-present-and-mysterious-future-of-a-timeless-animation-powerhouse.html",
+"id": "6e555effd3b73611",
+"title": "The story of David Bowie’s worst album: A first in Spain, a deleted song and an attempt to remake it before his death",
+"url": "https://english.elpais.com/culture/2026-12-28/the-story-of-david-bowies-worst-album-a-first-in-spain-a-deleted-song-and-an-attempt-to-remake-it-before-his-death.html",
 "source": "El País English",
-"when": "Sun 05:00",
+"when": "20:21",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/4SJZBXJBWVFW3GOHTGNXKSQKFQ.jpg?auth=611ae0c80ff7583dd92a632ed17f1ab3f3d52cb4aef4f8dd9885faf4d83ede82",
-"excerpt": "The president of the Japanese studio, Kenichi Yoda, explains that ‘Hayao Miyazaki continues to draw every day’"
+"image": "https://images.english.elpais.com/resizer/v2/GPSNUBH3DREA7JJKDT6K4EJOHQ.jpg?auth=d48ecd84b4ab24a30a99dab006efee03ce213e8abc531cd416a02c95333a21f8",
+"excerpt": ""
 }
 ]
 }
@@ -5700,119 +5701,119 @@
 "title": null,
 "items": [
 {
-"id": "eaa4594690866229",
-"title": "WWF-Jahresbilanz – Diese Tiere sind die Gewinner und Verlierer 2026",
-"url": "https://www.srf.ch/news/schweiz/wwf-jahresbilanz-diese-tiere-sind-die-gewinner-und-verlierer-2026",
-"source": "SRF News",
-"when": "06:04",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/4e18ca.webp",
-"excerpt": "Dem Schneesperling wird es in den Bergen zu warm. Die Rotflügelige Ödlandschrecke derweil schätzt die Dürre."
-},
-{
-"id": "1654582ae9ec1d6b",
-"title": "Köpfe des Jahres 2026: Top oder Flop: Diese Persönlichkeiten haben die Region Basel geprägt",
-"url": "https://www.bazonline.ch/koepfe-des-jahres-2026-gewinner-und-verlierer-in-basel-735629797936",
+"id": "ceef0c3dd940a1eb",
+"title": "Demonstration in Basel: Rund 300 Menschen protestieren in Basel gegen US-Angriff auf Kuba",
+"url": "https://www.bazonline.ch/basel-300-menschen-demonstrieren-gegen-us-angriff-auf-kuba-626351858776",
 "source": "Basler Zeitung",
-"when": "05:56",
+"when": "20:21",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/9MRJE9hMaanB0vd5e9XgaN.jpg",
-"excerpt": "Politcoups, Wirtschaftszuschläge, Sportdesaster: 2026 hat viele Geschichten geschrieben. Wer besonders aufgefallen ist – positiv und negativ."
+"image": "https://cdn.unitycms.io/images/AtO513zqaMf8q3sSYmCs2V.jpg",
+"excerpt": "Auf dem Marktplatz versammeln sich am Montagabend rund 300 Menschen. Sie zeigen Solidarität mit Kuba und verurteilen die US-Luftschläge gegen Havanna."
 },
 {
-"id": "00c661d2a5f38742",
-"title": "Internationale Zusammenarbeit – Wenn helfen aus Eigennutz statt aus Solidarität zur Norm wird",
-"url": "https://www.srf.ch/news/dialog/internationale-zusammenarbeit-wenn-helfen-aus-eigennutz-statt-aus-solidaritaet-zur-norm-wird",
-"source": "SRF News",
-"when": "05:52",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/010d21.webp",
-"excerpt": "Die Kürzungen bei der Entwicklungshilfe zwingen Hilfsorganisationen wie Helvetas dazu, ihre Rolle zu überdenken."
-},
-{
-"id": "7f5666d20ce60bdf",
-"title": "Todesfälle 2026 – Diese Persönlichkeiten verlor die Schweiz im letzten Jahr",
-"url": "https://www.srf.ch/news/schweiz/todesfaelle-2026-diese-persoenlichkeiten-verlor-die-schweiz-im-letzten-jahr-1",
-"source": "SRF News",
-"when": "05:49",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/4b3ca2.webp",
-"excerpt": "Ein Rückblick auf Persönlichkeiten aus Politik, Kultur, Sport und Medien, die 2026 von uns gegangen sind."
-},
-{
-"id": "07cbb68f3549c0ba",
-"title": "Best of «Frage des Tages» 2026",
-"url": "https://bajour.ch/a/best-of-frage-des-tages-2026",
+"id": "ecfa2342d0cc042f",
+"title": "Stolperschwelle wiederholt versprayt",
+"url": "https://bajour.ch/a/vandalismus-in-riehen-stolperschwelle-wiederholt-versprayt",
 "source": "Bajour",
-"when": "02:00",
+"when": "17:06",
 "also": [],
 "lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2b82a-6f98-7439-89cd-372db9eff457?quality=80&sig=PTTFDV8XXYKgCZvYnPO5mK5aYzEYz05jl9nvzgynRb-PAOmYFFDnSpUBDBltC-1QR8UyGbrfzOZpmkkddKnHAA",
-"excerpt": "Netrebko bis Zack: Diese fünf Fragen haben die Bajour-Leserschaft im vergangenen Jahr besonders bewegt."
-},
-{
-"id": "0ca45f630e7f6edc",
-"title": "Die Blaue Paula macht den Hafen ein Stück menschlicher",
-"url": "https://bajour.ch/a/die-blaue-paula-macht-den-hafen-ein-stueck-menschlicher",
-"source": "Bajour",
-"when": "02:00",
-"also": [],
-"lang": "de",
-"image": "https://media-bajour.wepublish.cloud/01a2a7ff-157f-77a8-a561-d6f97d5fe094?quality=80&sig=KC6hFj_hKCzG53uMSOoQh6xMkCbn1Rhd7aPRe5KIN9Zjg8dfJkrGY3IBkPdFh2AEKsKuAyoP7SSHCQb5wRkrAQ",
+"image": "https://media-bajour.wepublish.cloud/01a2bd65-1dc8-764c-9a67-906fed0abcf4?quality=80&sig=59wSW8rQWIQ3j1niyGddD735jZF9D4IcPYcMakasizOdc1hrMiaOxI0QRFV2zGAM9c6y3OJl-qkq3pTbfRpeCw",
 "excerpt": ""
 },
 {
-"id": "ff756048210a83d2",
-"title": "Festnahme nach Raub",
-"url": "https://www.bs.ch/medienmitteilungen/2026-festnahme-nach-raub-2",
+"id": "1ee61554acf0d05c",
+"title": "Justiz in den beiden Basel: Wenn selbst das Urteil keine Klarheit schafft",
+"url": "https://www.bazonline.ch/basler-justiz-2026-drei-urteile-werfen-fragen-auf-443967104927",
+"source": "Basler Zeitung",
+"when": "16:00",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/3CRFz_P5q-QA3kjS0LBSlm.jpg",
+"excerpt": ""
+},
+{
+"id": "100f4f31e83f948f",
+"title": "Identität weiter ungeklärt: Tote aus dem Rhein: Ein Foto soll jetzt klären, wer die Frau ist",
+"url": "https://www.bazonline.ch/basel-polizei-sucht-identitaet-von-toter-frau-aus-dem-rhein-669815104495",
+"source": "Basler Zeitung",
+"when": "15:06",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/BHvTCe4FaWA8Dxnj19X6yr.jpg",
+"excerpt": ""
+},
+{
+"id": "077b68b5b3cc3a7d",
+"title": "Brandfall",
+"url": "https://www.bs.ch/medienmitteilungen/2026-brandfall-26",
 "source": "Kanton Basel-Stadt",
-"when": "07:16",
+"when": "22:09",
 "also": [],
 "lang": "de",
 "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "b601ecc6eb01c097",
-"title": "GASTKOMMENTAR - Abrüsten statt aufrüsten: eine neue Chance für Frieden auf dem Balkan",
-"url": "https://www.nzz.ch/meinung/abruesten-statt-aufruesten-eine-neue-chance-fuer-frieden-auf-dem-balkan-ld.10066464",
-"source": "NZZ",
-"when": "07:11",
+"id": "0fbde74dbc00b886",
+"title": "Bildveröffentlichung zur Identifizierung einer verstorbenen Frau",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-bildveroeffentlichung-zur-identifizierung-einer-verstorbenen-frau",
+"source": "Kanton Basel-Stadt",
+"when": "22:09",
 "also": [],
 "lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/10/26/c276eeb3-01cf-4e5b-b248-ffa23b9057be.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4640,4640,x1160,y0",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
 "excerpt": ""
 },
 {
-"id": "14e3792c722d8d9a",
-"title": "Nach dem Spiel ist vor dem Spiel",
-"url": "https://onlinereports.ch/a/kolumne-alles-mit-scharf-nach-dem-spiel-ist-vor-dem-spiel",
-"source": "OnlineReports",
-"when": "06:30",
+"id": "202041d71b0e306a",
+"title": "Tiefbauamt entsorgt Weihnachtsbäume kostenlos",
+"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-tiefbauamt-entsorgt-weihnachtsbaeume-kostenlos",
+"source": "Kanton Basel-Stadt",
+"when": "22:09",
 "also": [],
 "lang": "de",
-"image": "https://media-onlinereports.wepublish.cloud/01a2b760-0239-771f-b957-a327dcf292be?quality=80&sig=Pa2dBs2-kKF_BN2DMHyihmMuzCNvNcqp_0aTh7oLJKigm8ffOdIOokV38Ci3Tz2RxfVVGX9Mckyms0cssbNFDQ",
-"excerpt": "Die ehemalige Mitte-Grossrätin wünscht sich, dass in der Politik wie im Sport Entscheidungen akzeptiert werden: abhaken und vorwärtsschauen."
+"image": "https://media.bs.ch/og_image/0de0fe9c908297a18eb2f9666847b6d4dbb693c1/251229-weihnachtsbaeume-bereitstellen.jpg?h=a5eb5da0&itok=VTzfOHSb",
+"excerpt": ""
 },
 {
-"id": "b57e8b988c54a447",
-"title": "Jesus und Popkultur: Die Schweizer Freikirchenjugend trifft sich in Basel",
-"url": "https://www.bazonline.ch/praise-camp-basel-7000-jugendliche-feiern-evangelikal-712256324486",
-"source": "Basler Zeitung",
-"when": "Sun 17:08",
+"id": "fc6b89d666ff528a",
+"title": "Christian Eichner wird neuer Trainer",
+"url": "https://bajour.ch/a/christian-eichner-wird-neuer-fcb-trainer",
+"source": "Bajour",
+"when": "10:56",
 "also": [],
 "lang": "de",
-"image": "https://cdn.unitycms.io/images/0sBWso_2K9BBJC_0Gxt0MB.jpg",
-"excerpt": "Das säkulare Basel ist bis Neujahr der Wallfahrtsort der evangelikalen Schweizer Jugend, die in den Messehallen Gemeinschaft, Gott und Partys feiert."
+"image": null,
+"excerpt": "Der Deutsche folgt auf Slaviša Jokanović – Eichner ist damit der vierte Cheftrainer im Jahr 2026."
+},
+{
+"id": "07de660b95d68615",
+"title": "LIVE-TICKER - US-Militärschlag in Havanna: Trump bezeichnet Angriffe als «vollen Erfolg» +++ Argentinien stellt sich hinter USA",
+"url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
+"source": "NZZ",
+"when": "20:12",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/28/f7ade638-39b9-4bb1-8099-d6c1cdee6fef.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3744,3744,x1811,y0",
+"excerpt": "Das amerikanische Militär hat am Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Die neuesten Entwicklungen im Liveticker."
+},
+{
+"id": "61c3b8d0dc9ff432",
+"title": "«Alle Optionen liegen auf dem Tisch», sagt Trump nach dem Militärschlag gegen Kuba",
+"url": "https://www.nzz.ch/international/nach-militaerschlag-gegen-kuba-wir-sind-noch-nicht-fertig-sagt-trump-ld.10102971",
+"source": "NZZ",
+"when": "19:55",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/28/4d746af6-e7fa-4f38-b4c4-4423ebc66ad3.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3282,3282,x0,y0",
+"excerpt": ""
 }
 ]
 }
 ],
-"lead": "eaa4594690866229"
+"lead": "ceef0c3dd940a1eb"
 },
 {
 "id": "sport",
@@ -5825,118 +5826,103 @@
 "title": "Cycling",
 "items": [
 {
-"id": "d1d5ca7d4c1abbff",
-"title": "Ernesto Colnago dies at 94",
-"url": "https://www.cyclingnews.com/pro-cycling/ernesto-colnago-dies-at-94/",
+"id": "cdce80bfc430105b",
+"title": "Remco Evenepoel scouts Paris-Roubaix cobbles - is another surprise debut coming?",
+"url": "https://www.cyclingnews.com/pro-cycling/racing/remco-evenepoel-scouts-paris-roubaix-cobbles-is-another-surprise-debut-coming/",
 "source": "Cyclingnews",
-"when": "Sun 13:44",
-"also": [
-"Cycling Weekly"
-],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/JWmcLmEoizTLkheW9wDVzF-1920-80.jpg",
-"excerpt": "Cycling world pays tribute to pioneer of frame building"
-},
-{
-"id": "cdfd78f4302bf561",
-"title": "‘I still have a little work to do’ - Aubin Sparfel makes his mark with career-best fourth at Namur World Cup",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
-"source": "Cyclingnews",
-"when": "Sun 19:02",
+"when": "18:13",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/wHpTkBCcf9DayuWKGv4WXP-1920-80.jpg",
-"excerpt": "U23 European champion raced at the front with Wout van Aert and other big names on the Citadel course"
+"image": "https://cdn.mos.cms.futurecdn.net/wtcsn7PJtxVdu4xQvMjsbb-1920-80.png",
+"excerpt": "Belgian posts details of ride on Strava while Sporza capture video"
 },
 {
-"id": "ba8d50a37d029f54",
-"title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
-"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
+"id": "5d66cde882b8aff2",
+"title": "Tadej Pogačar's team to scout 2032 Worlds venue in India's Bajaj Pune Grand Tour in January",
+"url": "https://www.cyclingnews.com/pro-cycling/racing/tadej-pogacars-team-to-scout-2032-worlds-venue-in-indias-bajaj-pune-grand-tour-in-january/",
 "source": "Cyclingnews",
-"when": "Sun 17:54",
+"when": "16:52",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/p2fnRdGZysa5pAJECNSMjg-1920-80.jpg",
-"excerpt": "Visma-Lease a Bike rider will race again in Diegem and Baal next weekend"
+"image": "https://cdn.mos.cms.futurecdn.net/iYVxnqNZfnyWtKzcQpF6PG-1920-80.jpg",
+"excerpt": "UAE Team Emirates-XRG make surprise debut in 2.1 stage race"
 },
 {
-"id": "634bf6f40e778f77",
-"title": "Kerstperiode gallery, part 2: Mud, sand, and conquering heroes",
-"url": "https://escapecollective.com/kerstperiode-gallery-part-2-mud-sand-and-conquering-heroes/",
-"source": "Escape Collective",
-"when": "Sun 22:31",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/corvos-namur-2026-wva-wins-feature.jpg",
-"excerpt": "There's been only one repeat winner in the first full week of the Christmas period, with eight separate riders throwing their hands in the air."
-},
-{
-"id": "d3788a3e775e8f82",
-"title": "Disaster Almost Strikes for Wout Van Aert",
-"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/disaster-almost-strikes-for-wout-van-aert/",
+"id": "a63f4b9f390510e2",
+"title": "Why Are (Some) Pros Doing 30/30s in December?",
+"url": "https://velo.outsideonline.com/road/road-training/december-30-30-pro-workout/",
 "source": "Velo",
-"when": "Sun 20:30",
+"when": "22:05",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2311894481.jpg?width=1200",
-"excerpt": "Echoes of January fracture for Van Aert with fresh fall in Namur cross. Read the full article at Disaster Almost Strikes for Wout Van Aert on Velo ."
-},
-{
-"id": "c1ba0596b3d7053c",
-"title": "Namur Masterclass Lands First Cross Win in 2 Years for Van Aert",
-"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/namur-masterclass-van-aert/",
-"source": "Velo",
-"when": "Sun 17:38",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2311895094.jpg?width=1200",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2283730794-scaled-e1798490647920.jpg?width=1200",
 "excerpt": ""
 },
 {
-"id": "6b3c984780375cd4",
-"title": "Brand and Van Aert triumph at World Cup Namur's famed Citadel",
-"url": "https://escapecollective.com/brand-and-van-aert-triumph-at-world-cup-namurs-famed-citadel/",
+"id": "382d5e615df45745",
+"title": "Nine annoying things I wish cycling tech would leave in 2026",
+"url": "https://www.cyclingnews.com/cycling-tech-components/nine-annoying-things-i-wish-cycling-tech-would-leave-in-2026/",
+"source": "Cyclingnews",
+"when": "10:00",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/JqCgUCLnnUk7oYA9prrCXS-1920-80.webp",
+"excerpt": "Just because it's new, doesn't mean it's better"
+},
+{
+"id": "940c5e5086683d93",
+"title": "Ezra Caudell Signs Extension with Modern Adventure Following Horror Crash",
+"url": "https://velo.outsideonline.com/news/ezra-caudell-signs-three-year-contract-extension-modern-adventure-crash/",
+"source": "Velo",
+"when": "20:52",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/GettyImages-2266984510-2.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "f510507ef1929f38",
+"title": "Guercilena hints at easier Strade Bianche coming soon",
+"url": "https://escapecollective.com/guercilena-hints-at-easier-strade-bianche-coming-soon/",
 "source": "Escape Collective",
-"when": "Sun 17:27",
+"when": "20:25",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "5efe4db1f30e246e",
-"title": "Colnago Founder and Framebuilding Pioneer Ernesto Colnago Has Died",
-"url": "https://velo.outsideonline.com/news/ernesto-colnago-framebuilding-pioneer-dies-at-94/",
-"source": "Velo",
-"when": "Sun 04:38",
-"also": [
-"Escape Collective"
-],
+"id": "b0e1447f5c35bb0b",
+"title": "Ezra Caudell signs three-year extension after Philadelphia crash",
+"url": "https://escapecollective.com/ezra-caudell-signs-three-year-extension-after-philadelphia-crash/",
+"source": "Escape Collective",
+"when": "20:14",
+"also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/colnago.jpeg?width=1200",
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "b7f9db8bb85f44bc",
-"title": "The pre-season can be fun. But which type of fun?",
-"url": "https://escapecollective.com/the-pre-season-can-be-fun-but-which-type-of-fun/",
-"source": "Escape Collective",
-"when": "Sun 11:27",
+"id": "44bb9017330e5f24",
+"title": "Velo 2026 Road Bike of the Year Winner: The Orbea Orca Aero",
+"url": "https://velo.outsideonline.com/road/road-gear/road-bike-of-the-year-winner-2026-orbea-orca-aero/",
+"source": "Velo",
+"when": "18:21",
 "also": [],
 "lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/data-src-image-b6167680-1c71-4af4-a27e-782359aa3264-2.jpeg",
-"excerpt": "Fun, like suffering, comes in many forms, and sometimes they're one in the same. Tom Portsmouth checks in from the pre-season in Cyprus."
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/0rbea-orca-aero-bike-of-the-year-2026.jpg?width=1200",
+"excerpt": ""
 },
 {
-"id": "1192d79d36eb0ac3",
-"title": "I once did a four-hour turbo session on Christmas Day while my entire family waited for me",
-"url": "https://www.cyclingweekly.com/news/i-once-did-a-four-hour-turbo-session-on-christmas-day-while-my-entire-family-waited-for-me",
-"source": "Cycling Weekly",
-"when": "Sun 10:00",
+"id": "2eac108026a1061c",
+"title": "Evenepoel recons cobbles, but won't race 2027 Paris-Roubaix",
+"url": "https://escapecollective.com/evenepoel-recons-cobbles-but-wont-race-2027-paris-roubaix/",
+"source": "Escape Collective",
+"when": "17:45",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/6vXMxHy6mmZzdLbdCK7EUY-1920-80.jpg",
-"excerpt": "As cyclists age, riding-related gifts can get very complicated, very quickly"
+"image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
+"excerpt": ""
 }
 ]
 },
@@ -5945,26 +5931,37 @@
 "title": "Teams",
 "items": [
 {
-"id": "9da99333bcb4b89a",
-"title": "Fem år av MFF-värvningar – 17 spelare får underkänt",
-"url": "https://www.sydsvenskan.se/sport/fem-ar-av-mff-varvningar-17-spelare-far-underkant/",
-"source": "Sydsvenskan",
-"when": "06:13",
-"also": [],
-"lang": "sv",
-"image": "https://static.bonniernews.se/ba/d23c4c42-bd84-406c-9e50-c634fa9b0f8c.png?crop=3200%2C1800%2Cx0%2Cy0&width=1200&format=pjpg&auto=avif",
-"excerpt": "Men en spelare får högsta betyg i Sydsvenskans genomgång 💬…"
-},
-{
-"id": "2961cbb32f2d906c",
-"title": "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16",
-"url": "https://www.patriots.com/news/game-observations-seven-takeaways-from-the-patriots-loss-to-the-jets-in-week-16",
+"id": "6832aed2c99d6014",
+"title": "Transcript: Head Coach Mike Vrabel Press Conference 12/28",
+"url": "https://www.patriots.com/news/transcript-head-coach-mike-vrabel-press-conference-12-28",
 "source": "Patriots.com",
-"when": "00:03",
+"when": "19:35",
 "also": [],
 "lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/yv8ifyaykimu7n2xxwis.png",
-"excerpt": "The Patriots fell in a disappointing 34-0 loss to the Jets at MetLife Stadium on Sunday."
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ikc245izdksjevydahiz.png",
+"excerpt": "Read the full transcript from Head Coach Mike Vrabel's press conference on Monday, December 28, 2026."
+},
+{
+"id": "64429dd32b9d09b7",
+"title": "Landrew Earns Fourth FOTW Nod, Hines on Honor Roll",
+"url": "https://uconnhuskies.com/news/2026/12/28/mens-basketball-landrew-earns-fourth-fotw-nod-hines-on-honor-roll",
+"source": "UConn Huskies",
+"when": "17:37",
+"also": [],
+"lang": "en",
+"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/20261223MBBvGU027.jpg",
+"excerpt": ""
+},
+{
+"id": "a535099de74d029a",
+"title": "KRÖNIKA: Därför lär MFF:s fem kommande år bli bättre",
+"url": "https://www.sydsvenskan.se/sport/darfor-lar-mff-s-fem-kommande-ar-bli-battre/",
+"source": "Sydsvenskan",
+"when": "17:30",
+"also": [],
+"lang": "sv",
+"image": "https://static.bonniernews.se/ba/8166e39c-fa9b-4f49-a535-4939a6fbd038.jpeg?crop=3200%2C1800%2Cx0%2Cy0&width=1200&format=pjpg&auto=avif",
+"excerpt": "Det nybildade scoutingrådet är en tydlig signal om att…"
 },
 {
 "id": "93d8d0b2e5ec6019",
@@ -5990,18 +5987,65 @@
 "items": []
 }
 ],
-"lead": "d1d5ca7d4c1abbff"
+"lead": "cdce80bfc430105b"
 },
 {
 "id": "chess",
 "title": "Chess",
-"count": 5,
+"count": 8,
 "thin": false,
 "groups": [
 {
 "id": "chess",
 "title": null,
 "items": [
+{
+"id": "9c07fdadce3d2568",
+"title": "ChessBase in Istanbul (1+2): Cats, temples, chess players",
+"url": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-2",
+"source": "ChessBase",
+"when": "22:35",
+"also": [],
+"lang": "en",
+"image": "https://en.chessbase.com/thumb/133944_l200",
+"excerpt": ""
+},
+{
+"id": "189a380b4deb46db",
+"title": "FIDE World Rapid Championship 2026 Day 3: Pranav V and Lei Tingjie, new FIDE World Rapid champions",
+"url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+"source": "FIDE",
+"when": "21:29",
+"also": [
+"ChessBase",
+"Chess.com"
+],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WRB-2026-D03-Pranav.jpg",
+"excerpt": ""
+},
+{
+"id": "ac8d7333da1c4495",
+"title": "Astana to host the 2030 FIDE Chess Olympiad",
+"url": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/",
+"source": "FIDE",
+"when": "09:20",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/Astana-Olympiad-2030.jpg",
+"excerpt": ""
+},
+{
+"id": "1be0e9638e31f7f7",
+"title": "WSTC Grand Final: Kurchatov and Wisdom to play for the world title",
+"url": "https://www.fide.com/wstc-grand-final-kurchatov-and-wisdom-to-play-for-the-world-title/",
+"source": "FIDE",
+"when": "20:29",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/WTSC-GF-D03-FRONT.jpg",
+"excerpt": ""
+},
 {
 "id": "4c8d250226f8109e",
 "title": "ChessBase in Istanbul - My best move!",
@@ -6014,67 +6058,64 @@
 "excerpt": ""
 },
 {
-"id": "002628a4eb6d5f23",
-"title": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
-"url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
-"source": "FIDE",
-"when": "Sun 20:34",
-"also": [
-"ChessBase",
-"Chess.com"
-],
-"lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Ahmad.jpg",
-"excerpt": ""
-},
-{
-"id": "c43e020cc1733eee",
-"title": "Women's World Rapid: A perfect birthday for Kateryna Lagno",
-"url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
+"id": "a9e435f343214d7c",
+"title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
+"url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
 "source": "ChessBase",
-"when": "07:00",
+"when": "09:40",
 "also": [],
 "lang": "en",
-"image": "https://en.chessbase.com/thumb/133927_l200",
+"image": "https://en.chessbase.com/thumb/133915_l200",
 "excerpt": ""
 },
 {
-"id": "ac8b9aeccf9b2c9f",
-"title": "Sparkassen Chess Trophy with 440 participants",
-"url": "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
-"source": "ChessBase",
-"when": "Sun 19:10",
+"id": "535edcd489fec3c7",
+"title": "Pranav V, Lei Tingjie Win Maiden World Rapid Titles",
+"url": "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships",
+"source": "Chess.com",
+"when": "18:11",
 "also": [],
 "lang": "en",
-"image": "https://en.chessbase.com/thumb/133904_l200",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2326585.524877f1.5000x5000o.38ed0225b3b4.png",
 "excerpt": ""
 },
 {
-"id": "93156ae597310640",
-"title": "WSTC Grand Final: Eight teams qualify for the quarterfinals",
-"url": "https://www.fide.com/wstc-grand-final-eight-teams-qualify-for-the-quarterfinals/",
-"source": "FIDE",
-"when": "Sun 19:00",
+"id": "70231470a212ce08",
+"title": "Carlsen Joins 6-Way Lead In Open; Lagno Leads Women On Birthday",
+"url": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2",
+"source": "Chess.com",
+"when": "Sun 17:52",
 "also": [],
 "lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/WSTC-GF-D03.jpg",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2325683.419b8ead.5000x5000o.89a58ab91210.png",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "4c8d250226f8109e"
+"lead": "9c07fdadce3d2568"
 },
 {
 "id": "ai",
 "title": "AI",
-"count": 7,
+"count": 5,
 "thin": false,
 "groups": [
 {
 "id": "ai",
 "title": null,
 "items": [
+{
+"id": "6c082885d66744d7",
+"title": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+"url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+"source": "McKinsey",
+"when": "01:00",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": "In 2027, the way we shop will begin to look fundamentally different from how we shop today."
+},
 {
 "id": "30aea5a07d19f426",
 "title": "Endings and Beginnings",
@@ -6098,28 +6139,6 @@
 "excerpt": ""
 },
 {
-"id": "883bcf3a1cb553d7",
-"title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-"url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-"source": "MIT Technology Review",
-"when": "Wed 18:00",
-"also": [],
-"lang": "en",
-"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-"excerpt": ""
-},
-{
-"id": "ce2897ef0f748912",
-"title": "Mind the gap between rocket ships and reality",
-"url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
-"source": "Databricks",
-"when": "Wed 17:00",
-"also": [],
-"lang": "en",
-"image": "https://www.databricks.com/sites/default/files/blog_images/mind-the-gap-between-rocket-ships-and-blog-img-1.png",
-"excerpt": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens..."
-},
-{
 "id": "4e6edeb77bf9b636",
 "title": "Publishing Git repos with a static site generator",
 "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
@@ -6140,36 +6159,37 @@
 "lang": "en",
 "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
 "excerpt": ""
-},
-{
-"id": "838429bb098da477",
-"title": "See the data behind our investigation of deaths at the border",
-"url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-"source": "MIT Technology Review",
-"when": "Wed 18:00",
-"also": [],
-"lang": "en",
-"image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-"excerpt": ""
 }
 ]
 }
 ],
-"lead": "883bcf3a1cb553d7"
+"lead": "6c082885d66744d7"
 },
 {
 "id": "rd",
 "title": "R&D",
-"count": 0,
+"count": 1,
 "thin": true,
 "groups": [
 {
 "id": "rd",
 "title": null,
-"items": []
+"items": [
+{
+"id": "9d222809a8d7107a",
+"title": "Former HHS spokesperson calls Trump administration 'a joke'",
+"url": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+"source": "Endpoints News",
+"when": "19:00",
+"also": [],
+"lang": "en",
+"image": "https://endpoints.news/wp-content/uploads/2026/12/Stefanie-Spear-HHS-AP-social.jpg",
+"excerpt": ""
+}
+]
 }
 ],
-"lead": null
+"lead": "9d222809a8d7107a"
 }
 ],
 "weather": {
@@ -6183,13 +6203,13 @@
 "hi": 10,
 "lo": 7,
 "rain_mm": 0,
-"rain_pct": 75,
-"wind": 16,
+"rain_pct": 83,
+"wind": 15,
 "uv": 0,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 83,
-"bar_w": 17
+"bar_l": 75,
+"bar_w": 19
 },
 "slots": [
 {
@@ -6197,21 +6217,21 @@
 "temp": 8,
 "icon": "☁️",
 "label": "Overcast",
-"rain_pct": 30
+"rain_pct": 0
 },
 {
 "name": "Afternoon",
 "temp": 10,
 "icon": "☁️",
 "label": "Overcast",
-"rain_pct": 58
+"rain_pct": 63
 },
 {
 "name": "Evening",
 "temp": 9,
 "icon": "☁️",
 "label": "Overcast",
-"rain_pct": 38
+"rain_pct": 43
 }
 ],
 "days": [
@@ -6224,30 +6244,30 @@
 "hi": 10,
 "lo": 7,
 "rain_mm": 0,
-"rain_pct": 75,
-"wind": 16,
+"rain_pct": 83,
+"wind": 15,
 "uv": 0,
 "sunrise": "08:16",
 "sunset": "16:45",
-"bar_l": 83,
-"bar_w": 17
+"bar_l": 75,
+"bar_w": 19
 },
 {
 "date": "2026-12-29",
 "dow": "Tue",
 "dm": "29.12.",
-"label": "Overcast",
-"icon": "☁️",
+"label": "Light rain",
+"icon": "🌦️",
 "hi": 10,
-"lo": 3,
+"lo": 5,
 "rain_mm": 0,
-"rain_pct": 10,
+"rain_pct": 13,
 "wind": 13,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:45",
-"bar_l": 61,
-"bar_w": 39
+"bar_l": 62,
+"bar_w": 31
 },
 {
 "date": "2026-12-30",
@@ -6256,15 +6276,15 @@
 "label": "Light rain",
 "icon": "🌦️",
 "hi": 8,
-"lo": 0,
-"rain_mm": 2.7,
-"rain_pct": 65,
-"wind": 5,
+"lo": 3,
+"rain_mm": 0.1,
+"rain_pct": 55,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:46",
-"bar_l": 44,
-"bar_w": 44
+"bar_l": 50,
+"bar_w": 31
 },
 {
 "date": "2026-12-31",
@@ -6272,33 +6292,33 @@
 "dm": "31.12.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
+"hi": 9,
 "lo": 4,
-"rain_mm": 10.1,
+"rain_mm": 4.5,
 "rain_pct": 100,
-"wind": 17,
-"uv": 2,
+"wind": 22,
+"uv": 1,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 67,
-"bar_w": 33
+"bar_l": 56,
+"bar_w": 31
 },
 {
 "date": "2027-01-01",
 "dow": "Fri",
 "dm": "01.01.",
-"label": "Light showers",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 6,
-"lo": 1,
-"rain_mm": 2.6,
-"rain_pct": 77,
-"wind": 23,
+"hi": 10,
+"lo": 4,
+"rain_mm": 7.8,
+"rain_pct": 79,
+"wind": 33,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
-"bar_l": 50,
-"bar_w": 28
+"bar_l": 56,
+"bar_w": 38
 },
 {
 "date": "2027-01-02",
@@ -6306,16 +6326,16 @@
 "dm": "02.01.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
-"lo": 2,
-"rain_mm": 14.1,
-"rain_pct": 93,
-"wind": 27,
-"uv": 1,
+"hi": 11,
+"lo": 9,
+"rain_mm": 52.5,
+"rain_pct": 90,
+"wind": 20,
+"uv": 0,
 "sunrise": "08:17",
 "sunset": "16:49",
-"bar_l": 56,
-"bar_w": 44
+"bar_l": 88,
+"bar_w": 12
 },
 {
 "date": "2027-01-03",
@@ -6323,71 +6343,71 @@
 "dm": "03.01.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
+"hi": 11,
 "lo": 1,
-"rain_mm": 6.3,
-"rain_pct": 76,
-"wind": 18,
+"rain_mm": 11.0,
+"rain_pct": 86,
+"wind": 23,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:50",
-"bar_l": 50,
-"bar_w": 44
+"bar_l": 38,
+"bar_w": 62
 },
 {
 "date": "2027-01-04",
 "dow": "Mon",
 "dm": "04.01.",
-"label": "Overcast",
-"icon": "☁️",
-"hi": 1,
-"lo": -8,
-"rain_mm": 0,
-"rain_pct": 41,
-"wind": 11,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 2,
+"lo": -3,
+"rain_mm": 0.3,
+"rain_pct": 60,
+"wind": 10,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:51",
-"bar_l": 0,
-"bar_w": 50
+"bar_l": 12,
+"bar_w": 31
 },
 {
 "date": "2027-01-05",
 "dow": "Tue",
 "dm": "05.01.",
-"label": "Light drizzle",
-"icon": "🌦️",
-"hi": 5,
-"lo": -8,
-"rain_mm": 1.6,
-"rain_pct": 35,
-"wind": 15,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 3,
+"lo": -5,
+"rain_mm": 7.6,
+"rain_pct": 48,
+"wind": 12,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:52",
 "bar_l": 0,
-"bar_w": 72
+"bar_w": 50
 },
 {
 "date": "2027-01-06",
 "dow": "Wed",
 "dm": "06.01.",
-"label": "Drizzle",
-"icon": "🌦️",
-"hi": 5,
-"lo": 1,
-"rain_mm": 14.2,
-"rain_pct": 50,
-"wind": 19,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 3,
+"lo": 0,
+"rain_mm": 5.4,
+"rain_pct": 51,
+"wind": 16,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:53",
-"bar_l": 50,
-"bar_w": 22
+"bar_l": 31,
+"bar_w": 19
 }
 ],
-"lo": -8,
-"hi": 10
+"lo": -5,
+"hi": 11
 }
 }
 }
