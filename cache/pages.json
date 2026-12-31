@@ -5312,10 +5312,10 @@
 },
 "2026-12-31": {
 "date": "2026-12-31",
-"built_at": "2026-12-31T18:11:48.996244+00:00",
-"built_local": "19:11",
+"built_at": "2026-12-31T22:11:05.175147+00:00",
+"built_local": "23:11",
 "edition": "Evening",
-"feeds_ok": 51,
+"feeds_ok": 49,
 "feeds_total": 55,
 "sections": [
 {
@@ -5328,6 +5328,19 @@
 "id": "world",
 "title": null,
 "items": [
+{
+"id": "6ff8d2d3f8f00aec",
+"title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+"url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+"source": "France 24",
+"when": "22:51",
+"also": [
+"The Hindu"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+"excerpt": ""
+},
 {
 "id": "ec1e194371a9fca5",
 "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
@@ -5343,31 +5356,17 @@
 "excerpt": ""
 },
 {
-"id": "42dd9226c18d103a",
-"title": "Trump signs bill banning Chinese car sales in US for 15 years",
-"url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-"source": "France 24",
-"when": "14:48",
+"id": "8f7a5c9ed1706ff7",
+"title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "22:17",
 "also": [
-"The Hindu"
+"BBC World"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/cc5fc5c2-0520-11f2-8d6b-59ec80bf33d0/w:1024/p:16x9/d31c3285bacbf10039b81bd886fd5822c1739640.jpg",
-"excerpt": ""
-},
-{
-"id": "f119a5117dc1ad9a",
-"title": "New Year celebrations LIVE: World rings in 2027",
-"url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-"source": "The Hindu",
-"when": "18:31",
-"also": [
-"Al Jazeera",
-"DW"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/gnf45n/article71877711.ece/alternates/LANDSCAPE_1200/2026-12-31T171709Z_832577241_RC25JPAUUNJ9_RTRMADP_3_NEW-YEAR-THAILAND-FIREWORKS.JPG",
-"excerpt": ""
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80",
+"excerpt": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
 },
 {
 "id": "e2b05a7ecc858879",
@@ -5383,19 +5382,6 @@
 "excerpt": ""
 },
 {
-"id": "0f2d98f5082fed3d",
-"title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-"source": "Al Jazeera",
-"when": "17:12",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798733495.jpg?resize=1920%2C1080&quality=80",
-"excerpt": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,"
-},
-{
 "id": "c05e641bb23e28d8",
 "title": "Dozens killed after avalanche buries village in Kashmir",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
@@ -5407,20 +5393,6 @@
 "lang": "en",
 "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798723678.jpg?resize=1920%2C1080&quality=80",
 "excerpt": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley."
-},
-{
-"id": "1ac24e7c2fdbf3ae",
-"title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-"url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
-"source": "The Hindu",
-"when": "09:29",
-"also": [
-"Africanews",
-"BBC World"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/jfuloy/article71875119.ece/alternates/LANDSCAPE_1200/2026-12-30T131833Z_219396612_RC29IPAF9RMX_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
-"excerpt": ""
 },
 {
 "id": "78422f7a855da06d",
@@ -5449,6 +5421,32 @@
 "excerpt": ""
 },
 {
+"id": "61711c3f93081227",
+"title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+"url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+"source": "Al Jazeera",
+"when": "03:27",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35adaf-1798679983.jpg?resize=1920%2C1440",
+"excerpt": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law."
+},
+{
+"id": "7e898a7325835e4b",
+"title": "Ex-Panama President hit with 10 year jail term for money laundering",
+"url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece",
+"source": "The Hindu",
+"when": "03:20",
+"also": [
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/6i7pdl/article71875126.ece/alternates/LANDSCAPE_1200/Panama_Martinelli_43021.jpg-65608.jpg",
+"excerpt": ""
+},
+{
 "id": "56b1258f06e85bfd",
 "title": "Trump’s border wall runs up against the Tohono O’odham Nation in Arizona and Sonora",
 "url": "https://english.elpais.com/usa/2026-12-31/trumps-border-wall-runs-up-against-the-tohono-oodham-nation-in-arizona-and-sonora.html",
@@ -5462,7 +5460,7 @@
 ]
 }
 ],
-"lead": "ec1e194371a9fca5"
+"lead": "6ff8d2d3f8f00aec"
 },
 {
 "id": "basel",
@@ -5475,37 +5473,37 @@
 "title": null,
 "items": [
 {
-"id": "adabd92aedb33a95",
-"title": "Silvesterticker – 2027 rückt nach Westen – jetzt ist das neue Jahr schon in China",
-"url": "https://www.srf.ch/news/schweiz/silvesterticker-2027-rueckt-nach-westen-jetzt-ist-das-neue-jahr-schon-in-china",
+"id": "0e882c044937d570",
+"title": "David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
+"url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
 "source": "SRF News",
-"when": "18:02",
+"when": "21:30",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/8b1967.webp",
+"image": "https://www.srf.ch/static/cms/images//320ws/9ec498.webp",
+"excerpt": "Ein Jahr nach der Tragödie kündigt der Feuerwehrchef von Crans-Montana seinen Rücktritt an."
+},
+{
+"id": "5ccde2c0be173637",
+"title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
+"url": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
+"source": "SRF News",
+"when": "20:11",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/99e31ba.webp",
+"excerpt": "Für seine zweite Amtszeit als Bundespräsident habe sich Ignazio Cassis vom Bundesratsfoto von 2022 inspirieren lassen."
+},
+{
+"id": "2d78801ba030755f",
+"title": "Silvesterticker – Das Jahr 2027 rückt weiter nach Westen vor",
+"url": "https://www.srf.ch/news/schweiz/silvesterticker-das-jahr-2027-rueckt-weiter-nach-westen-vor",
+"source": "SRF News",
+"when": "20:05",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/dbf4e8.webp",
 "excerpt": "Das neue Jahr hat in manchen Gegenden der Welt bereits begonnen."
-},
-{
-"id": "75f7887f32812e8a",
-"title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
-"url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
-"source": "SRF News",
-"when": "17:13",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/73364f.webp",
-"excerpt": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten."
-},
-{
-"id": "da80463bf8d9fb0a",
-"title": "Das Jahr würdig verabschieden – Silvester 2026: Das läuft in den Regionen",
-"url": "https://www.srf.ch/news/gesellschaft/das-jahr-wuerdig-verabschieden-silvester-2026-das-laeuft-in-den-regionen",
-"source": "SRF News",
-"when": "16:51",
-"also": [],
-"lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/760a62.webp",
-"excerpt": "Feuerwerk am See bestaunen oder böse Geister vertreiben: Eine Auswahl an öffentlichen Silvesterveranstaltungen."
 },
 {
 "id": "68dbca319b64f6f1",
@@ -5552,31 +5550,34 @@
 "excerpt": "In Aesch ist in einer Autowerkstatt ein Brand ausgebrochen."
 },
 {
+"id": "23cc823ccdf4f1ee",
+"title": "Basel-Stadt wird wegen Vogelgrippe zum Kontrollgebiet",
+"url": "https://bajour.ch/a/basel-stadt-wird-wegen-vogelgrippe-zum-kontrollgebiet",
+"source": "Bajour",
+"when": "Wed 11:58",
+"also": [
+"Basler Zeitung",
+"Kanton Basel-Stadt"
+],
+"lang": "de",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "47048b85b31eacdb",
+"title": "LIVE-TICKER - Krieg in der Ukraine: Kiew meldet Tausende Verstösse gegen die Waffenruhe",
+"url": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
+"source": "NZZ",
+"when": "20:19",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/30/aafb67bc-5c9c-41c0-a52f-1e31e8457d78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4722,4722,x1037,y0",
+"excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick."
+},
+{
 "id": "a52c1cd5f65313ca",
 "title": "Bedrohungsmanagement: Bewährte Prozesse und rechtskonforme Umsetzung",
 "url": "https://www.bs.ch/medienmitteilungen/2026-bedrohungsmanagement-bewaehrte-prozesse-und-rechtskonforme-umsetzung",
-"source": "Kanton Basel-Stadt",
-"when": "19:11",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "b439b6ac23e75558",
-"title": "Unbekannter beobachtet Verkehrsunfall",
-"url": "https://www.bs.ch/medienmitteilungen/jsd/2026-unbekannter-beobachtet-verkehrsunfall",
-"source": "Kanton Basel-Stadt",
-"when": "19:11",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "e6847efb5490218b",
-"title": "Unterstützung durch den Swisslos-Sportfonds",
-"url": "https://www.bs.ch/medienmitteilungen/ed/2026-unterstuetzung-durch-den-swisslos-sportfonds-0",
 "source": "Kanton Basel-Stadt",
 "when": "19:11",
 "also": [],
@@ -5587,7 +5588,7 @@
 ]
 }
 ],
-"lead": "adabd92aedb33a95"
+"lead": "0e882c044937d570"
 },
 {
 "id": "sport",
@@ -5599,6 +5600,17 @@
 "id": "cycling",
 "title": "Cycling",
 "items": [
+{
+"id": "537652533d69c98a",
+"title": "Omloop Het Nieuwsblad Women past winners",
+"url": "https://www.cyclingnews.com/races/omloop-nieuwsblad-women-2027/race-history/",
+"source": "Cyclingnews",
+"when": "19:21",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/eidG2XJWZdBNwz6KWi9awU-1920-80.jpg",
+"excerpt": "Champions 2006-2026"
+},
 {
 "id": "22317f098d865562",
 "title": "Paralympian Dame Sarah Storey awarded highest British honour in New Year's Honours",
@@ -5620,6 +5632,17 @@
 "lang": "en",
 "image": "https://cdn.mos.cms.futurecdn.net/5sGezaXKa6S84K7hpKbNkm-1920-80.jpg",
 "excerpt": "Dutchman will be in action at the X2O Trophy round in Baal on January 1"
+},
+{
+"id": "362161a9d02db198",
+"title": "How the Tour de France keeps its white shirts so very white",
+"url": "https://escapecollective.com/how-the-tour-de-france-keeps-its-white-shirts-so-very-white/",
+"source": "Escape Collective",
+"when": "21:17",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/CORVOS_00038151-259.jpg",
+"excerpt": "I sent my t-shirt through the Tour de France's travelling laundromat, hoping for a miracle."
 },
 {
 "id": "ac80872b7138b8cf",
@@ -5655,28 +5678,6 @@
 "excerpt": ""
 },
 {
-"id": "61aba886b3c47de4",
-"title": "Escape by the numbers 2026",
-"url": "https://escapecollective.com/escape-by-the-numbers-2026/",
-"source": "Escape Collective",
-"when": "13:37",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/stephen-tauro-jlq5KHB1CTA-unsplash.jpg",
-"excerpt": "Some ups, some downs, and the continued battle of the Jeff/Geoffs."
-},
-{
-"id": "9e7c3878e86ae42f",
-"title": "Wout van Aert takes second straight win in treacherous Superprestige Diegem",
-"url": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-men/results/",
-"source": "Cyclingnews",
-"when": "Wed 21:04",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/SmfWFEhWjvS8zFqM2do8ca-1920-80.jpg",
-"excerpt": "Wyseure cements series victory with podium ahead of Kuypers"
-},
-{
 "id": "62caff055ad500fc",
 "title": "Wout van Aert Is Putting Serious Momentum into His CX World Title Bid",
 "url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/van-aert-is-putting-serious-momentum-into-his-cx-world-title-bid/",
@@ -5697,6 +5698,28 @@
 "lang": "en",
 "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/jim-awards-2400-x-1350-px-2-e1798701327123.jpg?width=1200",
 "excerpt": ""
+},
+{
+"id": "8c511655d2651128",
+"title": "'A brilliant example of a good idea well executed' –Matt Ischt-Barnard's Gear of the Year 2026",
+"url": "https://www.cyclingweekly.com/products/a-brilliant-example-of-a-good-idea-well-executed-matt-ischt-barnards-gear-of-the-year-2026",
+"source": "Cycling Weekly",
+"when": "11:00",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/cbXMEMyx7BrsmEsfhAX7qY-1920-80.jpg",
+"excerpt": ""
+},
+{
+"id": "8156a33d886ba25f",
+"title": "Record Collection – a look back at the FKTs and world record set by cyclists this year",
+"url": "https://www.cyclingweekly.com/news/record-collection-a-look-back-at-the-fkts-and-world-record-set-by-cyclists-this-year",
+"source": "Cycling Weekly",
+"when": "08:30",
+"also": [],
+"lang": "en",
+"image": "https://cdn.mos.cms.futurecdn.net/tEWwWnMwcfmmwKxQQEKLVi-1920-80.jpg",
+"excerpt": ""
 }
 ]
 },
@@ -5704,6 +5727,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "403087cd1fa003da",
+"title": "3 to Watch: Patriots-Broncos Battle on Sunday Night Football",
+"url": "https://www.patriots.com/news/3-to-watch-patriots-broncos-battle-on-sunday-night-football",
+"source": "Patriots.com",
+"when": "20:39",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/kehubamtusglywijsj6k.jpg",
+"excerpt": ""
+},
 {
 "id": "98916c26ca262c39",
 "title": "The Red Sox's all-time single-season team",
@@ -5716,17 +5750,6 @@
 "excerpt": ""
 },
 {
-"id": "3c9f8ccd3f3a1998",
-"title": "Patriots Gameplan: bouncing back from Jets loss and keys to victory for Sunday Night Football vs. Broncos",
-"url": "https://www.patriots.com/news/patriots-gameplan-bouncing-back-from-jets-loss-and-keys-to-victory-for-sunday-night-football-vs-broncos",
-"source": "Patriots.com",
-"when": "12:00",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/mkhznw4mwoj8rf6chsns.png",
-"excerpt": "What areas do the Patriots need to improve to clinch a playoff spot in the final two weeks of the season?"
-},
-{
 "id": "a4e4d997790deb07",
 "title": "Missa inte! De tio mest lästa sportreportagen 2026",
 "url": "https://www.sydsvenskan.se/sport/missa-inte-de-tio-mest-lasta-sportreportagen-2026/",
@@ -5736,28 +5759,6 @@
 "lang": "sv",
 "image": "https://static.bonniernews.se/ba/51470fbb-eb5e-487c-a9a7-f7610a3bfd44.jpeg?crop=2560%2C1440%2Cx0%2Cy0&width=1200&format=pjpg&auto=avif",
 "excerpt": "MFF-aren om pappans fängelsedom • Ny kost förändrade livet…"
-},
-{
-"id": "38b72a9cc871b84a",
-"title": "Brasilien till Strawberry Arena i mars",
-"url": "https://www.svenskfotboll.se/nyheter/landslag/2026/12/brasilien-till-strawberry-arena-i-mars/",
-"source": "SvFF",
-"when": "Tue 19:17",
-"also": [],
-"lang": "sv",
-"image": "https://www.svenskfotboll.se/cdn-cgi/image/f=auto/4b0e09/globalassets/svff/bilderblock/brasilienmote.jpg",
-"excerpt": ""
-},
-{
-"id": "c23f6d094473e8ec",
-"title": "No. 21 UConn Heads To Butler On New Year's Eve",
-"url": "https://uconnhuskies.com/news/2026/12/29/mens-basketball-no-21-uconn-heads-to-butler-on-new-years-eve",
-"source": "UConn Huskies",
-"when": "Tue 19:13",
-"also": [],
-"lang": "en",
-"image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Bray_Jah_Hype.jpg",
-"excerpt": ""
 }
 ]
 },
@@ -5772,12 +5773,12 @@
 "items": []
 }
 ],
-"lead": "22317f098d865562"
+"lead": "537652533d69c98a"
 },
 {
 "id": "chess",
 "title": "Chess",
-"count": 6,
+"count": 8,
 "thin": false,
 "groups": [
 {
@@ -5803,9 +5804,22 @@
 "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
 "source": "ChessBase",
 "when": "17:00",
-"also": [],
+"also": [
+"Chess.com"
+],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133992_l200",
+"excerpt": ""
+},
+{
+"id": "43f51a7821af2537",
+"title": "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List",
+"url": "https://www.chess.com/news/view/january-2027-fide-rating-list",
+"source": "Chess.com",
+"when": "23:08",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2330567.5bde122e.5000x5000o.18115717d8b2.png",
 "excerpt": ""
 },
 {
@@ -5814,9 +5828,7 @@
 "url": "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
 "source": "ChessBase",
 "when": "Wed 22:40",
-"also": [
-"FIDE"
-],
+"also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133987_l200",
 "excerpt": ""
@@ -5841,6 +5853,17 @@
 "also": [],
 "lang": "en",
 "image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
+"excerpt": ""
+},
+{
+"id": "a6a5db63d136a583",
+"title": "Firouzja Final Titled Tuesday Victor Of 2026",
+"url": "https://www.chess.com/news/view/firouzja-wins-titled-tuesday-december-29-2026",
+"source": "Chess.com",
+"when": "Wed 00:09",
+"also": [],
+"lang": "en",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2327683.9e43e4a4.5000x5000o.cacf21c2a817.png",
 "excerpt": ""
 },
 {
@@ -5984,14 +6007,14 @@
 "excerpt": ""
 },
 {
-"id": "24d02cfdf39f1db8",
-"title": "Moderna wins appeal in patent case against Roivant, Arbutus",
-"url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+"id": "8661821f7a1ba840",
+"title": "Oura refreshes registration filing months after postponing IPO",
+"url": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
 "source": "Endpoints News",
-"when": "Tue 20:25",
+"when": "Wed 21:11",
 "also": [],
 "lang": "en",
-"image": "https://endpoints.news/wp-content/uploads/2025/08/Moderna-shutterstock-social21.jpg",
+"image": "https://endpoints.news/wp-content/uploads/2026/12/Oura-ring-social-tile.jpeg",
 "excerpt": ""
 }
 ]
@@ -6009,15 +6032,15 @@
 "label": "Light showers",
 "icon": "🌦️",
 "hi": 9,
-"lo": 4,
-"rain_mm": 4.4,
+"lo": 3,
+"rain_mm": 3.9,
 "rain_pct": 100,
 "wind": 21,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 43,
-"bar_w": 36
+"bar_l": 31,
+"bar_w": 38
 },
 "slots": [
 {
@@ -6050,15 +6073,15 @@
 "label": "Light showers",
 "icon": "🌦️",
 "hi": 9,
-"lo": 4,
-"rain_mm": 4.4,
+"lo": 3,
+"rain_mm": 3.9,
 "rain_pct": 100,
 "wind": 21,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:47",
-"bar_l": 43,
-"bar_w": 36
+"bar_l": 31,
+"bar_w": 38
 },
 {
 "date": "2027-01-01",
@@ -6066,16 +6089,16 @@
 "dm": "01.01.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 8,
-"lo": 3,
-"rain_mm": 2.8,
+"hi": 9,
+"lo": 4,
+"rain_mm": 2.0,
 "rain_pct": 100,
-"wind": 44,
+"wind": 46,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
-"bar_l": 36,
-"bar_w": 36
+"bar_l": 38,
+"bar_w": 31
 },
 {
 "date": "2027-01-02",
@@ -6083,16 +6106,16 @@
 "dm": "02.01.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 5,
+"hi": 6,
 "lo": 1,
 "rain_mm": 0,
-"rain_pct": 38,
+"rain_pct": 36,
 "wind": 27,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:49",
-"bar_l": 21,
-"bar_w": 29
+"bar_l": 19,
+"bar_w": 31
 },
 {
 "date": "2027-01-03",
@@ -6103,13 +6126,13 @@
 "hi": 3,
 "lo": 0,
 "rain_mm": 2.0,
-"rain_pct": 56,
+"rain_pct": 48,
 "wind": 14,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:50",
-"bar_l": 14,
-"bar_w": 21
+"bar_l": 12,
+"bar_w": 19
 },
 {
 "date": "2027-01-04",
@@ -6120,13 +6143,13 @@
 "hi": 2,
 "lo": -2,
 "rain_mm": 0,
-"rain_pct": 31,
+"rain_pct": 13,
 "wind": 6,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:51",
 "bar_l": 0,
-"bar_w": 29
+"bar_w": 25
 },
 {
 "date": "2027-01-05",
@@ -6134,16 +6157,16 @@
 "dm": "05.01.",
 "label": "Overcast",
 "icon": "☁️",
-"hi": 5,
+"hi": 2,
 "lo": -2,
-"rain_mm": 0.1,
+"rain_mm": 0,
 "rain_pct": 46,
-"wind": 7,
+"wind": 6,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:52",
 "bar_l": 0,
-"bar_w": 50
+"bar_w": 25
 },
 {
 "date": "2027-01-06",
@@ -6151,71 +6174,71 @@
 "dm": "06.01.",
 "label": "Light rain",
 "icon": "🌦️",
-"hi": 9,
-"lo": 5,
-"rain_mm": 6.3,
+"hi": 7,
+"lo": 1,
+"rain_mm": 4.5,
 "rain_pct": 48,
-"wind": 9,
+"wind": 4,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:53",
-"bar_l": 50,
-"bar_w": 29
+"bar_l": 19,
+"bar_w": 38
 },
 {
 "date": "2027-01-07",
 "dow": "Thu",
 "dm": "07.01.",
-"label": "Light rain",
+"label": "Light showers",
 "icon": "🌦️",
-"hi": 10,
-"lo": 2,
-"rain_mm": 12.9,
+"hi": 14,
+"lo": 7,
+"rain_mm": 15.4,
 "rain_pct": 49,
-"wind": 16,
+"wind": 29,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:55",
-"bar_l": 29,
-"bar_w": 57
+"bar_l": 56,
+"bar_w": 44
 },
 {
 "date": "2027-01-08",
 "dow": "Fri",
 "dm": "08.01.",
-"label": "Heavy drizzle",
-"icon": "🌧️",
-"hi": 12,
-"lo": 9,
-"rain_mm": 8.2,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 7,
+"lo": 0,
+"rain_mm": 5.1,
 "rain_pct": 53,
-"wind": 19,
+"wind": 24,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:56",
-"bar_l": 79,
-"bar_w": 21
+"bar_l": 12,
+"bar_w": 44
 },
 {
 "date": "2027-01-09",
 "dow": "Sat",
 "dm": "09.01.",
-"label": "Heavy drizzle",
-"icon": "🌧️",
-"hi": 11,
-"lo": 5,
-"rain_mm": 2.4,
+"label": "Snow showers",
+"icon": "🌨️",
+"hi": 2,
+"lo": 0,
+"rain_mm": 2.2,
 "rain_pct": 43,
-"wind": 19,
+"wind": 16,
 "uv": 0,
 "sunrise": "08:15",
 "sunset": "16:57",
-"bar_l": 50,
-"bar_w": 43
+"bar_l": 12,
+"bar_w": 12
 }
 ],
 "lo": -2,
-"hi": 12
+"hi": 14
 }
 }
 }
