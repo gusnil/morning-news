@@ -5368,9 +5368,9 @@
 },
 "2027-01-01": {
 "date": "2027-01-01",
-"built_at": "2027-01-01T06:45:46.486692+00:00",
-"built_local": "07:45",
-"edition": "Morning",
+"built_at": "2027-01-01T18:31:16.682568+00:00",
+"built_local": "19:31",
+"edition": "Evening",
 "feeds_ok": 51,
 "feeds_total": 55,
 "sections": [
@@ -5385,46 +5385,86 @@
 "title": null,
 "items": [
 {
-"id": "1f65844df568efd6",
-"title": "Trump revives anti-communist Cold War law to",
-"url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
-"source": "DW",
-"when": "07:10",
+"id": "13c1981f1011f46c",
+"title": "Russia, Ukraine accuse each other of ceasefire violations",
+"url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+"source": "France 24",
+"when": "17:50",
+"also": [
+"Al Jazeera"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
+"excerpt": ""
+},
+{
+"id": "b3b625f6532e78a0",
+"title": "14 killed in Israeli strikes on Gaza",
+"url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+"source": "France 24",
+"when": "12:43",
+"also": [
+"DW"
+],
+"lang": "en",
+"image": "https://s.france24.com/media/display/47724b88-05d8-11f2-bfb6-595a5dbdf734/w:1024/p:16x9/EN-20270101-120423-120743-CS.jpg",
+"excerpt": ""
+},
+{
+"id": "e3bccfca50e985dc",
+"title": "Cape Town welcomes 2027 with fireworks as world celebrates new year",
+"url": "http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/",
+"source": "Africanews",
+"when": "12:38",
 "also": [
 "Al Jazeera",
 "The Hindu",
 "SCMP"
 ],
 "lang": "en",
-"image": "https://static.dw.com/image/80326562_6.jpg",
+"image": "https://images.euronews.com/articles/stories/10/05/45/45/640x360_cmsv2_4c9e548f-b2bc-5d21-ba3e-c60f5e1805e2-10054545.jpg?1798780460",
 "excerpt": ""
 },
 {
-"id": "ae180e0b2091521b",
-"title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-"url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+"id": "45a4386baff25102",
+"title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+"url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
 "source": "Al Jazeera",
-"when": "06:59",
+"when": "15:16",
 "also": [
-"The Hindu",
+"BBC World",
 "SCMP"
 ],
 "lang": "en",
-"image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001159349257-1798782093.jpg?resize=1920%2C1440",
-"excerpt": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks."
+"image": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b37736b0550-1798796139_bb62a8-1798808937.jpg?resize=1200%2C630&quality=80",
+"excerpt": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants."
 },
 {
-"id": "6ff8d2d3f8f00aec",
-"title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-"url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-"source": "France 24",
-"when": "Thu 22:51",
+"id": "7ca2b88014f5dc5d",
+"title": "Nigeria recalls UN envoy over Cuba remarks",
+"url": "https://www.thehindu.com/news/international/nigeria-recalls-un-envoy-over-cuba-remarks/article71880257.ece",
+"source": "The Hindu",
+"when": "14:18",
 "also": [
-"The Hindu"
+"Al Jazeera"
 ],
 "lang": "en",
-"image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+"image": "https://th-i.thgim.com/public/news/rrro85/article71880423.ece/alternates/LANDSCAPE_1200/Ambassador%20Jimoh%20Ibrahim.jpg",
 "excerpt": ""
+},
+{
+"id": "a3139077f07d73eb",
+"title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+"url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+"source": "The Hindu",
+"when": "00:28",
+"also": [
+"Al Jazeera",
+"SCMP"
+],
+"lang": "en",
+"image": "https://th-i.thgim.com/public/incoming/docsvx/article71878023.ece/alternates/LANDSCAPE_1200/Trump_UN_Ambassador__7843.jpg",
+"excerpt": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term"
 },
 {
 "id": "b1fb93651ca2e8a1",
@@ -5453,20 +5493,6 @@
 "excerpt": "Outgoing governor sought to commute the sentences of all 548 prisoners."
 },
 {
-"id": "a3139077f07d73eb",
-"title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
-"url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-"source": "The Hindu",
-"when": "00:28",
-"also": [
-"Al Jazeera",
-"SCMP"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/docsvx/article71878023.ece/alternates/LANDSCAPE_1200/Trump_UN_Ambassador__7843.jpg",
-"excerpt": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term"
-},
-{
 "id": "77963ff629316ef3",
 "title": "Trump announces 15 percent tariff on copper imports to US",
 "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
@@ -5480,46 +5506,20 @@
 "excerpt": "White House says tariff will take effect from Friday and double to 30 percent in January 2028."
 },
 {
-"id": "e2b05a7ecc858879",
-"title": "Former Liberia VP back in prison after house arrest over drug charges",
-"url": "http://www.africanews.com/2026/12/31/former-liberia-vp-back-in-prison-after-house-arrest-over-drug-charges/",
-"source": "Africanews",
-"when": "Thu 18:02",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://images.euronews.com/articles/stories/10/05/42/06/640x360_cmsv2_75665617-34a0-5b5b-8e03-fafa2c2cdb92-10054206.jpg?1798732020",
-"excerpt": ""
-},
-{
-"id": "f613191136dbdecf",
-"title": "Trump signs legislation to ban Chinese cars through at least 2042",
-"url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
-"source": "The Hindu",
-"when": "Thu 05:16",
-"also": [
-"BBC World"
-],
-"lang": "en",
-"image": "https://th-i.thgim.com/public/incoming/evbpo5/article71875289.ece/alternates/LANDSCAPE_1200/2026-12-31T003736Z_369004801_RC22HPA0XDK8_RTRMADP_3_CUBA-CRISIS-USA-INTELLIGENCE.JPG",
-"excerpt": ""
-},
-{
-"id": "56b1258f06e85bfd",
-"title": "Trump’s border wall runs up against the Tohono O’odham Nation in Arizona and Sonora",
-"url": "https://english.elpais.com/usa/2026-12-31/trumps-border-wall-runs-up-against-the-tohono-oodham-nation-in-arizona-and-sonora.html",
+"id": "06005c6ddea7872b",
+"title": "Five facts to understand what’s coming in 2027 with El Niño in Latin America",
+"url": "https://english.elpais.com/climate/2027-01-01/five-facts-to-understand-whats-coming-in-2027-with-el-nino-in-latin-america.html",
 "source": "El País English",
-"when": "Thu 16:42",
+"when": "16:06",
 "also": [],
 "lang": "en",
-"image": "https://images.english.elpais.com/resizer/v2/MJ7DG2T44BD5ZBOJABX3O6DFM4.jpg?auth=d68106835ec7a0fcfd8816571c015aee7d365305811ba4796882206f253ad745",
+"image": "https://images.english.elpais.com/resizer/v2/DUHDOKWJD5IJVD7YLBQPG7Z6DM.jpg?auth=1ca666a9ab1e954cddc62291d0cb0a01014d8f257f700b184107a6491604ae04",
 "excerpt": ""
 }
 ]
 }
 ],
-"lead": "1f65844df568efd6"
+"lead": "13c1981f1011f46c"
 },
 {
 "id": "basel",
@@ -5532,37 +5532,81 @@
 "title": null,
 "items": [
 {
-"id": "e297f775b50d89be",
-"title": "Silvesterticker – So feierte die Welt Neujahr",
-"url": "https://www.srf.ch/news/schweiz/silvesterticker-so-feierte-die-welt-neujahr",
+"id": "8732b73ddfb36e8d",
+"title": "Lutry nach der Brandnacht – «Auf ein solches Ereignis kann sich niemand vorbereiten»",
+"url": "https://www.srf.ch/news/schweiz/lutry-nach-der-brandnacht-auf-ein-solches-ereignis-kann-sich-niemand-vorbereiten",
 "source": "SRF News",
-"when": "07:19",
+"when": "19:00",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/1814a2.webp",
-"excerpt": "Nach Europa haben auch amerikanische Staaten ins neue Jahr gefeiert."
+"image": "https://www.srf.ch/static/cms/images//320ws/5c5ecb.webp",
+"excerpt": "Ein Jahr nach der Katastrophe in Crans-Montana befindet sich Lutry zwischen Trauer, Überforderung und Solidarität."
 },
 {
-"id": "72e45549c136449b",
-"title": "Neu freigegebenes Archiv – Vor 30 Jahren: Die Schweiz auf der aussenpolitischen Achterbahn",
-"url": "https://www.srf.ch/news/schweiz/neu-freigegebenes-archiv-vor-30-jahren-die-schweiz-auf-der-aussenpolitischen-achterbahn",
+"id": "e1fe04064bc23e6d",
+"title": "Erste Böenspitzen von 150 km/h – Sturmtief «Eric» naht: Skigebiete zu, Feuerwerk verschoben",
+"url": "https://www.srf.ch/news/schweiz/erste-boeenspitzen-von-150-km-h-sturmtief-eric-naht-skigebiete-zu-feuerwerk-verschoben",
 "source": "SRF News",
-"when": "07:17",
+"when": "18:23",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/764aa9.webp",
-"excerpt": "Neu freigegebene Archivdokumente von 1996 beleuchten ein sehr herausforderndes Jahr für die Schweiz."
+"image": "https://www.srf.ch/static/cms/images//320ws/186a9f.webp",
+"excerpt": "Der Wintersturm bringt einen turbulenten Jahresstart. Mehrere Kantone raten, offenes Gelände und den Wald zu meiden."
 },
 {
-"id": "30fda4dbae544109",
-"title": "Tragödie von Crans-Montana – Ein Jahr nach Brandkatastrophe: Gedenkfeier steht an",
-"url": "https://www.srf.ch/news/schweiz/tragoedie-von-crans-montana-ein-jahr-nach-brandkatastrophe-gedenkfeier-steht-an",
-"source": "SRF News",
-"when": "07:02",
+"id": "2ddc7b22e02a49f4",
+"title": "Das Basler Veranstaltungsjahr: Auf diese Grossevents in Basel und Umgebung freuen wir uns",
+"url": "https://www.bazonline.ch/basel-veranstaltungen-2027-die-groessten-events-im-ueberblick-810313229747",
+"source": "Basler Zeitung",
+"when": "16:14",
 "also": [],
 "lang": "de",
-"image": "https://www.srf.ch/static/cms/images//320ws/7a0f14.webp",
-"excerpt": "Heute jährt sich die Brandkatastrophe von Crans-Montana zum ersten Mal. Wir halten Sie im Ticker auf dem Laufenden."
+"image": "https://cdn.unitycms.io/images/CKXTS-xyalxABLYv6VrCTi.jpg",
+"excerpt": ""
+},
+{
+"id": "652a319728a4b7e2",
+"title": "Schwere Lungenentzündung – Christoph Blocher meldet sich aus Rehaklinik zurück",
+"url": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck",
+"source": "SRF News",
+"when": "15:44",
+"also": [],
+"lang": "de",
+"image": "https://www.srf.ch/static/cms/images//320ws/ab089b.webp",
+"excerpt": "Erstmals nach seiner Spitaleinweisung hat sich SVP-Doyen und alt Bundesrat Blocher wieder zu Wort gemeldet."
+},
+{
+"id": "baee1a0eb0da014c",
+"title": "Silvesternacht: Polizei wird in Basel und im Aargau mit Feuerwerk beschossen",
+"url": "https://www.bazonline.ch/feuerwerk-polizisten-in-basel-und-neuenhof-beschossen-592349365126",
+"source": "Basler Zeitung",
+"when": "10:16",
+"also": [],
+"lang": "de",
+"image": "https://cdn.unitycms.io/images/0A3HUZJFKfb93vhlWuhG2X.jpg",
+"excerpt": ""
+},
+{
+"id": "dd858e92d158bff6",
+"title": "Ereignisreiche Silvesternacht für die Blaulichtorganisationen",
+"url": "https://www.bs.ch/medienmitteilungen/jsd/2027-ereignisreiche-silvesternacht-fuer-die-blaulichtorganisationen",
+"source": "Kanton Basel-Stadt",
+"when": "19:31",
+"also": [],
+"lang": "de",
+"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"excerpt": ""
+},
+{
+"id": "07de660b95d68615",
+"title": "LIVE-TICKER - US-Militärschlag in Havanna: Kuba hat laut Geheimdiensten Drohnenkapazitäten ausgebaut",
+"url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
+"source": "NZZ",
+"when": "18:53",
+"also": [],
+"lang": "de",
+"image": "https://img-msp-prod.nzz.ch/2026/12/30/e3eb5a29-fccc-433c-bd2c-c396c24b6788.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5054,5054,x1668,y0",
+"excerpt": "Das amerikanische Militär hat am Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Die neuesten Entwicklungen im Liveticker."
 },
 {
 "id": "a92b2fe32424b2c9",
@@ -5576,75 +5620,31 @@
 "excerpt": "Ab dem neuen Jahr greifen in beiden Basel und der ganzen Schweiz zahlreiche Änderungen. Ein Überblick."
 },
 {
-"id": "61e00370b3d8ec6a",
-"title": "Brandfall",
-"url": "https://www.bs.ch/medienmitteilungen/2026-brandfall-25",
-"source": "Kanton Basel-Stadt",
-"when": "07:45",
+"id": "bdc0c7bd05f57392",
+"title": "Wohnung nach Balkonbrand unbewohnbar",
+"url": "https://onlinereports.ch/a/feuer-an-neujahr-in-allschwil-wohnung-nach-balkonbrand-unbewohnbar",
+"source": "OnlineReports",
+"when": "14:54",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+"image": "https://media-onlinereports.wepublish.cloud/01a2d182-e6bf-75a2-8df0-144e37c14833?quality=80&sig=DkiVGDuFQk3z8EYOzfQH6hpJEHNcruq-0NtSeZqnZz0CzcviXBRSoRCbAKG5mXr8ZIuhTlkRhftVzXqYNub3DA",
 "excerpt": ""
 },
 {
-"id": "9ffdb31075f2a828",
-"title": "Weihnachtsfeier auf dem Friedhof am Hörnli an Heiligabend",
-"url": "https://www.bs.ch/medienmitteilungen/bvd/2026-weihnachtsfeier-auf-dem-friedhof-am-hoernli-heiligabend",
-"source": "Kanton Basel-Stadt",
-"when": "07:45",
+"id": "dd9479b3971f10ba",
+"title": "Beat Schlatter: «Malen, Leiden, Sterben»",
+"url": "https://onlinereports.ch/a/buechercheck-beat-schlatter-malen-leiden-sterben",
+"source": "OnlineReports",
+"when": "12:00",
 "also": [],
 "lang": "de",
-"image": "https://media.bs.ch/og_image/9284f166610e2e812c32f1f6b571b32c7a9d58cd/weihnachtsfeier-2024-3.jpg?h=8abcec71&itok=f7GxjU8Q",
-"excerpt": ""
-},
-{
-"id": "a3d6c067e4228f9f",
-"title": "S-Bahn-Ausbau in Riehen: Gemeinderat und Regierung verzichten auf Variante mit Tunnel",
-"url": "https://www.bs.ch/medienmitteilungen/2026-s-bahn-ausbau-riehen-gemeinderat-und-regierung-verzichten-auf-variante-mit-tunnel",
-"source": "Kanton Basel-Stadt",
-"when": "07:45",
-"also": [],
-"lang": "de",
-"image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
-"excerpt": ""
-},
-{
-"id": "a30fee703dbfadd8",
-"title": "Russland und die Ukraine stoppen den Luftkrieg über Neujahr, aber ein Frieden rückt damit nicht näher",
-"url": "https://www.nzz.ch/international/russland-und-die-ukraine-feuerpause-aber-keine-friedensaussicht-ld.10105264",
-"source": "NZZ",
-"when": "06:00",
-"also": [],
-"lang": "de",
-"image": "https://img-msp-prod.nzz.ch/2026/12/31/37322c6d-87b1-49aa-974e-c757bd17455a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1911,1911,x2377,y0",
-"excerpt": ""
-},
-{
-"id": "68dbca319b64f6f1",
-"title": "Gastspiel am Theater Basel: Philipp Hochmair macht den «Jeder­mann» zum Rave-Erlebnis",
-"url": "https://www.bazonline.ch/philipp-hochmair-jedermann-als-rave-theater-in-basel-279683343828",
-"source": "Basler Zeitung",
-"when": "Thu 16:07",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/CV0y8jQIaNxABBbSbLHXRt.jpg",
-"excerpt": ""
-},
-{
-"id": "f44f709c75bd3b6f",
-"title": "Friedliche Badis, souveräne Polizei: 5 Veränderungen, die uns 2026 in Basel gefreut haben",
-"url": "https://www.bazonline.ch/trotz-hitze-und-baustellen-5-dinge-machten-basel-2026-besser-139246375887",
-"source": "Basler Zeitung",
-"when": "Thu 16:07",
-"also": [],
-"lang": "de",
-"image": "https://cdn.unitycms.io/images/FgDMHoctqSq9C3RlBbiFpl.jpg",
-"excerpt": "Bevor wir uns dem neuen Jahr widmen, blicken wir zurück: auf willkommene Tramumwege und kühle Orte für heisse Tage."
+"image": "https://media-onlinereports.wepublish.cloud/01a2bd8c-8f89-779a-bd07-99a66f71f804?quality=80&sig=_tggBFeU4ta1oaqORPLbf9z0izQ43sNRlJCaxZs02x6TioVtUVR2wSLxt3KQuMGam5Mcpog4eNZKM4LmqjYDCQ",
+"excerpt": "Der Bücherchecker ist dem Komödianten auf den Leim gegangen – empfiehlt das Buch aber trotzdem weiter."
 }
 ]
 }
 ],
-"lead": "e297f775b50d89be"
+"lead": "8732b73ddfb36e8d"
 },
 {
 "id": "sport",
@@ -5657,113 +5657,113 @@
 "title": "Cycling",
 "items": [
 {
-"id": "537652533d69c98a",
-"title": "Omloop Het Nieuwsblad Women past winners",
-"url": "https://www.cyclingnews.com/races/omloop-nieuwsblad-women-2027/race-history/",
+"id": "029348500bc49a68",
+"title": "New Year's Day kits revealed as Primož Roglič shows off NSN Cycling jersey, Kasia Niewiadoma-Phinney in Lidl-Trek, Pfeiffer Georgi in UAE Team L'IMAD and Canyon-SRAM's fresh look",
+"url": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-years-day-kits-revealed-as-primoz-roglic-shows-off-nsn-cycling-jersey-kasia-niewiadoma-phinney-in-lidl-trek-pfeiffer-georgi-in-uae-team-limad-and-canyon-srams-fresh-look/",
 "source": "Cyclingnews",
-"when": "Thu 19:21",
+"when": "18:07",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/eidG2XJWZdBNwz6KWi9awU-1920-80.jpg",
-"excerpt": "Champions 2006-2026"
+"image": "https://cdn.mos.cms.futurecdn.net/AhYo8DG7tQU8rhE7t4gX5L-1920-80.avif",
+"excerpt": "'Why stop a good thing? The design was so popular at the Tour de France Femmes avec Zwift, and we don’t feel it has reached its full potential yet'"
 },
 {
-"id": "22317f098d865562",
-"title": "Paralympian Dame Sarah Storey awarded highest British honour in New Year's Honours",
-"url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/paralympian-dame-sarah-storey-awarded-highest-british-honour-in-new-years-honours/",
+"id": "d163276c9e20b114",
+"title": "X2O Trofee Baal-GP Sven Nys: Another dominant performance nets Mathieu van der Poel victory as Wout van Aert struggles through difficult racing conditions on New Year's Day",
+"url": "https://www.cyclingnews.com/races/x2o-trophy-baal-gp-sven-nys-2027/elite-men/results/",
 "source": "Cyclingnews",
-"when": "Thu 15:05",
+"when": "16:18",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/n8Zi24HArKcdmEYWYiL7pY-1920-80.jpg",
-"excerpt": "Storey awarded the Dame Grand Cross for services to active travel"
+"image": "https://cdn.mos.cms.futurecdn.net/3LzaH65gbh3kLRVKC95GvN-1920-80.jpg",
+"excerpt": "Emiel Verstrynge second, Michael Vanthourenhout third"
 },
 {
-"id": "b7972a8dfe94ddc8",
-"title": "Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule",
-"url": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/",
+"id": "c4dac42822a571ce",
+"title": "X2O Trofee Baal-GP Sven Nys: Lucinda Brand triumphs with 100th career cyclo-cross victory on New Year's Day",
+"url": "https://www.cyclingnews.com/races/x2o-trophy-baal-gp-sven-nys-2027/elite-women/results/",
 "source": "Cyclingnews",
-"when": "Thu 12:26",
+"when": "14:54",
 "also": [],
 "lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/5sGezaXKa6S84K7hpKbNkm-1920-80.jpg",
-"excerpt": "Dutchman will be in action at the X2O Trophy round in Baal on January 1"
+"image": "https://cdn.mos.cms.futurecdn.net/JM7KZmeCxJHT8bdxc8LJDW-1920-80.jpg",
+"excerpt": "World Champion claims solo win ahead of compatriots Ceylin Del Carmen Alvarado and Fem van Empel"
 },
 {
-"id": "362161a9d02db198",
-"title": "How the Tour de France keeps its white shirts so very white",
-"url": "https://escapecollective.com/how-the-tour-de-france-keeps-its-white-shirts-so-very-white/",
+"id": "416362de1fe66c36",
+"title": "28 Wins in a Row: Van Der Poel Battles Mud, Destroys Rivals as Brand Reaches Milestone",
+"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/van-der-poel-wins-again-brand-reaches-huge-milestone/",
+"source": "Velo",
+"when": "17:32",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2027/01/GettyImages-2312502355.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "c3fb8bcdbf63e7bf",
+"title": "Inside the Arguments Behind Our 2026 Bike of the Year Picks",
+"url": "https://velo.outsideonline.com/road/road-gear/velo-podcast-2026-velo-awards/",
+"source": "Velo",
+"when": "17:30",
+"also": [],
+"lang": "en",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/DSC_6040-Edit.jpg?width=1200",
+"excerpt": ""
+},
+{
+"id": "4e9a54f9d5b3ba2d",
+"title": "Picnic-PostNL has disappeared from the UCI website",
+"url": "https://escapecollective.com/picnic-postnl-has-disappeared-from-the-uci-website/",
 "source": "Escape Collective",
-"when": "Thu 21:17",
-"also": [],
-"lang": "en",
-"image": "https://escapecollective.com/content/images/2026/12/CORVOS_00038151-259.jpg",
-"excerpt": "I sent my t-shirt through the Tour de France's travelling laundromat, hoping for a miracle."
-},
-{
-"id": "b1b8fcaf9a9958a2",
-"title": "2027 January challenges - two targets to get your riding started this winter",
-"url": "https://www.cyclingweekly.com/news/2027-january-challenges-two-targets-to-get-your-riding-started-this-winter",
-"source": "Cycling Weekly",
-"when": "07:00",
-"also": [],
-"lang": "en",
-"image": "https://cdn.mos.cms.futurecdn.net/VnWynQ29JLE9kachv49Gc3-1920-80.jpg",
-"excerpt": "From distance goals to on-the-go photo opportunities, we set our riders two challenges every month to inspire their riding throughout the year"
-},
-{
-"id": "ac80872b7138b8cf",
-"title": "Roglič could target Giro in first season with NSN",
-"url": "https://escapecollective.com/roglic-could-target-giro-in-first-season-with-nsn/",
-"source": "Escape Collective",
-"when": "Thu 16:57",
+"when": "15:15",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "ecf31eb617be4c1e",
-"title": "Van der Poel adds surprise New Year's start at GP Sven Nys",
-"url": "https://escapecollective.com/van-der-poel-adds-surprise-new-years-start-at-gp-sven-nys/",
+"id": "302559d87b824c11",
+"title": "Are riders lying about their height to gain a TT advantage?",
+"url": "https://escapecollective.com/are-riders-lying-about-their-height-to-gain-a-tt-advantage/",
 "source": "Escape Collective",
-"when": "Thu 16:51",
+"when": "12:37",
+"also": [],
+"lang": "en",
+"image": "https://escapecollective.com/content/images/2026/12/kramon_260721_TdF_st16_iTT_21663.jpg",
+"excerpt": "Escape Collective collaborated with a UC Berkeley student to get to the bottom of the mystery."
+},
+{
+"id": "b695087ff393ae91",
+"title": "Thibau Nys withdraws from GP Sven Nys",
+"url": "https://escapecollective.com/thibau-nys-withdraws-from-gp-sven-nys/",
+"source": "Escape Collective",
+"when": "12:05",
 "also": [],
 "lang": "en",
 "image": "https://escapecollective.com/assets/img/escape-og-fallback.jpg",
 "excerpt": ""
 },
 {
-"id": "df4bd14e4e43d23b",
-"title": "Berd Sparrow 50 Gold: The Modern Gravel Wheels That Won Our Innovation of the Year",
-"url": "https://velo.outsideonline.com/gravel/gravel-gear/berd-sparrow-2026-best-innovation/",
+"id": "16dbd4590e3f61db",
+"title": "Tom Pidcock Ran a Sub-15 Minute 5K. That’s Sickeningly Fast.",
+"url": "https://velo.outsideonline.com/news/tom-pidcock-crushes-sub-15-minute-5k-run/",
 "source": "Velo",
-"when": "Thu 16:00",
+"when": "09:00",
 "also": [],
 "lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Best-Innovation-Cover.png?width=1200",
+"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2027/01/Copy-of-jim-awards-2400-x-1350-px-4-1.jpg?width=1200",
 "excerpt": ""
 },
 {
-"id": "62caff055ad500fc",
-"title": "Wout van Aert Is Putting Serious Momentum into His CX World Title Bid",
-"url": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/van-aert-is-putting-serious-momentum-into-his-cx-world-title-bid/",
-"source": "Velo",
-"when": "Thu 10:35",
+"id": "fdf093b37ecbb809",
+"title": "Paul Schehl geht zu Scott-SRAM: Erste Bilder mit 32-Zoll-Prototyp",
+"url": "https://www.mtb-news.de/news/paul-schehl-geht-zu-scott-sram-erste-bilder-mit-32-zoll-prototyp/",
+"source": "MTB-News.de",
+"when": "16:00",
 "also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Copy-of-jim-awards-2400-x-1350-px.png?width=1200",
-"excerpt": ""
-},
-{
-"id": "e2693b251b5bb2ae",
-"title": "The 7 Races That Blew Our Minds in 2026",
-"url": "https://velo.outsideonline.com/road/road-racing/ranking-7-best-races-2026-pro-cycling/",
-"source": "Velo",
-"when": "Thu 08:14",
-"also": [],
-"lang": "en",
-"image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/jim-awards-2400-x-1350-px-2-e1798701327123.jpg?width=1200",
+"lang": "de",
+"image": "https://www.mtb-news.de/news/wp-content/uploads/2026/12/b407681990e5f6fa0bd9ce3a8d154b147ad640d4-1200x800.jpg",
 "excerpt": ""
 }
 ]
@@ -5772,6 +5772,17 @@
 "id": "teams",
 "title": "Teams",
 "items": [
+{
+"id": "db27ab70dc4841ad",
+"title": "Expert Predictions: Week 17 Picks for Broncos at Patriots",
+"url": "https://www.patriots.com/news/expert-predictions-week-17-picks-for-broncos-at-patriots",
+"source": "Patriots.com",
+"when": "12:00",
+"also": [],
+"lang": "en",
+"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/kt6bw8eucjsjilxeqvg5.jpg",
+"excerpt": "Experts share their picks for the Patriots Week 17 matchup against the Denver Broncos."
+},
 {
 "id": "51c61dfa70278690",
 "title": "No. 21 Huskies Surge Past Butler To Close 2026",
@@ -5793,17 +5804,6 @@
 "lang": "en",
 "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/mmu0uvqecz6fqn5jqysf.jpg",
 "excerpt": ""
-},
-{
-"id": "87a0e326a7134549",
-"title": "Week 17 Injury Report: Patriots vs. Broncos",
-"url": "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos",
-"source": "Patriots.com",
-"when": "Thu 23:10",
-"also": [],
-"lang": "en",
-"image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ktpjsebpur3fu7wpiw9z.png",
-"excerpt": "The New England Patriots and the Denver Broncos announce the following player injuries and practice participation ahead of their Week 17 game."
 },
 {
 "id": "a4e4d997790deb07",
@@ -5829,12 +5829,12 @@
 "items": []
 }
 ],
-"lead": "537652533d69c98a"
+"lead": "029348500bc49a68"
 },
 {
 "id": "chess",
 "title": "Chess",
-"count": 7,
+"count": 8,
 "thin": false,
 "groups": [
 {
@@ -5850,6 +5850,17 @@
 "also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/134004_l200",
+"excerpt": ""
+},
+{
+"id": "33c8741ced19c8ca",
+"title": "11-year-old Nathaniel Manyeki and Elizabeth Cassidy crowned 2026 Kenya National Chess Champions",
+"url": "https://www.fide.com/11-year-old-nathaniel-manyeki-and-elizabeth-cassidy-crowned-2026-kenya-national-chess-champions/",
+"source": "FIDE",
+"when": "14:05",
+"also": [],
+"lang": "en",
+"image": "https://www.fide.com/wp-content/uploads/Kenya-2026.jpg",
 "excerpt": ""
 },
 {
@@ -5869,22 +5880,20 @@
 "url": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
 "source": "ChessBase",
 "when": "Thu 18:00",
-"also": [
-"FIDE"
-],
+"also": [],
 "lang": "en",
 "image": "https://en.chessbase.com/thumb/133989_l200",
 "excerpt": ""
 },
 {
-"id": "43f51a7821af2537",
-"title": "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List",
-"url": "https://www.chess.com/news/view/january-2027-fide-rating-list",
-"source": "Chess.com",
-"when": "Thu 23:08",
+"id": "29243dbce9aad641",
+"title": "FIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11",
+"url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+"source": "FIDE",
+"when": "Wed 23:05",
 "also": [],
 "lang": "en",
-"image": "https://images.chesscomfiles.com/uploads/v1/news/2330567.5bde122e.5000x5000o.18115717d8b2.png",
+"image": "https://www.fide.com/wp-content/uploads/WRB-2026-D05.jpg",
 "excerpt": ""
 },
 {
@@ -5899,14 +5908,14 @@
 "excerpt": ""
 },
 {
-"id": "5b290ef750c62f7a",
-"title": "FIDE Extraordinary General Assembly 2026: List of decisions",
-"url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions-2/",
-"source": "FIDE",
-"when": "Wed 09:06",
+"id": "43f51a7821af2537",
+"title": "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List",
+"url": "https://www.chess.com/news/view/january-2027-fide-rating-list",
+"source": "Chess.com",
+"when": "Thu 23:08",
 "also": [],
 "lang": "en",
-"image": "https://www.fide.com/wp-content/uploads/FIDE-Blue-3.png",
+"image": "https://images.chesscomfiles.com/uploads/v1/news/2330567.5bde122e.5000x5000o.18115717d8b2.png",
 "excerpt": ""
 },
 {
@@ -5958,28 +5967,6 @@
 "excerpt": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,..."
 },
 {
-"id": "5ddd8a8bc10e86c3",
-"title": "Quoting Ben Collins",
-"url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-"source": "Simon Willison",
-"when": "02:39",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
-"id": "3903a19864f8e8ee",
-"title": "unkernel",
-"url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-"source": "Simon Willison",
-"when": "00:47",
-"also": [],
-"lang": "en",
-"image": null,
-"excerpt": ""
-},
-{
 "id": "3c750ecf3bc0e0a4",
 "title": "Deconstructing Lakebase",
 "url": "https://www.databricks.com/blog/deconstructing-lakebase",
@@ -6002,11 +5989,33 @@
 "excerpt": "In 2027, the way we shop will begin to look fundamentally different from how we shop today."
 },
 {
-"id": "30aea5a07d19f426",
-"title": "Endings and Beginnings",
-"url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+"id": "5ddd8a8bc10e86c3",
+"title": "Quoting Ben Collins",
+"url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
 "source": "Simon Willison",
-"when": "Sun 12:54",
+"when": "02:39",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "3903a19864f8e8ee",
+"title": "unkernel",
+"url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+"source": "Simon Willison",
+"when": "00:47",
+"also": [],
+"lang": "en",
+"image": null,
+"excerpt": ""
+},
+{
+"id": "6f12aa64bd119510",
+"title": "Quoting Helen Toner",
+"url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+"source": "Simon Willison",
+"when": "Wed 13:44",
 "also": [],
 "lang": "en",
 "image": null,
@@ -6074,38 +6083,38 @@
 "dm": "01.01.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
+"hi": 8,
 "lo": 3,
 "rain_mm": 6.4,
 "rain_pct": 100,
-"wind": 44,
+"wind": 48,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
-"bar_l": 39,
+"bar_l": 40,
 "bar_w": 33
 },
 "slots": [
 {
 "name": "Morning",
-"temp": 3,
-"icon": "☁️",
-"label": "Overcast",
+"temp": 4,
+"icon": "🌤️",
+"label": "Mostly clear",
 "rain_pct": 0
 },
 {
 "name": "Afternoon",
-"temp": 7,
+"temp": 8,
 "icon": "🌦️",
 "label": "Light rain",
-"rain_pct": 75
+"rain_pct": 80
 },
 {
 "name": "Evening",
-"temp": 8,
+"temp": 7,
 "icon": "🌦️",
-"label": "Light showers",
-"rain_pct": 78
+"label": "Light rain",
+"rain_pct": 90
 }
 ],
 "days": [
@@ -6115,15 +6124,15 @@
 "dm": "01.01.",
 "label": "Light showers",
 "icon": "🌦️",
-"hi": 9,
+"hi": 8,
 "lo": 3,
 "rain_mm": 6.4,
 "rain_pct": 100,
-"wind": 44,
+"wind": 48,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:48",
-"bar_l": 39,
+"bar_l": 40,
 "bar_w": 33
 },
 {
@@ -6134,14 +6143,14 @@
 "icon": "🌨️",
 "hi": 6,
 "lo": 2,
-"rain_mm": 0.8,
-"rain_pct": 43,
-"wind": 32,
+"rain_mm": 1.1,
+"rain_pct": 28,
+"wind": 30,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:49",
 "bar_l": 33,
-"bar_w": 22
+"bar_w": 27
 },
 {
 "date": "2027-01-03",
@@ -6150,32 +6159,32 @@
 "label": "Snow showers",
 "icon": "🌨️",
 "hi": 3,
-"lo": 0,
-"rain_mm": 0.2,
-"rain_pct": 36,
-"wind": 15,
+"lo": 1,
+"rain_mm": 0.8,
+"rain_pct": 40,
+"wind": 13,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:50",
-"bar_l": 22,
-"bar_w": 17
+"bar_l": 27,
+"bar_w": 13
 },
 {
 "date": "2027-01-04",
 "dow": "Mon",
 "dm": "04.01.",
-"label": "Partly cloudy",
-"icon": "⛅",
+"label": "Light snow",
+"icon": "🌨️",
 "hi": 2,
-"lo": -2,
-"rain_mm": 0,
-"rain_pct": 10,
+"lo": -1,
+"rain_mm": 0.1,
+"rain_pct": 7,
 "wind": 4,
 "uv": 1,
 "sunrise": "08:17",
 "sunset": "16:51",
-"bar_l": 11,
-"bar_w": 22
+"bar_l": 13,
+"bar_w": 20
 },
 {
 "date": "2027-01-05",
@@ -6186,102 +6195,102 @@
 "hi": 2,
 "lo": -3,
 "rain_mm": 0,
-"rain_pct": 30,
-"wind": 5,
+"rain_pct": 9,
+"wind": 4,
 "uv": 2,
 "sunrise": "08:16",
 "sunset": "16:52",
-"bar_l": 6,
-"bar_w": 28
+"bar_l": 0,
+"bar_w": 33
 },
 {
 "date": "2027-01-06",
 "dow": "Wed",
 "dm": "06.01.",
-"label": "Light rain",
-"icon": "🌦️",
-"hi": 7,
-"lo": 1,
-"rain_mm": 4.5,
-"rain_pct": 59,
-"wind": 4,
+"label": "Light snow",
+"icon": "🌨️",
+"hi": 5,
+"lo": 0,
+"rain_mm": 16.8,
+"rain_pct": 57,
+"wind": 5,
 "uv": 0,
 "sunrise": "08:16",
 "sunset": "16:53",
-"bar_l": 28,
+"bar_l": 20,
 "bar_w": 33
 },
 {
 "date": "2027-01-07",
 "dow": "Thu",
 "dm": "07.01.",
-"label": "Light showers",
+"label": "Light rain",
 "icon": "🌦️",
-"hi": 14,
-"lo": 7,
-"rain_mm": 15.4,
-"rain_pct": 70,
-"wind": 29,
+"hi": 12,
+"lo": 5,
+"rain_mm": 12.9,
+"rain_pct": 80,
+"wind": 28,
 "uv": 1,
 "sunrise": "08:16",
 "sunset": "16:55",
-"bar_l": 61,
-"bar_w": 39
+"bar_l": 53,
+"bar_w": 47
 },
 {
 "date": "2027-01-08",
 "dow": "Fri",
 "dm": "08.01.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 7,
+"label": "Light showers",
+"icon": "🌦️",
+"hi": 5,
 "lo": 0,
-"rain_mm": 5.1,
-"rain_pct": 67,
-"wind": 24,
-"uv": 2,
+"rain_mm": 7.2,
+"rain_pct": 80,
+"wind": 17,
+"uv": 0,
 "sunrise": "08:16",
 "sunset": "16:56",
-"bar_l": 22,
-"bar_w": 39
+"bar_l": 20,
+"bar_w": 33
 },
 {
 "date": "2027-01-09",
 "dow": "Sat",
 "dm": "09.01.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 2,
-"lo": 0,
-"rain_mm": 2.2,
-"rain_pct": 46,
-"wind": 16,
-"uv": 1,
+"label": "Overcast",
+"icon": "☁️",
+"hi": 4,
+"lo": -1,
+"rain_mm": 0,
+"rain_pct": 52,
+"wind": 12,
+"uv": 0,
 "sunrise": "08:15",
 "sunset": "16:57",
-"bar_l": 22,
-"bar_w": 11
+"bar_l": 13,
+"bar_w": 33
 },
 {
 "date": "2027-01-10",
 "dow": "Sun",
 "dm": "10.01.",
-"label": "Snow showers",
-"icon": "🌨️",
-"hi": 2,
-"lo": -4,
-"rain_mm": 2.0,
-"rain_pct": 31,
-"wind": 16,
+"label": "Light showers",
+"icon": "🌦️",
+"hi": 7,
+"lo": -1,
+"rain_mm": 18.6,
+"rain_pct": 39,
+"wind": 14,
 "uv": 2,
 "sunrise": "08:15",
 "sunset": "16:58",
-"bar_l": 0,
-"bar_w": 33
+"bar_l": 13,
+"bar_w": 53
 }
 ],
-"lo": -4,
-"hi": 14
+"lo": -3,
+"hi": 12
 }
 }
 }
